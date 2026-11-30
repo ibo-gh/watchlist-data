@@ -1,0 +1,30 @@
+name: Weekly catalogue
+
+on:
+  schedule:
+    - cron: "17 4 * * 0"   # Sundays 04:17 UTC
+  workflow_dispatch: {}     # "Run workflow" button
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build catalogue
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+        run: python scripts/build.py
+      - name: Commit data
+        run: |
+          git config user.name "watchlist-bot"
+          git config user.email "watchlist-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Catalogue update $(date -u +%F)"
+          git push
