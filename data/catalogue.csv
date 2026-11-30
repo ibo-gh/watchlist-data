@@ -1,0 +1,1693 @@
+imdb_id,title,pt_title,format,year,rating,votes,streaming,genres,creator
+tt0111161,The Shawshank Redemption,Os Condenados de Shawshank,Film,1994,9.3,3269182,HBO Max,Drama,Frank Darabont
+tt0468569,The Dark Knight,O Cavaleiro das Trevas,Film,2008,9.1,3254801,Prime Video|HBO Max,Crime|Thriller,Christopher Nolan
+tt1375666,Inception,A Origem,Film,2010,8.8,2893787,Prime Video|HBO Max,Adventure|Sci-Fi|Thriller,Christopher Nolan
+tt0903747,Breaking Bad,Breaking Bad,Series,2008,9.5,2709930,Netflix,Crime|Drama|Thriller,Vince Gilligan
+tt0944947,Game of Thrones,A Guerra dos Tronos,Series,2011,9.2,2688113,HBO Max,Drama|Fantasy,"David Benioff, D.B. Weiss"
+tt0137523,Fight Club,Clube de Combate,Film,1999,8.8,2687792,Netflix,Crime|Drama|Thriller,David Fincher
+tt0816692,Interstellar,Interstellar,Film,2014,8.7,2639912,Netflix|Prime Video|HBO Max,Adventure|Sci-Fi,Christopher Nolan
+tt0110912,Pulp Fiction,Pulp Fiction,Film,1994,8.8,2486170,HBO Max,Crime|Drama,Quentin Tarantino
+tt0133093,The Matrix,Matrix,Film,1999,8.7,2296922,HBO Max,Action|Sci-Fi,"Lana Wachowski, Lilly Wachowski"
+tt0120737,The Lord of the Rings: The Fellowship of the Ring,O Senhor dos Anéis - A Irmandade do Anel,Film,2001,8.9,2255578,Prime Video|HBO Max,Adventure|Drama|Fantasy,Peter Jackson
+tt0167260,The Lord of the Rings: The Return of the King,O Senhor dos Anéis: O Regresso do Rei,Film,2003,9.0,2210636,Prime Video|HBO Max,Adventure|Drama|Fantasy,Peter Jackson
+tt0114369,Seven,Seven - 7 Pecados Mortais,Film,1995,8.6,2080981,HBO Max,Crime|Drama|Mystery,David Fincher
+tt1345836,The Dark Knight Rises,O Cavaleiro das Trevas Renasce,Film,2012,8.4,2040946,Prime Video|HBO Max,Crime|Thriller,Christopher Nolan
+tt0167261,The Lord of the Rings: The Two Towers,O Senhor dos Anéis: As Duas Torres,Film,2002,8.8,1999603,Prime Video|HBO Max,Adventure|Drama|Fantasy,Peter Jackson
+tt0172495,Gladiator,Gladiador,Film,2000,8.5,1897069,Prime Video,Action|Adventure|Drama,Ridley Scott
+tt0993846,The Wolf of Wall Street,O Lobo de Wall Street,Film,2013,8.2,1841472,Prime Video|HBO Max,Biography|Comedy|Crime,Martin Scorsese
+tt0361748,Inglourious Basterds,Sacanas Sem Lei,Film,2009,8.4,1832949,Prime Video,Drama|War,Quentin Tarantino
+tt4574334,Stranger Things,Stranger Things,Series,2016,8.6,1758224,Netflix,Drama|Fantasy|Horror,"Ross Duffer, Matt Duffer"
+tt0372784,Batman Begins,Batman - O Início,Film,2005,8.2,1756582,Prime Video|HBO Max,Crime,Christopher Nolan
+tt7286456,Joker,Joker,Film,2019,8.3,1739374,Netflix|HBO Max,Drama|Thriller,Todd Phillips
+tt1130884,Shutter Island,Shutter Island,Film,2010,8.2,1700864,Netflix,Mystery|Thriller,Martin Scorsese
+tt0482571,The Prestige,O Terceiro Passo,Film,2006,8.5,1644279,HBO Max,Drama|Mystery|Sci-Fi,Christopher Nolan
+tt0407887,The Departed,The Departed - Entre Inimigos,Film,2006,8.5,1592504,Prime Video,Crime|Drama|Thriller,Martin Scorsese
+tt0088763,Back to the Future,Regresso ao Futuro,Film,1985,8.5,1489693,Prime Video,Adventure|Comedy|Sci-Fi,Robert Zemeckis
+tt0099685,GoodFellas,Tudo Bons Rapazes,Film,1990,8.7,1425555,HBO Max,Biography|Crime|Drama,Martin Scorsese
+tt0169547,American Beauty,Beleza Americana,Film,1999,8.3,1293735,Prime Video,Drama,Sam Mendes
+tt0434409,V for Vendetta,V de Vingança,Film,2005,8.1,1263106,HBO Max,Action|Drama|Sci-Fi,James McTeigue
+tt0119217,Good Will Hunting,O Bom Rebelde,Film,1997,8.4,1255922,Netflix|HBO Max,Drama|Romance,Gus Van Sant
+tt0081505,The Shining,The Shining,Film,1980,8.4,1255882,Netflix|HBO Max,Drama|Horror,Stanley Kubrick
+tt1392190,Mad Max: Fury Road,Mad Max: Estrada da Fúria,Film,2015,8.1,1228867,Prime Video|Apple TV+|HBO Max,Action|Adventure|Sci-Fi,George Miller
+tt1520211,The Walking Dead,The Walking Dead,Series,2010,8.1,1223503,Netflix|Prime Video,Drama|Horror|Thriller,Frank Darabont
+tt0108778,Friends,Friends,Series,1994,8.8,1216396,Netflix|HBO Max,Comedy|Romance,"Marta Kauffman, David Crane"
+tt6751668,Parasite,Parasitas,Film,2019,8.5,1211542,HBO Max,Drama|Thriller,Bong Joon-ho
+tt0107290,Jurassic Park,Parque Jurássico,Film,1993,8.2,1207975,Prime Video,Adventure|Sci-Fi,Steven Spielberg
+tt2267998,Gone Girl,Em Parte Incerta,Film,2014,8.1,1197518,Prime Video,Drama|Mystery|Thriller,David Fincher
+tt2582802,Whiplash,Whiplash: Nos Limites,Film,2014,8.5,1195129,Prime Video,Drama|Music,Damien Chazelle
+tt0167404,The Sixth Sense,O Sexto Sentido,Film,1999,8.2,1180253,Netflix,Drama|Mystery|Thriller,M. Night Shyamalan
+tt1392170,The Hunger Games,The Hunger Games - Os Jogos da Fome,Film,2012,7.2,1109710,Netflix|Prime Video,Action|Adventure|Sci-Fi,Gary Ross
+tt1160419,Dune,Dune - Duna,Film,2021,8.0,1106290,Prime Video|HBO Max,Action|Adventure|Drama,Denis Villeneuve
+tt10872600,Spider-Man: No Way Home,Homem-Aranha: Sem Volta a Casa,Film,2021,8.1,1091489,HBO Max,Action|Adventure|Fantasy,Jon Watts
+tt7366338,Chernobyl,Chernobyl,Series,2019,9.3,1078738,HBO Max,Drama|History|Thriller,Craig Mazin
+tt1201607,Harry Potter and the Deathly Hallows: Part 2,Harry Potter e os Talismãs da Morte: Parte 2,Film,2011,8.1,1071524,Prime Video|HBO Max,Adventure|Family|Fantasy,David Yates
+tt1190634,The Boys,The Boys,Series,2019,8.5,1038050,Prime Video,Action|Comedy|Crime,Eric Kripke
+tt0088247,The Terminator,O Exterminador Implacável,Film,1984,8.1,1026337,Prime Video,Action|Adventure|Sci-Fi,James Cameron
+tt0245429,Spirited Away,A Viagem de Chihiro,Film,2001,8.6,995199,Netflix,Adventure|Animation|Family,宮崎駿
+tt0208092,Snatch,Snatch - Porcos E Diamantes,Film,2000,8.2,991657,Prime Video,Comedy|Crime,Guy Ritchie
+tt7131622,Once Upon a Time in... Hollywood,Era Uma Vez em… Hollywood,Film,2019,7.6,988663,Prime Video|HBO Max,Comedy|Drama,Quentin Tarantino
+tt0241527,Harry Potter and the Sorcerer's Stone,Harry Potter e a Pedra Filosofal,Film,2001,7.7,976796,Prime Video|HBO Max,Adventure|Family|Fantasy,Chris Columbus
+tt1663202,The Revenant,The Revenant: O Renascido,Film,2015,8.0,969986,Netflix|Prime Video,Action|Drama|Western,Alejandro G. Iñárritu
+tt0773262,Dexter,Dexter,Series,2006,8.6,966365,Netflix,Crime|Drama|Mystery,James Manos Jr.
+tt1877830,The Batman,The Batman,Film,2022,7.8,960771,HBO Max,Action|Crime|Mystery,Matt Reeves
+tt1119646,The Hangover,A Ressaca,Film,2009,7.7,951997,Prime Video,Comedy,Todd Phillips
+tt0898266,The Big Bang Theory,A Teoria do Big Bang,Series,2007,8.1,951329,HBO Max,Comedy|Romance,"Chuck Lorre, Bill Prady"
+tt0066921,A Clockwork Orange,Laranja Mecânica,Film,1971,8.2,950783,HBO Max,Crime|Sci-Fi,Stanley Kubrick
+tt0903624,The Hobbit: An Unexpected Journey,O Hobbit - Uma Viagem Inesperada,Film,2012,7.8,942668,Prime Video,Adventure|Fantasy,Peter Jackson
+tt0416449,300,300,Film,2006,7.6,925530,Netflix|HBO Max,Action|Drama,Zack Snyder
+tt0892769,How to Train Your Dragon,Como Treinares o Teu Dragão,Film,2010,8.1,915576,Netflix|Prime Video,Action|Adventure|Animation,"Dean DeBlois, Chris Sanders"
+tt1454468,Gravity,Gravidade,Film,2013,7.6,910156,Prime Video|HBO Max,Drama|Sci-Fi|Thriller,Alfonso Cuarón
+tt0083658,Blade Runner,Blade Runner: Perigo Iminente,Film,1982,8.1,898823,Prime Video|HBO Max,Action|Drama|Sci-Fi,Ridley Scott
+tt8946378,Knives Out,Knives Out: Todos São Suspeitos,Film,2019,7.9,898507,Prime Video|HBO Max,Comedy|Crime|Drama,Rian Johnson
+tt0480249,I Am Legend,Eu Sou a Lenda,Film,2007,7.2,894357,Prime Video|HBO Max,Drama|Horror|Sci-Fi,Francis Lawrence
+tt2543164,Arrival,O Primeiro Encontro,Film,2016,7.9,888466,Netflix,Drama|Mystery|Sci-Fi,Denis Villeneuve
+tt0770828,Man of Steel,Homem de Aço,Film,2013,7.1,881682,HBO Max,Action|Adventure|Sci-Fi,Zack Snyder
+tt3032476,Better Call Saul,Better Call Saul,Series,2015,9.0,879710,Netflix,Crime|Drama,"Vince Gilligan, Peter Gould"
+tt1205489,Gran Torino,Gran Torino,Film,2008,8.1,874704,Prime Video,Drama,Clint Eastwood
+tt0093058,Full Metal Jacket,Full Metal Jacket - Nascido Para Matar,Film,1987,8.2,865483,HBO Max,Drama|War,Stanley Kubrick
+tt0386676,The Office,O Escritório,Series,2005,9.0,860818,Netflix|Prime Video,Comedy,Greg Daniels
+tt2250912,Spider-Man: Homecoming,Homem-Aranha: Regresso a Casa,Film,2017,7.4,848935,Netflix|HBO Max,Action|Adventure|Sci-Fi,Jon Watts
+tt5052448,Get Out,Foge,Film,2017,7.8,847914,Prime Video,Horror|Mystery|Thriller,Jordan Peele
+tt5013056,Dunkirk,Dunkirk,Film,2017,7.8,834192,Prime Video|HBO Max,Action|Drama|History,Christopher Nolan
+tt0126029,Shrek,Shrek,Film,2001,7.9,827492,Netflix|Prime Video,Adventure|Animation|Comedy,"Andrew Adamson, Vicky Jenson"
+tt4633694,Spider-Man: Into the Spider-Verse,Homem-Aranha: No Universo-Aranha,Film,2018,8.4,826438,Netflix|HBO Max,Action|Adventure|Animation,"Bob Persichetti, Peter Ramsey, Rodney Rothman"
+tt0113277,Heat,Heat - Cidade Sob Pressão,Film,1995,8.3,826114,Prime Video,Action|Crime|Drama,Michael Mann
+tt0401792,Sin City,Sin City: Cidade do Pecado,Film,2005,8.0,826095,HBO Max,Crime|Thriller,"Robert Rodriguez, Frank Miller"
+tt1631867,Edge of Tomorrow,No Limite do Amanhã,Film,2014,7.9,822423,HBO Max,Action|Adventure|Sci-Fi,Doug Liman
+tt15239678,Dune: Part Two,Dune - Duna: Parte Dois,Film,2024,8.4,809864,Prime Video|HBO Max,Action|Adventure|Drama,Denis Villeneuve
+tt2975590,Batman v Superman: Dawn of Justice,Batman v Super-Homem: O Despertar da Justiça,Film,2016,6.4,803225,Netflix|HBO Max,Sci-Fi,Zack Snyder
+tt2442560,Peaky Blinders,Peaky Blinders,Series,2013,8.7,800632,Netflix,Crime|Drama,Steven Knight
+tt0062622,2001: A Space Odyssey,2001: Odisseia no Espaço,Film,1968,8.3,798354,HBO Max,Adventure|Sci-Fi,Stanley Kubrick
+tt0948470,The Amazing Spider-Man,O Fantástico Homem-Aranha,Film,2012,7.0,794552,Netflix,Action|Sci-Fi,Marc Webb
+tt1951264,The Hunger Games: Catching Fire,The Hunger Games: Em Chamas,Film,2013,7.5,794339,Netflix|Prime Video,Action|Adventure|Romance,Francis Lawrence
+tt0304141,Harry Potter and the Prisoner of Azkaban,Harry Potter e o Prisioneiro de Azkaban,Film,2004,8.0,786483,Prime Video|HBO Max,Adventure|Family|Fantasy,Alfonso Cuarón
+tt3783958,La La Land,La La Land: Melodia de Amor,Film,2016,8.0,785990,Prime Video,Comedy|Drama|Music,Damien Chazelle
+tt1074638,Skyfall,007: Skyfall,Film,2012,7.8,785539,Prime Video,Action|Adventure|Thriller,Sam Mendes
+tt0295297,Harry Potter and the Chamber of Secrets,Harry Potter e a Câmara dos Segredos,Film,2002,7.5,785335,Prime Video|HBO Max,Adventure|Family|Fantasy,Chris Columbus
+tt10919420,Squid Game,Squid Game,Series,2021,7.9,784564,Netflix,Action|Crime|Drama,황동혁
+tt0078788,Apocalypse Now,Apocalypse Now,Film,1979,8.4,782935,Prime Video,Drama|Mystery|War,Francis Ford Coppola
+tt2356777,True Detective,True Detective,Series,2014,8.8,780335,HBO Max,Crime|Drama|Mystery,"Nic Pizzolatto, Issa López"
+tt1856101,Blade Runner 2049,Blade Runner 2049,Film,2017,8.0,778548,Netflix,Action|Drama|Mystery,Denis Villeneuve
+tt0330373,Harry Potter and the Goblet of Fire,Harry Potter e o Cálice de Fogo,Film,2005,7.7,772056,Prime Video|HBO Max,Adventure|Family|Fantasy,Mike Newell
+tt1170358,The Hobbit: The Desolation of Smaug,O Hobbit - A Desolação de Smaug,Film,2013,7.8,766160,Prime Video,Adventure|Fantasy,Peter Jackson
+tt2560140,Attack on Titan,Ataque dos Titãs,Series,2013,9.1,762744,Netflix|Prime Video,Action|Adventure|Animation,
+tt0381061,Casino Royale,007: Casino Royale,Film,2006,8.0,761659,Prime Video,Action|Adventure|Thriller,Martin Campbell
+tt0421715,The Curious Case of Benjamin Button,O Estranho Caso de Benjamin Button,Film,2008,7.8,758987,Prime Video,Drama|Fantasy|Romance,David Fincher
+tt3581920,The Last of Us,The Last of Us,Series,2023,8.4,757195,HBO Max,Action|Adventure|Drama,"Neil Druckmann, Craig Mazin"
+tt2085059,Black Mirror,Black Mirror,Series,2011,8.7,755510,Netflix,Crime|Drama|Mystery,Charlie Brooker
+tt0451279,Wonder Woman,Mulher-Maravilha,Film,2017,7.3,745448,Prime Video|HBO Max,Action|Adventure|Fantasy,Patty Jenkins
+tt0369610,Jurassic World,Mundo Jurássico,Film,2015,6.9,741913,Prime Video,Action|Adventure|Sci-Fi,Colin Trevorrow
+tt3460252,The Hateful Eight,Os Oito Odiados,Film,2015,7.8,736252,HBO Max,Crime|Drama|Mystery,Quentin Tarantino
+tt0418279,Transformers,Transformers,Film,2007,7.1,731058,Netflix,Action|Adventure|Sci-Fi,Michael Bay
+tt0413300,Spider-Man 3,Homem-Aranha 3,Film,2007,6.3,725779,Netflix,Action|Adventure|Sci-Fi,Sam Raimi
+tt1637725,Ted,Ted,Film,2012,6.9,724170,Netflix,Comedy,Seth MacFarlane
+tt2861424,Rick and Morty,Rick and Morty,Series,2013,9.0,719500,Netflix|HBO Max,Adventure|Animation|Comedy,"Dan Harmon, Justin Roiland"
+tt6723592,Tenet,Tenet,Film,2020,7.3,718332,Prime Video|HBO Max,Action|Sci-Fi|Thriller,Christopher Nolan
+tt1396484,It,It,Film,2017,7.3,718173,Prime Video|HBO Max,Horror,Andy Muschietti
+tt0373889,Harry Potter and the Order of the Phoenix,Harry Potter e a Ordem da Fénix,Film,2007,7.5,718051,Prime Video|HBO Max,Adventure|Family|Fantasy,David Yates
+tt0988045,Sherlock Holmes,Sherlock Holmes,Film,2009,7.5,714360,Prime Video|Apple TV+|HBO Max,Action|Adventure|Mystery,Guy Ritchie
+tt1517268,Barbie,Barbie,Film,2023,6.8,711934,Netflix|HBO Max,Adventure|Comedy|Fantasy,Greta Gerwig
+tt0075148,Rocky,Rocky,Film,1976,8.1,710142,Prime Video,Drama|Sport,John G. Avildsen
+tt2119532,Hacksaw Ridge,O Herói de Hacksaw Ridge,Film,2016,8.1,704467,Netflix|Prime Video|HBO Max,Biography|Drama|History,Mel Gibson
+tt0443706,Zodiac,Zodiac,Film,2007,7.7,699248,Netflix|Prime Video|HBO Max,Crime|Drama|Mystery,David Fincher
+tt0440963,The Bourne Ultimatum,Ultimato,Film,2007,8.0,691730,Prime Video,Action|Mystery|Thriller,Paul Greengrass
+tt0240772,Ocean's Eleven,Ocean's Eleven - Façam as Vossas Apostas,Film,2001,7.7,689420,Netflix|HBO Max,Crime|Thriller,Steven Soderbergh
+tt2872718,Nightcrawler,Nightcrawler - Repórter na Noite,Film,2014,7.8,688301,HBO Max,Crime|Drama|Thriller,Dan Gilroy
+tt11286314,Don't Look Up,Não Olhem para Cima,Film,2021,7.1,687087,Netflix,Comedy|Drama|Sci-Fi,Adam McKay
+tt6320628,Spider-Man: Far from Home,Homem-Aranha: Longe de Casa,Film,2019,7.3,686516,Netflix|Apple TV+|HBO Max,Action|Adventure|Comedy,Jon Watts
+tt10048342,The Queen's Gambit,Gambito de Dama,Series,2020,8.5,685881,Netflix,Drama,"Scott Frank, Allan Scott"
+tt0926084,Harry Potter and the Deathly Hallows: Part 1,Harry Potter e os Talismãs da Morte: Parte 1,Film,2010,7.7,681109,Prime Video|HBO Max,Adventure|Family|Fantasy,David Yates
+tt0234215,The Matrix Reloaded,Matrix Reloaded,Film,2003,7.2,680353,HBO Max,Action|Sci-Fi,"Lana Wachowski, Lilly Wachowski"
+tt0417741,Harry Potter and the Half-Blood Prince,Harry Potter e o Príncipe Misterioso,Film,2009,7.6,677029,Prime Video|HBO Max,Adventure|Family|Fantasy,David Yates
+tt1024648,Argo,Argo,Film,2012,7.7,676624,Prime Video|HBO Max,Biography|Drama|History,Ben Affleck
+tt6644200,A Quiet Place,Um Lugar Silencioso,Film,2018,7.5,675650,Netflix,Drama|Horror|Sci-Fi,John Krasinski
+tt6710474,Everything Everywhere All at Once,Tudo em Todo o Lado ao Mesmo Tempo,Film,2022,7.7,667477,Prime Video|HBO Max,Action|Adventure|Comedy,"Daniel Scheinert, Daniel Kwan"
+tt0034583,Casablanca,Casablanca,Film,1942,8.5,664987,HBO Max,Drama|Romance|War,Michael Curtiz
+tt0332452,Troy,Tróia,Film,2004,7.3,655859,Prime Video|HBO Max,Action|Adventure,Wolfgang Petersen
+tt2306299,Vikings,Vikings,Series,2013,8.5,654015,Netflix,Action|Adventure|Drama,Michael Hirst
+tt1343092,The Great Gatsby,O Grande Gatsby,Film,2013,7.2,653287,HBO Max,Drama|Romance,Baz Luhrmann
+tt0796366,Star Trek,Star Trek,Film,2009,7.9,643330,Netflix,Action|Adventure|Sci-Fi,J.J. Abrams
+tt1457767,The Conjuring,The Conjuring - A Evocação,Film,2013,7.5,639599,Netflix|HBO Max,Horror|Mystery|Thriller,James Wan
+tt1570728,"Crazy, Stupid, Love.","Amor, Estúpido e Louco",Film,2011,7.4,634573,HBO Max,Comedy|Drama|Romance,"Glenn Ficarra, John Requa"
+tt0096874,Back to the Future Part II,Regresso ao Futuro II,Film,1989,7.8,634110,Prime Video,Adventure|Comedy|Sci-Fi,Robert Zemeckis
+tt2310332,The Hobbit: The Battle of the Five Armies,O Hobbit - A Batalha dos Cinco Exércitos,Film,2014,7.4,629984,Prime Video,Adventure|Fantasy,Peter Jackson
+tt5180504,The Witcher,The Witcher,Series,2019,7.8,628393,Netflix,Action|Adventure|Drama,Lauren Schmidt Hissrich
+tt0258463,The Bourne Identity,Identidade Desconhecida,Film,2002,7.8,625217,Prime Video,Action|Mystery|Thriller,Doug Liman
+tt6468322,Money Heist,La casa de papel,Series,2017,8.2,624611,Netflix,Action|Crime|Drama,Álex Pina
+tt2713180,Fury,Fúria,Film,2014,7.6,624246,Netflix,Action|Drama|War,David Ayer
+tt1270797,Venom,Venom,Film,2018,6.6,621925,Netflix,Action|Adventure|Sci-Fi,Ruben Fleischer
+tt0185906,Band of Brothers,Irmãos de Armas,Series,2001,9.4,614260,Prime Video|HBO Max,Action|Drama|History,
+tt1872181,The Amazing Spider-Man 2,O Fantástico Homem-Aranha 2: O Poder de Electro,Film,2014,6.6,614194,Netflix,Action|Adventure|Sci-Fi,Marc Webb
+tt12042730,Project Hail Mary,Projeto Hail Mary,Film,2026,8.2,612354,Prime Video,Adventure|Comedy|Sci-Fi,"Phil Lord, Christopher Miller"
+tt1659337,The Perks of Being a Wallflower,As Vantagens de Ser Invisível,Film,2012,7.9,611009,Netflix,Drama,Stephen Chbosky
+tt0141842,The Sopranos,Os Sopranos,Series,1999,9.2,607650,HBO Max,Crime|Drama,David Chase
+tt0356910,Mr. & Mrs. Smith,Mr. e Mrs. Smith,Film,2005,6.5,606542,Netflix,Action|Comedy|Crime,Doug Liman
+tt0412142,House,Dr. House,Series,2004,8.7,604607,Netflix|Prime Video,Drama,David Shore
+tt0441773,Kung Fu Panda,O Panda do Kung Fu,Film,2008,7.6,594540,Prime Video,Action|Adventure|Animation,"Mark Osborne, John Stevenson"
+tt1483013,Oblivion,Esquecido,Film,2013,7.0,594266,Netflix,Action|Adventure|Sci-Fi,Joseph Kosinski
+tt4425200,John Wick: Chapter 2,John Wick 2,Film,2017,7.4,583264,Prime Video,Action|Crime|Thriller,Chad Stahelski
+tt0242653,The Matrix Revolutions,Matrix Revolutions,Film,2003,6.8,583146,HBO Max,Action|Sci-Fi,"Lilly Wachowski, Lana Wachowski"
+tt0367594,Charlie and the Chocolate Factory,Charlie e a Fábrica de Chocolate,Film,2005,6.7,583018,Prime Video|HBO Max,Adventure|Comedy|Family,Tim Burton
+tt2179136,American Sniper,Sniper Americano,Film,2014,7.3,579672,HBO Max,Action|Biography|Drama,Clint Eastwood
+tt11198330,House of the Dragon,House of the Dragon,Series,2022,8.2,579128,HBO Max,Action|Adventure|Drama,"George R.R. Martin, Ryan J. Condal"
+tt0268380,Ice Age,A Idade do Gelo,Film,2002,7.5,576597,Netflix,Adventure|Animation|Comedy,Chris Wedge
+tt0425112,Hot Fuzz,Hot Fuzz - Esquadrão de Província,Film,2007,7.8,576172,Prime Video,Action|Comedy|Mystery,Edgar Wright
+tt1229238,Mission: Impossible - Ghost Protocol,Missão Impossível: Operação Fantasma,Film,2011,7.4,572022,Netflix,Action|Adventure|Thriller,Brad Bird
+tt5753856,Dark,Dark,Series,2017,8.7,569997,Netflix,Crime|Drama|Mystery,"Baran bo Odar, Jantje Friese"
+tt0298148,Shrek 2,Shrek 2,Film,2004,7.4,567817,Netflix|Prime Video,Adventure|Animation|Comedy,"Andrew Adamson, Kelly Asbury, Conrad Vernon"
+tt1663662,Pacific Rim,Batalha do Pacífico,Film,2013,6.9,567382,HBO Max,Action|Adventure|Sci-Fi,Guillermo del Toro
+tt1856010,House of Cards,House of Cards,Series,2013,8.6,565765,Netflix,Drama|Thriller,Beau Willimon
+tt0289879,The Butterfly Effect,Efeito Borboleta,Film,2004,7.6,565522,Netflix,Drama|Sci-Fi|Thriller,"Eric Bress, J. Mackye Gruber"
+tt1951265,The Hunger Games: Mockingjay - Part 1,The Hunger Games: A Revolta - Parte 1,Film,2014,6.6,563276,Prime Video,Action|Adventure|Sci-Fi,Francis Lawrence
+tt1477834,Aquaman,Aquaman,Film,2018,6.8,563259,Netflix|Prime Video|HBO Max,Action|Adventure|Fantasy,James Wan
+tt1677720,Ready Player One,Ready Player One - Jogador 1,Film,2018,7.4,556166,Netflix|Prime Video|Apple TV+|HBO Max,Action|Adventure|Sci-Fi,Steven Spielberg
+tt3397884,Sicario,Sicário - Infiltrado,Film,2015,7.7,555915,Prime Video,Action|Crime|Drama,Denis Villeneuve
+tt0460681,Supernatural,Sobrenatural,Series,2005,8.4,553921,Prime Video|HBO Max,Drama|Fantasy|Horror,Eric Kripke
+tt12593682,Bullet Train,Bullet Train: Comboio Bala,Film,2022,7.3,553758,Netflix,Action|Comedy|Thriller,David Leitch
+tt1632701,Suits,Defesa à Medida,Series,2011,8.4,553631,Netflix|Prime Video,Comedy|Drama,Aaron Korsh
+tt3183660,Fantastic Beasts and Where to Find Them,Monstros Fantásticos e Onde Encontrá-los,Film,2016,7.2,548717,Prime Video|HBO Max,Adventure|Family|Fantasy,David Yates
+tt0448157,Hancock,Hancock,Film,2008,6.4,546361,Netflix,Action|Comedy|Drama,Peter Berg
+tt31193180,Sinners,Pecadores,Film,2025,7.5,546255,Netflix,Horror,Ryan Coogler
+tt1895587,Spotlight,O Caso Spotlight,Film,2015,8.1,544066,Prime Video,Biography|Crime|Drama,Tom McCarthy
+tt2707408,Narcos,Narcos,Series,2015,8.7,540531,Netflix,Biography|Crime|Drama,"Chris Brancato, Doug Miro, Carlo Bernard"
+tt11564570,Glass Onion,Glass Onion: Um Mistério Knives Out,Film,2022,7.1,538385,Netflix,Comedy|Crime|Drama,Rian Johnson
+tt1568346,The Girl with the Dragon Tattoo,Millennium 1: Os Homens Que Odeiam as Mulheres,Film,2011,7.8,537339,Prime Video,Crime|Drama|Mystery,David Fincher
+tt0327056,Mystic River,Mystic River,Film,2003,7.9,537000,HBO Max,Crime|Drama|Mystery,Clint Eastwood
+tt1723121,We're the Millers,Trip de Família,Film,2013,7.0,534077,Netflix,Comedy|Crime,Rawson Marshall Thurber
+tt0139654,Training Day,Dia de Treino,Film,2001,7.8,530636,Netflix,Crime|Drama|Thriller,Antoine Fuqua
+tt0347149,Howl's Moving Castle,O Castelo Andante,Film,2004,8.2,526664,Netflix,Adventure|Animation|Family,宮崎駿
+tt0117060,Mission: Impossible,Missão - Impossível,Film,1996,7.2,526645,Netflix,Action|Adventure|Thriller,Brian De Palma
+tt0372183,The Bourne Supremacy,Supremacia,Film,2004,7.7,521308,Prime Video,Action|Mystery|Thriller,Paul Greengrass
+tt0407304,War of the Worlds,Guerra dos Mundos,Film,2005,6.6,517827,HBO Max,Action|Adventure|Sci-Fi,Steven Spielberg
+tt2283362,Jumanji: Welcome to the Jungle,Jumanji: Bem-Vindos à Selva,Film,2017,6.9,516687,Prime Video,Action|Adventure|Comedy,Jake Kasdan
+tt13443470,Wednesday,Wednesday,Series,2022,8.0,515913,Netflix,Comedy|Crime|Fantasy,"Miles Millar, Alfred Gough"
+tt0325710,The Last Samurai,O Último Samurai,Film,2003,7.8,515311,HBO Max,Action|Drama,Edward Zwick
+tt1408101,Star Trek Into Darkness,Além da Escuridão: Star Trek,Film,2013,7.7,514162,Netflix,Action|Adventure|Sci-Fi,J.J. Abrams
+tt0120616,The Mummy,A Múmia,Film,1999,7.1,513054,Netflix|Prime Video,Action|Adventure|Fantasy,Stephen Sommers
+tt0974015,Justice League,Liga da Justiça,Film,2017,6.0,512764,Netflix|Prime Video|HBO Max,Sci-Fi,Zack Snyder
+tt0405422,The 40-Year-Old Virgin,Virgem aos 40 Anos,Film,2005,7.1,511440,Netflix,Comedy|Romance,Judd Apatow
+tt1355644,Passengers,Passageiros,Film,2016,7.0,509078,Netflix,Drama|Romance|Sci-Fi,Morten Tyldum
+tt1515091,Sherlock Holmes: A Game of Shadows,Sherlock Holmes: Jogo de Sombras,Film,2011,7.4,507413,Prime Video|HBO Max,Action|Adventure|Mystery,Guy Ritchie
+tt0830515,Quantum of Solace,007: Quantum of Solace,Film,2008,6.5,507061,Prime Video,Action|Adventure|Mystery,Marc Forster
+tt2379713,Spectre,007 Spectre,Film,2015,6.8,505383,Prime Video,Action|Adventure|Thriller,Sam Mendes
+tt2382320,No Time to Die,007: Sem Tempo para Morrer,Film,2021,7.3,499152,Prime Video,Action|Adventure|Thriller,Cary Joji Fukunaga
+tt1535108,Elysium,Elysium,Film,2013,6.6,497346,Netflix,Action|Drama|Sci-Fi,Neill Blomkamp
+tt0765429,American Gangster,Gangster Americano,Film,2007,7.8,497210,Prime Video,Biography|Crime|Drama,Ridley Scott
+tt0119698,Princess Mononoke,A Princesa Mononoke,Film,1997,8.3,495278,Netflix,Adventure|Animation|Fantasy,宮崎駿
+tt1499658,Horrible Bosses,Chefes Intragáveis,Film,2011,6.9,493986,Netflix|HBO Max,Comedy|Crime,Seth Gordon
+tt0382625,The Da Vinci Code,O Código Da Vinci,Film,2006,6.7,492908,Netflix,Mystery|Thriller,Ron Howard
+tt6146586,John Wick: Chapter 3 - Parabellum,John Wick 3 - Implacável,Film,2019,7.4,492274,Prime Video,Action|Crime|Thriller,Chad Stahelski
+tt1637688,In Time,Sem Tempo,Film,2011,6.7,491739,Prime Video,Action|Sci-Fi|Thriller,Andrew Niccol
+tt0351283,Madagascar,Madagáscar,Film,2005,7.0,490849,Prime Video,Adventure|Animation|Comedy,"Eric Darnell, Tom McGrath"
+tt0119567,The Lost World: Jurassic Park,O Mundo Perdido: Jurassic Park,Film,1997,6.6,486114,Prime Video,Action|Adventure|Sci-Fi,Steven Spielberg
+tt1302006,The Irishman,O Irlandês,Film,2019,7.8,483439,Netflix,Biography|Crime|Drama,Martin Scorsese
+tt0110475,The Mask,A Máscara,Film,1994,7.0,481959,HBO Max,Comedy|Crime|Fantasy,Chuck Russell
+tt10986410,Ted Lasso,Ted Lasso,Series,2020,8.7,481369,Apple TV+,Comedy|Sport,"Bill Lawrence, Jason Sudeikis, Joe Kelly, Brendan Hunt"
+tt2802850,Fargo,Fargo,Series,2014,8.8,479163,Prime Video,Crime|Drama|Thriller,Noah Hawley
+tt4158110,Mr. Robot,Mr. Robot,Series,2015,8.5,478432,Prime Video,Crime|Drama|Thriller,Sam Esmail
+tt1605783,Midnight in Paris,Meia-Noite em Paris,Film,2011,7.6,475923,Prime Video,Comedy|Fantasy|Romance,Woody Allen
+tt0032138,The Wizard of Oz,O Feiticeiro de Oz,Film,1939,8.1,475616,HBO Max,Adventure|Family|Fantasy,Victor Fleming
+tt0105695,Unforgiven,Imperdoável,Film,1992,8.2,475565,HBO Max,Drama|Western,Clint Eastwood
+tt8367814,The Gentlemen,The Gentlemen - Senhores do Crime,Film,2019,7.8,473482,Prime Video,Action|Comedy|Crime,Guy Ritchie
+tt0831387,Godzilla,Godzilla,Film,2014,6.4,471227,HBO Max,Action|Adventure|Sci-Fi,Gareth Edwards
+tt0232500,The Fast and the Furious,Velocidade Furiosa,Film,2001,6.8,470456,Netflix|Prime Video,Action|Crime|Thriller,Rob Cohen
+tt6334354,The Suicide Squad,O Esquadrão Suicida,Film,2021,7.2,470100,Netflix|HBO Max,Action|Adventure|Comedy,James Gunn
+tt2193021,Arrow,Arrow,Series,2012,7.5,464694,Prime Video,Action|Adventure|Crime,"Andrew Kreisberg, Greg Berlanti, Marc Guggenheim"
+tt11126994,Arcane,Arcane,Series,2021,9.0,463032,Netflix,Action|Adventure|Animation,"Christian Linke, Alex Yee"
+tt1399103,Transformers: Dark of the Moon,Transformers 3,Film,2011,6.2,462865,Netflix,Action|Adventure|Comedy,Michael Bay
+tt0417299,Avatar: The Last Airbender,Avatar: O Último Airbender,Series,2005,9.3,462358,Netflix,Action|Adventure|Animation,"Michael Dante DiMartino, Bryan Konietzko"
+tt1055369,Transformers: Revenge of the Fallen,Transformers: Retaliação,Film,2009,6.0,461221,Netflix,Action|Adventure|Sci-Fi,Michael Bay
+tt0117571,Scream,Gritos,Film,1996,7.5,460576,Netflix,Horror|Mystery,Wes Craven
+tt30144839,One Battle After Another,Batalha Atrás de Batalha,Film,2025,7.6,460511,HBO Max,Crime|Thriller,Paul Thomas Anderson
+tt5950044,Superman,Superman,Film,2025,7.0,456623,Netflix,Action|Adventure|Sci-Fi,James Gunn
+tt1517451,A Star Is Born,Assim Nasce Uma Estrela,Film,2018,7.6,455262,HBO Max,Drama|Music|Romance,Bradley Cooper
+tt2381249,Mission: Impossible - Rogue Nation,Missão: Impossível - Nação Secreta,Film,2015,7.4,452383,Netflix,Action|Adventure|Thriller,Christopher McQuarrie
+tt2820852,Furious 7,Velocidade Furiosa 7,Film,2015,7.1,447334,Netflix|Prime Video,Action|Adventure|Thriller,James Wan
+tt1905041,Fast & Furious 6,Velocidade Furiosa 6,Film,2013,7.0,446884,Netflix|Prime Video,Action|Thriller,Justin Lin
+tt0120663,Eyes Wide Shut,De Olhos Bem Fechados,Film,1999,7.5,446452,Prime Video|HBO Max,Drama|Mystery|Thriller,Stanley Kubrick
+tt0306414,The Wire,The Wire,Series,2002,9.3,445020,HBO Max,Crime|Drama|Thriller,David Simon
+tt0349903,Ocean's Twelve,Ocean's Twelve,Film,2004,6.5,444701,HBO Max,Crime|Thriller,Steven Soderbergh
+tt0096283,My Neighbor Totoro,O Meu Vizinho Totoro,Film,1988,8.1,444169,Netflix,Adventure|Animation|Family,宮崎駿
+tt1596343,Fast Five,Velocidade Furiosa 5,Film,2011,7.3,441078,Netflix|Prime Video,Action|Crime|Thriller,Justin Lin
+tt0096895,Batman,Batman,Film,1989,7.5,438710,HBO Max,Crime,Tim Burton
+tt0454848,Inside Man,Infiltrado,Film,2006,7.6,432266,Netflix,Crime|Drama|Mystery,Spike Lee
+tt0317919,Mission: Impossible III,Missão - Impossível 3,Film,2006,6.9,431069,Netflix,Action|Adventure|Thriller,J.J. Abrams
+tt2737304,Bird Box,Às Cegas,Film,2018,6.6,430436,Netflix,Horror|Mystery|Sci-Fi,Susanne Bier
+tt1951266,The Hunger Games: Mockingjay - Part 2,The Hunger Games: A Revolta - Parte 2,Film,2015,6.6,430338,Prime Video,Action|Adventure|Sci-Fi,Francis Lawrence
+tt3799694,The Nice Guys,Bons Rapazes,Film,2016,7.4,429566,Netflix|Prime Video|HBO Max,Action|Comedy|Crime,Shane Black
+tt26581740,Weapons,Hora do Desaparecimento,Film,2025,7.4,429275,Netflix,Horror|Mystery,Zach Cregger
+tt0328107,Man on Fire,Homem em Fúria,Film,2004,7.7,428908,Prime Video,Action|Crime|Drama,Tony Scott
+tt2467372,Brooklyn Nine-Nine,Brooklyn Nine-Nine,Series,2013,8.4,427784,Netflix,Comedy|Crime,"Daniel J. Goor, Michael Schur"
+tt4912910,Mission: Impossible - Fallout,Missão: Impossível - Fallout,Film,2018,7.7,427597,Netflix,Action|Adventure|Thriller,Christopher McQuarrie
+tt0094721,Beetlejuice,Beetlejuice: Os Fantasmas Divertem-se,Film,1988,7.4,427089,Netflix|HBO Max,Comedy|Fantasy,Tim Burton
+tt10366206,John Wick: Chapter 4,John Wick: Capítulo 4,Film,2023,7.6,423842,Prime Video,Action|Crime|Thriller,Chad Stahelski
+tt1490017,The Lego Movie,O Filme Lego,Film,2014,7.7,423833,Prime Video|HBO Max,Action|Adventure|Animation,"Phil Lord, Christopher Miller"
+tt0343660,50 First Dates,A Minha Namorada Tem Amnésia,Film,2004,6.8,423559,Netflix,Comedy|Drama|Romance,Peter Segal
+tt0448115,Shazam!,Shazam!,Film,2019,7.0,421442,Netflix|HBO Max,Action|Adventure|Comedy,David F. Sandberg
+tt0120755,Mission: Impossible II,Missão - Impossível 2,Film,2000,6.1,420792,Netflix,Action|Adventure|Thriller,吴宇森
+tt0477347,Night at the Museum,"À Noite, no Museu",Film,2006,6.5,419843,Netflix,Adventure|Comedy|Family,Shawn Levy
+tt11280740,Severance,Separação,Series,2022,8.6,417205,Apple TV+,Drama|Mystery|Sci-Fi,Dan Erickson
+tt0360486,Constantine,Constantine,Film,2005,7.0,416812,HBO Max,Action|Fantasy|Horror,Francis Lawrence
+tt1068680,Yes Man,Sim!,Film,2008,6.8,411802,Netflix|Prime Video,Comedy|Romance,Peyton Reed
+tt5290382,Mindhunter,MINDHUNTER,Series,2017,8.6,410765,Netflix,Crime|Drama|Mystery,Joe Penhall
+tt7888964,Nobody,Ninguém,Film,2021,7.4,410323,Prime Video,Action|Crime|Drama,Илья Найшуллер
+tt1646971,How to Train Your Dragon 2,Como Treinares o Teu Dragão 2,Film,2014,7.8,409888,Netflix|Prime Video,Action|Adventure|Animation,Dean DeBlois
+tt12637874,Fallout,Fallout,Series,2024,8.3,408633,Prime Video,Action|Adventure|Drama,"Graham Wagner, Geneva Robertson-Dworet"
+tt7767422,Sex Education,Sex Education,Series,2019,8.2,407321,Netflix,Comedy|Drama|Romance,Laurie Nunn
+tt1041829,The Proposal,A Proposta,Film,2009,6.8,407165,Apple TV+,Comedy|Drama|Romance,Anne Fletcher
+tt2140479,The Accountant,The Accountant - Acerto de Contas,Film,2016,7.3,406771,Netflix|Prime Video|Apple TV+|HBO Max,Action|Crime|Drama,Gavin O'Connor
+tt6857112,Us,Nós,Film,2019,6.8,404124,Prime Video,Horror|Mystery|Thriller,Jordan Peele
+tt16311594,F1: The Movie,F1 - O Filme,Film,2025,7.6,404101,Apple TV+,Drama|Sport,Joseph Kosinski
+tt5071412,Ozark,Ozark,Series,2017,8.4,403428,Netflix,Crime|Drama|Thriller,"Bill Dubuque, Mark Williams"
+tt0095327,Grave of the Fireflies,O Túmulo dos Pirilampos,Film,1988,8.5,402386,Netflix,Animation|Drama|War,高畑勲
+tt4052886,Lucifer,Lucifer,Series,2016,8.0,400769,Netflix,Crime|Drama|Fantasy,Tom Kapinos
+tt22084616,Spider-Man: Brand New Day,Homem-Aranha: Um Novo Dia,Film,2026,7.9,399077,Netflix,Action|Adventure,Destin Daniel Cretton
+tt0790724,Jack Reacher,Jack Reacher,Film,2012,7.0,397879,Netflix,Action|Thriller,Christopher McQuarrie
+tt0496806,Ocean's Thirteen,Ocean's 13,Film,2007,6.9,392889,HBO Max,Crime|Thriller,Steven Soderbergh
+tt1405406,The Vampire Diaries,Diários do Vampiro,Series,2009,7.7,392254,Netflix|Prime Video|HBO Max,Drama|Fantasy|Horror,"Julie Plec, Kevin Williamson"
+tt0098904,Seinfeld,Seinfeld,Series,1989,8.8,391085,Netflix,Comedy,"Jerry Seinfeld, Larry David"
+tt1796960,Homeland,Segurança Nacional,Series,2011,8.3,390698,Netflix,Crime|Drama|Mystery,"Alex Gansa, Howard Gordon"
+tt4881806,Jurassic World: Fallen Kingdom,Mundo Jurássico: Reino Caído,Film,2018,6.2,390497,Prime Video,Action|Adventure|Sci-Fi,J. A. Bayona
+tt3107288,The Flash,The Flash,Series,2014,7.4,390405,Netflix,Action|Adventure|Drama,"Geoff Johns, Greg Berlanti, Andrew Kreisberg"
+tt0112471,Before Sunrise,Antes do Amanhecer,Film,1995,8.1,387591,HBO Max,Comedy|Drama|Romance,Richard Linklater
+tt0110148,Interview with the Vampire: The Vampire Chronicles,Entrevista com o Vampiro,Film,1994,7.5,384188,HBO Max,Drama|Fantasy|Horror,Neil Jordan
+tt0887883,Burn After Reading,Destruir Depois de Ler,Film,2008,7.0,382493,Prime Video,Comedy|Crime|Drama,"Ethan Coen, Joel Coen"
+tt3731562,Kong: Skull Island,Kong: Ilha da Caveira,Film,2017,6.7,381688,Netflix|Prime Video|HBO Max,Action|Adventure|Fantasy,Jordan Vogt-Roberts
+tt2788710,The Interview,Uma Entrevista de Loucos,Film,2014,6.5,381454,Prime Video,Action|Adventure|Comedy,"Evan Goldberg, Seth Rogen"
+tt7335184,You,Tu,Series,2018,7.6,379329,Netflix,Crime|Drama|Romance,"Greg Berlanti, Sera Gamble"
+tt0163025,Jurassic Park III,Parque Jurássico III,Film,2001,6.0,378570,Prime Video,Action|Adventure|Sci-Fi,Joe Johnston
+tt7653254,Marriage Story,Marriage Story,Film,2019,7.9,377737,Netflix,Drama|Romance,Noah Baumbach
+tt7660850,Succession,Succession,Series,2018,8.8,374101,HBO Max,Comedy|Drama,Jesse Armstrong
+tt0457939,The Holiday,O Amor Não Tira Férias,Film,2006,7.0,373974,Prime Video,Comedy|Romance,Nancy Meyers
+tt0209163,The Mummy Returns,O Regresso da Múmia,Film,2001,6.4,373493,Netflix|Prime Video,Action|Adventure|Fantasy,Stephen Sommers
+tt0413267,Shrek the Third,Shrek o Terceiro,Film,2007,6.1,367913,Netflix|Prime Video,Adventure|Animation|Comedy,Chris Miller
+tt7349950,It: Chapter Two,It: Capítulo 2,Film,2019,6.5,367889,HBO Max,Drama|Fantasy|Horror,Andy Muschietti
+tt0238380,Equilibrium,Equilibrium,Film,2002,7.3,366942,Netflix,Action|Drama|Sci-Fi,Kurt Wimmer
+tt1302011,Kung Fu Panda 2,O Panda do Kung Fu 2,Film,2011,7.3,366701,Prime Video,Action|Adventure|Animation,Jennifer Yuh Nelson
+tt5727208,Uncut Gems,Diamante Bruto,Film,2019,7.4,365190,Netflix,Crime|Drama|Thriller,"Benny Safdie, Josh Safdie"
+tt1193138,Up in the Air,Nas Nuvens,Film,2009,7.4,364072,Prime Video|HBO Max,Comedy|Drama|Romance,Jason Reitman
+tt0119008,Donnie Brasco,Donnie Brasco,Film,1997,7.7,363157,Netflix,Biography|Crime|Drama,Mike Newell
+tt7991608,Red Notice,Aviso Vermelho,Film,2021,6.3,363106,Netflix,Action|Comedy|Thriller,Rawson Marshall Thurber
+tt1638355,The Man from U.N.C.L.E.,O Agente da U.N.C.L.E.,Film,2015,7.2,363031,Netflix|Prime Video,Action|Adventure|Comedy,Guy Ritchie
+tt0031381,Gone with the Wind,E Tudo o Vento Levou,Film,1939,8.2,360726,HBO Max,Drama|Romance|War,Victor Fleming
+tt6741278,Invincible,INVENCÍVEL,Series,2021,8.7,357332,Prime Video,Action|Adventure|Animation,
+tt9243946,El Camino,El Camino: Um Filme Breaking Bad,Film,2019,7.3,357060,Netflix,Crime|Drama|Thriller,Vince Gilligan
+tt0103776,Batman Returns,Batman Regressa,Film,1992,7.1,355074,HBO Max,Action|Crime|Fantasy,Tim Burton
+tt3065204,The Conjuring 2,The Conjuring 2 - A Evocação,Film,2016,7.3,353283,Netflix|Prime Video|HBO Max,Horror|Mystery|Thriller,James Wan
+tt0319343,Elf,Elf - O Falso Duende,Film,2003,7.1,352057,Netflix|Prime Video,Adventure|Comedy|Family,Jon Favreau
+tt1016150,All Quiet on the Western Front,A Oeste Nada de Novo,Film,2022,7.8,351255,Netflix,Drama|War,Edward Berger
+tt2004420,Neighbors,Má Vizinhança,Film,2014,6.3,350653,Netflix,Comedy,Nicholas Stoller
+tt4550098,Nocturnal Animals,Animais Noturnos,Film,2016,7.4,350218,Netflix,Drama|Thriller,Tom Ford
+tt1312221,Frankenstein,Frankenstein,Film,2025,7.4,349604,Netflix,Drama|Fantasy|Horror,Guillermo del Toro
+tt0367279,Arrested Development,Arrested Development - De Mal a Pior,Series,2003,8.6,348491,Netflix,Comedy,Mitchell Hurwitz
+tt1837492,13 Reasons Why,Por Treze Razões,Series,2017,7.4,345275,Netflix,Drama|Mystery|Thriller,"Brian Yorkey, Jay Asher"
+tt0195714,Final Destination,O Último Destino,Film,2000,6.7,344573,Netflix|HBO Max,Horror|Thriller,James Wong
+tt1013752,Fast & Furious,Velozes e Furiosos,Film,2009,6.5,343034,Netflix|Prime Video,Action|Thriller,Justin Lin
+tt3076658,Creed,Creed: O Legado de Rocky,Film,2015,7.6,342710,Prime Video,Action|Drama|Sport,Ryan Coogler
+tt6763664,The Haunting of Hill House,A Maldição de Hill House,Series,2018,8.5,342707,Netflix,Drama|Horror|Mystery,Mike Flanagan
+tt0119822,As Good as It Gets,Melhor É Impossível,Film,1997,7.7,341912,Prime Video,Comedy|Drama|Romance,James L. Brooks
+tt0463985,The Fast and the Furious: Tokyo Drift,Velocidade Furiosa - Ligação Tóquio,Film,2006,6.1,341801,Netflix|Prime Video,Action|Crime|Thriller,Justin Lin
+tt1586680,Shameless,No Limite,Series,2011,8.5,341751,Netflix|Prime Video|HBO Max,Comedy|Drama,"Paul Abbott, John Wells"
+tt2372162,Orange Is the New Black,Orange Is the New Black,Series,2013,8.0,339857,Netflix,Comedy|Crime|Drama,Jenji Kohan
+tt13406094,The White Lotus,The White Lotus,Series,2021,8.0,339376,HBO Max,Comedy|Drama|Mystery,Mike White
+tt0120812,Rush Hour,Hora de Ponta,Film,1998,7.1,338671,Prime Video|HBO Max,Action|Comedy|Crime,Brett Ratner
+tt0170016,How the Grinch Stole Christmas,Grinch,Film,2000,6.4,338656,Netflix|Prime Video,Comedy|Family|Fantasy,Ron Howard
+tt1152836,Public Enemies,Inimigos Públicos,Film,2009,6.9,338548,Prime Video,Biography|Crime|Drama,Michael Mann
+tt4123430,Fantastic Beasts: The Crimes of Grindelwald,Monstros Fantásticos: Os Crimes de Grindelwald,Film,2018,6.5,337457,Prime Video|HBO Max,Adventure|Family|Fantasy,David Yates
+tt0251127,How to Lose a Guy in 10 Days,Como Perder um Homem em 10 Dias,Film,2003,6.6,336931,Netflix,Comedy|Romance,Donald Petrie
+tt1598778,Contagion,Contágio,Film,2011,6.8,336040,Netflix,Drama|Thriller,Steven Soderbergh
+tt9603212,Mission: Impossible - Dead Reckoning Part One,Missão: Impossível - Ajuste de Contas Parte Um,Film,2023,7.6,335668,Prime Video,Action|Adventure|Thriller,Christopher McQuarrie
+tt8228288,The Platform,A Plataforma,Film,2019,7.0,333115,Netflix,Horror|Mystery|Sci-Fi,Galder Gaztelu-Urrutia
+tt1253863,300: Rise of an Empire,300: O Início de um Império,Film,2014,6.2,333046,Netflix|HBO Max,Action|Adventure|Drama,Noam Murro
+tt0322259,2 Fast 2 Furious,Velocidade + Furiosa,Film,2003,6.0,333001,Netflix|Prime Video,Action|Crime|Thriller,John Singleton
+tt0089218,The Goonies,Os Goonies,Film,1985,7.7,332921,HBO Max,Adventure|Comedy|Family,Richard Donner
+tt8332922,A Quiet Place Part II,Um Lugar Silencioso 2,Film,2020,7.2,332591,Netflix,Drama|Horror|Sci-Fi,John Krasinski
+tt1194173,The Bourne Legacy,O Legado de Bourne,Film,2012,6.6,331841,Prime Video,Action|Adventure|Thriller,Tony Gilroy
+tt12037194,Furiosa: A Mad Max Saga,Furiosa: Uma Saga Mad Max,Film,2024,7.4,331529,Prime Video|HBO Max,Action|Adventure|Sci-Fi,George Miller
+tt9288030,Reacher,Reacher,Series,2022,8.0,330937,Prime Video,Action|Crime|Drama,Nick Santora
+tt0808151,Angels & Demons,Anjos e Demónios,Film,2009,6.7,330180,Netflix,Mystery|Thriller,Ron Howard
+tt8772296,Euphoria,Euphoria,Series,2019,8.1,328790,HBO Max,Drama,Sam Levinson
+tt1091191,Lone Survivor,O Sobrevivente,Film,2013,7.5,328104,Prime Video,Action|Biography|Drama,Peter Berg
+tt1192628,Rango,Rango,Film,2011,7.3,326710,Netflix,Action|Adventure|Animation,Gore Verbinski
+tt4236770,Yellowstone,Yellowstone,Series,2018,8.6,326486,Netflix|Prime Video,Drama|Western,"Taylor Sheridan, John Linson"
+tt0438097,Ice Age: The Meltdown,A Idade do Gelo 2: Descongelados,Film,2006,6.8,324519,Netflix,Adventure|Animation|Comedy,Carlos Saldanha
+tt0196229,Zoolander,Zoolander,Film,2001,6.5,322601,HBO Max,Comedy,Ben Stiller
+tt31806037,Adolescence,Adolescência,Series,2025,8.1,322549,Netflix,Crime|Drama|Thriller,"Stephen Graham, Jack Thorne"
+tt1375670,Grown Ups,Miúdos e Graúdos,Film,2010,6.0,321991,Netflix,Comedy,Dennis Dugan
+tt0381681,Before Sunset,Antes do Anoitecer,Film,2004,8.1,321958,HBO Max,Drama|Romance,Richard Linklater
+tt1266020,Parks and Recreation,Parks and Recreation,Series,2009,8.6,321816,Prime Video,Comedy,"Michael Schur, Greg Daniels"
+tt14392248,Aspirants,आस्पिरेंट्स,Series,2021,9.1,320438,Prime Video,Drama,"Arunabh Kumar, Shreyansh Pandey, Deepesh Sumitra Jagdish"
+tt1312171,The Umbrella Academy,Umbrella Academy,Series,2019,7.8,320063,Netflix,Action|Adventure|Comedy,Steve Blackman
+tt0203009,Moulin Rouge!,Moulin Rouge!,Film,2001,7.5,318509,Netflix,Drama|Musical|Romance,Baz Luhrmann
+tt0187393,The Patriot,O Patriota,Film,2000,7.2,318181,Netflix,Action|Drama|War,Roland Emmerich
+tt1735898,Snow White and the Huntsman,A Branca de Neve e o Caçador,Film,2012,6.1,318086,Netflix,Action|Adventure|Drama,Rupert Sanders
+tt2361509,The Intern,O Estagiário,Film,2015,7.1,317629,Netflix,Comedy|Drama,Nancy Meyers
+tt5537002,Killers of the Flower Moon,Assassinos da Lua das Flores,Film,2023,7.5,317273,Apple TV+,Crime|Drama|History,Martin Scorsese
+tt1439629,Community,Community,Series,2009,8.5,316665,Netflix,Comedy,Dan Harmon
+tt28607951,Anora,Anora,Film,2024,7.4,315862,Prime Video,Comedy|Drama|Romance,Sean Baker
+tt1386588,The Other Guys,Agentes de Reserva,Film,2010,6.7,315336,Netflix,Action|Comedy|Crime,Adam McKay
+tt0795421,Mamma Mia!,Mamma Mia!,Film,2008,6.5,314533,Apple TV+,Comedy|Musical|Romance,Phyllida Lloyd
+tt13833688,The Whale,A Baleia,Film,2022,7.6,313523,HBO Max,Drama,Darren Aronofsky
+tt2005151,War Dogs,Os Traficantes,Film,2016,7.1,313129,Netflix|Prime Video,Biography|Comedy|Crime,Todd Phillips
+tt6443346,Black Adam,Black Adam,Film,2022,6.1,311323,Netflix|HBO Max,Action|Adventure|Fantasy,Jaume Collet Serra
+tt1464335,Uncharted,Uncharted,Film,2022,6.3,311042,Netflix,Action|Adventure,Ruben Fleischer
+tt2302755,Olympus Has Fallen,Assalto à Casa Branca,Film,2013,6.5,310312,Prime Video,Action|Thriller,Antoine Fuqua
+tt2661044,The 100,The 100,Series,2014,7.5,310149,Prime Video,Action|Drama|Mystery,Jason Rothenberg
+tt0053291,Some Like It Hot,Quanto Mais Quente Melhor,Film,1959,8.2,309234,Prime Video,Comedy|Music|Romance,Billy Wilder
+tt5834204,The Handmaid's Tale,A História de Uma Serva,Series,2017,8.3,307760,Prime Video,Drama|Sci-Fi|Thriller,Bruce Miller
+tt2741602,The Blacklist,A Lista Negra,Series,2013,7.9,306146,Netflix,Crime|Drama|Mystery,Jon Bokenkamp
+tt0348150,Superman Returns,Super-Homem: O Regresso,Film,2006,6.1,305841,Netflix|HBO Max,Action|Adventure|Sci-Fi,Bryan Singer
+tt1650554,Kick-Ass 2,Kick-Ass 2: Agora é a Doer,Film,2013,6.5,303249,Netflix,Action|Comedy|Crime,Jeff Wadlow
+tt0369179,Two and a Half Men,Dois Homens e Meio,Series,2003,7.1,302465,Prime Video,Comedy|Romance,"Lee Aronsohn, Chuck Lorre"
+tt0117381,Primal Fear,A Raiz do Medo,Film,1996,7.7,302374,Prime Video,Crime|Drama|Mystery,Gregory Hoblit
+tt0309698,Identity,Identidade Misteriosa,Film,2003,7.3,300673,Netflix,Mystery|Thriller,James Mangold
+tt0955308,Robin Hood,Robin Hood,Film,2010,6.6,300331,Netflix,Action|Adventure|Drama,Ridley Scott
+tt0087800,A Nightmare on Elm Street,Pesadelo em Elm Street,Film,1984,7.4,299672,HBO Max,Horror,Wes Craven
+tt18412256,Alien: Romulus,Alien: Romulus,Film,2024,7.1,299096,HBO Max,Horror|Sci-Fi|Thriller,Fede Álvarez
+tt2381941,Focus,Focus,Film,2015,6.6,298849,Netflix,Comedy|Crime|Drama,"Glenn Ficarra, John Requa"
+tt1077368,Dark Shadows,Sombras da Escuridão,Film,2012,6.2,298721,Netflix,Comedy|Fantasy|Horror,Tim Burton
+tt27497448,A Knight of the Seven Kingdoms,A Knight of the Seven Kingdoms,Series,2026,8.6,296456,HBO Max,Adventure|Drama|Fantasy,"George R.R. Martin, Ira Parker"
+tt8936646,Extraction,Tyler Rake: Operação de Resgate,Film,2020,6.8,296305,Netflix,Action|Crime|Thriller,Sam Hargrave
+tt0075686,Annie Hall,Annie Hall,Film,1977,7.9,293788,Prime Video,Comedy|Romance,Woody Allen
+tt0448134,Sunshine,Missão Solar,Film,2007,7.2,293147,Apple TV+,Sci-Fi|Thriller,Danny Boyle
+tt1080016,Ice Age: Dawn of the Dinosaurs,A Idade do Gelo 3: Despertar dos Dinossauros,Film,2009,6.9,291957,Netflix,Adventure|Animation|Comedy,Carlos Saldanha
+tt20215234,Conclave,Conclave,Film,2024,7.4,291861,Prime Video,Drama|Thriller,Edward Berger
+tt0113189,GoldenEye,007 - GoldenEye,Film,1995,7.2,291171,Prime Video,Action|Adventure|Thriller,Martin Campbell
+tt0243155,Bridget Jones's Diary,O Diário de Bridget Jones,Film,2001,6.8,291123,Netflix,Comedy|Drama|Romance,Sharon Maguire
+tt0045152,Singin' in the Rain,Serenata à Chuva,Film,1952,8.3,287675,HBO Max,Comedy|Musical|Romance,"Stanley Donen, Gene Kelly"
+tt7713068,Birds of Prey and the Fantabulous Emancipation of One Harley Quinn,Birds of Prey (E a Fantabulástica Emancipação de uma Harley Quinn),Film,2020,6.0,287482,Netflix|HBO Max,Action|Comedy|Crime,Cathy Yan
+tt4786824,The Crown,The Crown,Series,2016,8.6,286987,Netflix,Biography|Drama|History,Peter Morgan
+tt5040012,Nosferatu,Nosferatu,Film,2024,7.1,284599,Prime Video,Fantasy|Horror|Mystery,Robert Eggers
+tt1798684,Southpaw,Southpaw: Coração de Aço,Film,2015,7.3,284355,Prime Video,Action|Drama|Sport,Antoine Fuqua
+tt0396171,Perfume: The Story of a Murderer,O Perfume - História de um Assassino,Film,2006,7.5,282279,Prime Video,Crime|Drama|Fantasy,Tom Tykwer
+tt5442430,Life,Vida Inteligente,Film,2017,6.6,282156,Netflix,Horror|Sci-Fi|Thriller,Daniel Espinosa
+tt1649418,The Gray Man,The Gray Man: O Agente Oculto,Film,2022,6.5,281335,Netflix,Action|Mystery|Thriller,"Joe Russo, Anthony Russo"
+tt4630562,The Fate of the Furious,Velocidade Furiosa 8,Film,2017,6.6,280769,Netflix|Prime Video,Action|Crime|Thriller,F. Gary Gray
+tt0087363,Gremlins,Gremlins - O Pequeno Monstro,Film,1984,7.3,280330,Netflix|HBO Max,Comedy|Fantasy|Horror,Joe Dante
+tt0353969,Memories of Murder,Memórias de Um Assassino,Film,2003,8.1,279647,Prime Video|HBO Max,Crime|Drama|Mystery,Bong Joon-ho
+tt0106179,The X-Files,Ficheiros secretos,Series,1993,8.6,279494,Prime Video,Adventure|Crime|Drama,Chris Carter
+tt0098635,When Harry Met Sally...,Um Amor Inevitável,Film,1989,7.7,278981,Prime Video,Comedy|Drama|Romance,Rob Reiner
+tt0335345,The Passion of the Christ,A Paixão de Cristo,Film,2004,7.3,278786,Netflix,Drama,Mel Gibson
+tt1401152,Unknown,Sem Identidade,Film,2011,6.8,278636,Netflix,Action|Mystery|Thriller,Jaume Collet Serra
+tt1684562,The Fall Guy,Profissão: Perigo,Film,2024,6.8,278077,Netflix,Action|Comedy|Drama,David Leitch
+tt0134119,The Talented Mr. Ripley,O Talentoso Mr. Ripley,Film,1999,7.4,277895,HBO Max,Crime|Drama|Thriller,Anthony Minghella
+tt0338348,The Polar Express,Polar Express,Film,2004,6.6,276234,Netflix|HBO Max,Adventure|Animation|Family,Robert Zemeckis
+tt2908446,The Divergent Series: Insurgent,A Série Divergente: Insurgente,Film,2015,6.2,275935,Prime Video,Action|Adventure|Romance,Robert Schwentke
+tt17351924,Saltburn,Saltburn,Film,2023,7.0,274569,Prime Video,Comedy|Drama|Thriller,Emerald Fennell
+tt0844441,True Blood,Sangue Fresco,Series,2008,7.9,274510,Prime Video|HBO Max,Drama|Fantasy|Mystery,Alan Ball
+tt0103874,Dracula,Drácula de Bram Stoker,Film,1992,7.4,273997,Netflix,Fantasy|Horror|Romance,Francis Ford Coppola
+tt1119644,Fringe,Fringe,Series,2008,8.4,273938,Prime Video,Drama|Mystery|Sci-Fi,"Alex Kurtzman, Roberto Orci, J.J. Abrams"
+tt5034838,Godzilla vs. Kong,Godzilla vs. Kong,Film,2021,6.3,273701,Prime Video|HBO Max,Action|Sci-Fi|Thriller,Adam Wingard
+tt2660888,Star Trek Beyond,Star Trek: Além do Universo,Film,2016,7.0,273299,Netflix,Action|Adventure|Sci-Fi,Justin Lin
+tt0110632,Natural Born Killers,Assassinos Natos,Film,1994,7.2,271406,Prime Video,Crime|Romance,Oliver Stone
+tt0265208,The Girl Next Door,A Miúda do Lado,Film,2004,6.7,268734,Prime Video,Comedy|Drama|Romance,Luke Greenfield
+tt2637276,Ted 2,Ted 2,Film,2015,6.3,268565,Netflix,Comedy,Seth MacFarlane
+tt0813715,Heroes,Heroes,Series,2006,7.5,267915,Netflix,Crime|Drama|Fantasy,Tim Kring
+tt14364480,Wake Up Dead Man,"Acorda, Defunto: Um Mistério Knives Out",Film,2025,7.3,267788,Netflix,Comedy|Crime|Drama,Rian Johnson
+tt5164214,Ocean's Eight,Ocean's 8,Film,2018,6.3,266758,Netflix|HBO Max,Comedy|Crime|Thriller,Gary Ross
+tt3704428,Elvis,Elvis,Film,2022,7.3,266561,Netflix|HBO Max,Biography|Drama|Music,Baz Luhrmann
+tt1959563,The Hitman's Bodyguard,O Guarda-Costas e o Assassino,Film,2017,6.9,266339,Prime Video,Action|Comedy|Crime,Patrick Hughes
+tt0266915,Rush Hour 2,Hora de Ponta 2,Film,2001,6.7,266304,HBO Max,Action|Comedy|Crime,Brett Ratner
+tt1196946,The Mentalist,O Mentalista,Series,2008,8.2,264966,Netflix|Prime Video,Crime|Drama|Mystery,Bruno Heller
+tt2463208,The Adam Project,O Projecto Adam,Film,2022,6.7,264813,Netflix,Action|Adventure|Comedy,Shawn Levy
+tt1255953,Incendies,Incendies - A Mulher que Canta,Film,2010,8.3,264077,Prime Video,Drama|Mystery|War,Denis Villeneuve
+tt6806448,Fast & Furious Presents: Hobbs & Shaw,Velocidade Furiosa: Hobbs & Shaw,Film,2019,6.4,263392,Netflix|Prime Video,Action|Adventure|Comedy,David Leitch
+tt1355642,Fullmetal Alchemist: Brotherhood,Fullmetal Alchemist: Brotherhood,Series,2009,9.1,262665,Netflix,Action|Adventure|Animation,
+tt9620292,Promising Young Woman,Uma Miúda com Potencial,Film,2020,7.5,262274,Prime Video,Crime|Drama|Mystery,Emerald Fennell
+tt0414993,The Fountain,O Último Capítulo,Film,2006,7.1,260490,Apple TV+,Drama|Mystery|Romance,Darren Aronofsky
+tt9777666,The Tomorrow War,A Guerra do Amanhã,Film,2021,6.6,259851,Prime Video,Action|Adventure|Drama,Chris McKay
+tt7846844,Enola Holmes,Enola Holmes,Film,2020,6.7,257499,Netflix,Adventure|Crime|Drama,Harry Bradbeer
+tt0079817,Rocky II,Rocky II,Film,1979,7.3,257245,Prime Video,Drama|Sport,Sylvester Stallone
+tt5687612,Fleabag,Fleabag,Series,2016,8.7,257154,Prime Video,Comedy|Drama,Phoebe Waller-Bridge
+tt0481499,The Croods,Os Croods,Film,2013,7.1,256877,Prime Video,Adventure|Animation|Comedy,"Kirk DeMicco, Chris Sanders"
+tt14688458,Silo,O Silo,Series,2023,8.1,256600,Apple TV+,Adventure|Drama|Mystery,Graham Yost
+tt15435876,The Penguin,The Penguin,Series,2024,8.6,255509,HBO Max,Crime|Drama,Lauren LeFranc
+tt15474916,Smile,Sorri,Film,2022,6.5,255399,Netflix,Horror|Mystery|Thriller,Parker Finn
+tt0439572,The Flash,The Flash,Film,2023,6.6,254642,HBO Max,Action|Adventure|Fantasy,Andy Muschietti
+tt0212346,Miss Congeniality,Miss Detective,Film,2000,6.4,254288,HBO Max,Action|Comedy|Crime,Donald Petrie
+tt0050212,The Bridge on the River Kwai,A Ponte do Rio Kwai,Film,1957,8.1,253601,Netflix,Adventure|Drama|War,David Lean
+tt0112281,Ace Ventura: When Nature Calls,Ace Ventura em África,Film,1995,6.4,253056,Netflix,Adventure|Comedy|Crime,Steve Oedekerk
+tt10272386,The Father,O Pai,Film,2020,8.2,252717,Prime Video,Drama|Mystery,Florian Zeller
+tt5606664,Doctor Sleep,Doutor Sono,Film,2019,7.3,252680,Netflix,Drama|Fantasy|Horror,Mike Flanagan
+tt0089927,Rocky IV,Rocky IV,Film,1985,6.9,252067,Prime Video,Drama|Sport,Sylvester Stallone
+tt0892791,Shrek Forever After,Shrek Para Sempre,Film,2010,6.4,251825,Netflix|Prime Video,Adventure|Animation|Comedy,Mike Mitchell
+tt1972591,King Arthur: Legend of the Sword,Rei Artur: A Lenda da Espada,Film,2017,6.7,251819,Prime Video,Action|Adventure|Drama,Guy Ritchie
+tt0195685,Erin Brockovich,Erin Brockovich,Film,2000,7.5,251536,Netflix,Biography|Drama,Steven Soderbergh
+tt0128853,You've Got Mail,Você Tem Uma Mensagem,Film,1998,6.8,250902,Prime Video,Comedy|Drama|Romance,Nora Ephron
+tt1606375,Downton Abbey,Downton Abbey,Series,2010,8.7,250867,Prime Video,Drama|Romance,Julian Fellowes
+tt5074352,Dangal,Dangal,Film,2016,8.3,250853,Netflix,Action|Biography|Drama,Nitesh Tiwari
+tt12747748,Leave the World Behind,Deixar o Mundo Para Trás,Film,2023,6.4,250724,Netflix,Drama|Mystery|Thriller,Sam Esmail
+tt1843230,Once Upon a Time,Era Uma Vez,Series,2011,7.6,250353,Prime Video,Adventure|Fantasy|Romance,"Edward Kitsis, Adam Horowitz"
+tt3920596,Big Little Lies,Big Little Lies,Series,2017,8.4,250237,HBO Max,Crime|Drama|Mystery,David E. Kelley
+tt0067992,Willy Wonka & the Chocolate Factory,Willy Wonka e a Fábrica de Chocolate,Film,1971,7.8,248730,HBO Max,Adventure|Comedy|Family,Mel Stuart
+tt1667889,Ice Age: Continental Drift,A Idade do Gelo 4: Deriva Continental,Film,2012,6.5,248639,Netflix,Adventure|Animation|Comedy,"Michael Thurmeier, Steve Martino"
+tt7221388,Cobra Kai,Cobra Kai,Series,2018,8.4,248553,Netflix,Action|Comedy|Drama,"Josh Heald, Hayden Schlossberg, Jon Hurwitz"
+tt0079501,Mad Max,Mad Max - As Motos da Morte,Film,1979,6.8,248341,Prime Video|HBO Max,Action|Adventure|Sci-Fi,George Miller
+tt0479143,Rocky Balboa,Rocky Balboa,Film,2006,7.1,247450,Prime Video,Drama|Sport,Sylvester Stallone
+tt2316411,Enemy,O Homem Duplicado,Film,2013,6.8,246938,Prime Video,Drama|Mystery|Thriller,Denis Villeneuve
+tt28015403,Heretic,Herege,Film,2024,7.0,246523,Prime Video,Horror|Thriller,"Scott Beck, Bryan Woods"
+tt10293406,The Power of the Dog,O Poder do Cão,Film,2021,6.8,246068,Netflix,Drama|Western,Jane Campion
+tt4729430,Klaus,Klaus,Film,2019,8.2,245806,Netflix,Adventure|Animation|Comedy,Sergio Pablos
+tt11083552,Wrath of Man,Um Homem Furioso,Film,2021,7.1,245780,Prime Video,Action|Crime|Thriller,Guy Ritchie
+tt0305224,Anger Management,Terapia de Choque,Film,2003,6.3,245697,Netflix,Comedy,Peter Segal
+tt1142988,The Ugly Truth,ABC da Sedução,Film,2009,6.4,244440,Netflix,Comedy|Romance,Robert Luketic
+tt1980209,Pain & Gain,Dá & Leva,Film,2013,6.4,244153,Netflix,Action|Biography|Comedy,Michael Bay
+tt0246460,Die Another Day,007 - Morre Noutro Dia,Film,2002,6.1,244025,Prime Video,Action|Adventure|Thriller,Lee Tamahori
+tt29623480,The Wild Robot,Robot Selvagem,Film,2024,8.1,243711,Netflix,Adventure|Animation|Family,Chris Sanders
+tt23289160,Godzilla Minus One,Godzilla Minus One,Film,2023,7.6,243478,Netflix,Action|Adventure|Drama,Takashi Yamazaki
+tt0120082,Scream 2,Gritos 2,Film,1997,6.4,243447,Netflix,Horror|Mystery,Wes Craven
+tt9335498,Demon Slayer: Kimetsu no Yaiba,Demon Slayer: Kimetsu no Yaiba,Series,2019,8.5,242324,Netflix|Prime Video,Action|Adventure|Animation,
+tt3398228,BoJack Horseman,BoJack Horseman,Series,2014,8.8,241962,Netflix,Animation|Comedy|Drama,Raphael Bob-Waksberg
+tt17009710,Anatomy of a Fall,Anatomia de Uma Queda,Film,2023,7.6,240814,HBO Max,Crime|Drama|Mystery,Justine Triet
+tt1272878,2 Guns,Dois Tiros,Film,2013,6.7,240314,Prime Video,Action|Comedy|Crime,Baltasar Kormákur
+tt0488120,Fracture,Ruptura,Film,2007,7.2,240191,Netflix,Crime|Drama|Thriller,Gregory Hoblit
+tt3532216,American Made,Barry Seal: Traficante Americano,Film,2017,7.2,239965,Netflix,Action|Comedy|Crime,Doug Liman
+tt0074285,Carrie,Carrie,Film,1976,7.4,239316,Prime Video,Horror,Brian De Palma
+tt0295178,Austin Powers in Goldmember,Austin Powers em Membro Dourado,Film,2002,6.3,237874,Prime Video,Action|Adventure|Comedy,Jay Roach
+tt0988824,Naruto: Shippuden,Naruto Shippuden,Series,2007,8.7,235439,Netflix,Action|Adventure|Animation,
+tt8740790,Bridgerton,Bridgerton,Series,2020,7.5,235439,Netflix,Drama|Romance,Chris Van Dusen
+tt10366460,CODA,No Ritmo do Coração,Film,2021,8.0,235299,Apple TV+,Comedy|Drama|Music,Sian Heder
+tt0084602,Rocky III,Rocky III,Film,1982,6.9,235068,Prime Video,Drama|Sport,Sylvester Stallone
+tt3741700,Godzilla: King of the Monsters,Godzilla II: Rei dos Monstros,Film,2019,6.0,234712,HBO Max,Action|Adventure|Fantasy,Michael Dougherty
+tt9561862,"Love, Death & Robots","Love, Death & Robots",Series,2019,8.4,234378,Netflix,Action|Adventure|Animation,Tim Miller
+tt1078912,Night at the Museum: Battle of the Smithsonian,"À Noite, no Museu 2",Film,2009,6.0,234085,Netflix,Adventure|Comedy|Family,Shawn Levy
+tt10548174,28 Years Later,28 Anos Depois,Film,2025,6.6,233393,HBO Max,Horror|Sci-Fi|Thriller,Danny Boyle
+tt10288566,Another Round,Mais Uma Rodada,Film,2020,7.7,233357,HBO Max,Comedy|Drama,Thomas Vinterberg
+tt13560574,X,X,Film,2022,6.5,233116,HBO Max,Horror|Mystery|Thriller,Ti West
+tt0181865,Traffic,Traffic - Ninguém sai ileso,Film,2000,7.5,232899,HBO Max,Crime|Drama|Thriller,Steven Soderbergh
+tt32916440,Marty Supreme,Marty Supreme,Film,2025,7.5,232550,Prime Video,Comedy|Drama|Sport,Josh Safdie
+tt10638522,Talk to Me,Fala Comigo,Film,2022,7.0,231432,Prime Video,Horror|Thriller,"Michael Philippou, Danny Philippou"
+tt10155688,Mare of Easttown,Mare of Easttown,Series,2021,8.4,230956,HBO Max,Crime|Drama|Mystery,Brad Ingelsby
+tt0094012,Spaceballs,A Mais Louca Odisseia no Espaço,Film,1987,7.1,230338,Prime Video,Adventure|Comedy|Sci-Fi,Mel Brooks
+tt1136617,The Killer,O Assassino,Film,2023,6.7,230034,Netflix,Action|Adventure|Crime,David Fincher
+tt1340800,Tinker Tailor Soldier Spy,A Toupeira,Film,2011,7.0,229504,Prime Video,Drama|Mystery|Thriller,Tomas Alfredson
+tt8178634,RRR,రౌద్రం రణం రుధిరం,Film,2022,7.8,229285,Netflix,Action|Adventure|Drama,ఎస్.ఎస్. రాజమౌళి
+tt2338151,PK,PK,Film,2014,8.1,227868,Netflix,Comedy|Drama|Musical,Rajkumar Hirani
+tt0431308,P.S. I Love You,P.S. I Love You,Film,2007,7.0,227659,Netflix,Comedy|Drama|Romance,Richard LaGravenese
+tt12343534,Jujutsu Kaisen,Jujutsu Kaisen,Series,2020,8.5,227574,Netflix|Prime Video,Action|Adventure|Animation,
+tt2267968,Kung Fu Panda 3,O Panda do Kung Fu 3,Film,2016,7.1,225714,Prime Video,Action|Adventure|Animation,"Jennifer Yuh Nelson, Alessandro Carloni"
+tt0102798,Robin Hood: Prince of Thieves,Robin Hood - O Príncipe dos Ladrões,Film,1991,6.9,225520,Prime Video,Action|Adventure|Drama,Kevin Reynolds
+tt0158983,"South Park: Bigger, Longer & Uncut",South Park - O Filme,Film,1999,7.7,225433,Prime Video,Animation|Comedy|Fantasy,Trey Parker
+tt1872194,The Judge,O Juíz,Film,2014,7.4,225418,Netflix,Crime|Drama|Mystery,David Dobkin
+tt0293429,Mortal Kombat,Mortal Kombat,Film,2021,6.1,225372,HBO Max,Action|Adventure|Fantasy,Simon McQuoid
+tt0183790,A Knight's Tale,Coração de Cavaleiro,Film,2001,7.0,224567,Netflix,Action|Adventure|Drama,Brian Helgeland
+tt0309593,Final Destination 2,O Último Destino 2,Film,2003,6.2,224231,Netflix|HBO Max,Horror|Thriller,David R. Ellis
+tt0143145,The World Is Not Enough,007 - O Mundo Não Chega,Film,1999,6.4,223717,Prime Video,Action|Adventure|Thriller,Michael Apted
+tt2406566,Atomic Blonde,Atomic Blonde: Agente Especial,Film,2017,6.7,223634,Netflix|Prime Video,Action|Adventure|Thriller,David Leitch
+tt1277953,Madagascar 3: Europe's Most Wanted,Madagáscar 3,Film,2012,6.8,223140,Prime Video,Adventure|Animation|Comedy,"Eric Darnell, Conrad Vernon, Tom McGrath"
+tt0058150,Goldfinger,007 - Contra Goldfinger,Film,1964,7.7,222007,Prime Video,Action|Adventure|Thriller,Guy Hamilton
+tt0979432,Boardwalk Empire,Boardwalk Empire,Series,2010,8.5,221618,HBO Max,Crime|Drama,Terence Winter
+tt1213641,First Man,O Primeiro Homem na Lua,Film,2018,7.3,220982,Prime Video,Biography|Drama|History,Damien Chazelle
+tt4873118,The Covenant,Guy Ritchie's the Covenant,Film,2023,7.5,220647,Prime Video,Action|Drama|Thriller,Guy Ritchie
+tt1839578,Person of Interest,Sob Suspeita,Series,2011,8.4,219580,Netflix,Action|Crime|Drama,Jonathan Nolan
+tt13210838,The Gentlemen,The Gentlemen: Senhores do Crime: A Série,Series,2024,8.1,219304,Netflix,Crime|Drama,Guy Ritchie
+tt0120347,Tomorrow Never Dies,007 - O Amanhã Nunca Morre,Film,1997,6.5,219291,Prime Video,Action|Adventure|Thriller,Roger Spottiswoode
+tt0397442,Gossip Girl,Gossip Girl,Series,2007,7.5,219110,Netflix|Prime Video,Drama|Romance,"Stephanie Savage, Josh Schwartz"
+tt3470600,Sing,Cantar!,Film,2016,7.1,219079,Netflix|Prime Video,Animation|Comedy|Family,Garth Jennings
+tt7657566,Death on the Nile,Morte no Nilo,Film,2022,6.3,217912,Netflix,Crime|Drama|Mystery,Kenneth Branagh
+tt9813792,From,From - A Origem do Mal,Series,2022,7.7,217512,Netflix|HBO Max,Drama|Fantasy|Horror,John Griffin
+tt0366548,Happy Feet,Happy Feet,Film,2006,6.4,217072,HBO Max,Adventure|Animation|Comedy,George Miller
+tt0448694,Puss in Boots,O Gato das Botas,Film,2011,6.6,217040,Netflix|Prime Video,Action|Adventure|Animation,Chris Miller
+tt0082694,The Road Warrior,Mad Max 2: O Guerreiro da Estrada,Film,1981,7.6,216238,Prime Video|HBO Max,Action|Adventure|Sci-Fi,George Miller
+tt0398165,The Longest Yard,Os Quebra-Ossos,Film,2005,6.4,215487,Prime Video,Comedy|Crime|Sport,Peter Segal
+tt3631112,The Girl on the Train,A Rapariga no Comboio,Film,2016,6.5,214958,Prime Video,Crime|Drama|Mystery,Tate Taylor
+tt8106534,6 Underground,6 Underground,Film,2019,6.1,214884,Netflix,Action|Thriller,Michael Bay
+tt3104988,Crazy Rich Asians,Asiáticos Doidos e Ricos,Film,2018,6.9,213991,Netflix,Comedy|Drama|Romance,Jon M. Chu
+tt7556122,The Old Guard,A Velha Guarda,Film,2020,6.7,213970,Netflix,Action|Fantasy|Thriller,Gina Prince-Bythewood
+tt4701182,Bumblebee,Bumblebee,Film,2018,6.7,213918,Netflix,Action|Adventure|Sci-Fi,Travis Knight
+tt1751634,The Sandman,Sandman: Mestre dos Sonhos,Series,2022,7.6,213676,Netflix,Drama|Fantasy|Horror,"Allan Heinberg, David S. Goyer, Neil Gaiman"
+tt0120746,The Mask of Zorro,A Máscara de Zorro,Film,1998,6.8,213303,Prime Video,Action|Adventure|Comedy,Martin Campbell
+tt11737520,One Piece,ONE PIECE,Series,2023,8.3,212798,Netflix,Action|Adventure|Comedy,"Matt Owens, Steven Maeda"
+tt0112851,Desperado,Desperado,Film,1995,7.1,212123,Netflix,Action|Crime|Drama,Robert Rodriguez
+tt5519340,Bright,Bright,Film,2017,6.3,211906,Netflix,Action|Fantasy|Thriller,David Ayer
+tt4016934,The Handmaiden,A Criada,Film,2016,8.1,210718,HBO Max,Drama|Romance|Thriller,Park Chan-wook
+tt0078346,Superman,Super-Homem: O Filme,Film,1978,7.4,210062,HBO Max,Action|Adventure|Sci-Fi,Richard Donner
+tt2098220,Hunter X Hunter,Hunter x Hunter,Series,2011,9.0,209964,Netflix|Prime Video,Action|Adventure|Animation,
+tt0384766,Rome,Roma,Series,2005,8.7,208968,Prime Video|HBO Max,Action|Drama|Romance,"John Milius, Bruno Heller, William J. MacDonald"
+tt1070874,The Trial of the Chicago 7,Os 7 de Chicago,Film,2020,7.7,208550,Netflix,Drama|History|Thriller,Aaron Sorkin
+tt11858890,The Creator,O Criador,Film,2023,6.7,208017,Netflix,Action|Adventure|Drama,Gareth Edwards
+tt3006802,Outlander,Outlander,Series,2014,8.3,206391,Netflix,Adventure|Drama|Fantasy,Ronald D. Moore
+tt2231461,Rampage,Rampage - Fora de Controlo,Film,2018,6.1,206241,Netflix,Action|Adventure|Sci-Fi,Brad Peyton
+tt3062096,Inferno,Inferno,Film,2016,6.2,205929,Netflix,Action|Adventure|Crime,Ron Howard
+tt2261227,Altered Carbon,Carbono Alterado,Series,2018,7.9,205436,Netflix,Action|Adventure|Drama,Laeta Kalogridis
+tt1355683,Black Mass,Black Mass - Jogo Sujo,Film,2015,6.8,205265,Netflix,Biography|Crime|Drama,Scott Cooper
+tt0381707,White Chicks,Loiras à Força,Film,2004,6.0,204932,Netflix,Comedy|Crime,Keenen Ivory Wayans
+tt0293564,Rush Hour 3,Hora de Ponta 3,Film,2007,6.3,204030,HBO Max,Action|Comedy|Crime,Brett Ratner
+tt2401256,The Night Of,The Night Of,Series,2016,8.4,203709,Prime Video|HBO Max,Crime|Drama|Mystery,"Richard Price, Steven Zaillian"
+tt1860357,Deepwater Horizon,Horizonte Profundo - Desastre no Golfo,Film,2016,7.1,203529,Prime Video,Action|Drama|History,Peter Berg
+tt13146488,Peacemaker,Peacemaker,Series,2022,8.2,203072,HBO Max,Action|Adventure|Comedy,James Gunn
+tt12584954,Twisters,Tornados,Film,2024,6.5,202723,Prime Video|HBO Max,Action|Adventure|Thriller,Lee Isaac Chung
+tt0389790,Bee Movie,A História de uma Abelha,Film,2007,6.1,202528,Netflix,Adventure|Animation|Comedy,"Simon J. Smith, Steve Hickner"
+tt0092067,Castle in the Sky,O Castelo no Céu,Film,1986,8.0,202056,Netflix,Adventure|Animation|Family,宮崎駿
+tt5884052,Pokémon: Detective Pikachu,Pokémon: Detetive Pikachu,Film,2019,6.5,201200,Netflix|Prime Video|HBO Max,Adventure|Comedy|Family,Rob Letterman
+tt21382296,Carry-On,Bagagem de Mão,Film,2024,6.5,201196,Netflix,Action|Crime|Thriller,Jaume Collet Serra
+tt16419074,Air,Air,Film,2023,7.4,201175,Prime Video,Drama|Sport,Ben Affleck
+tt2543472,Wonder,Wonder - Encantador,Film,2017,7.9,200984,Prime Video,Drama|Family,Stephen Chbosky
+tt1502397,Bad Boys for Life,Bad Boys Para Sempre,Film,2020,6.5,200917,Prime Video,Action|Comedy|Crime,"Bilall Fallah, Adil El Arbi"
+tt1231587,Hot Tub Time Machine,Jacuzzi - O Desastre do Tempo,Film,2010,6.4,200865,Prime Video,Comedy|Sci-Fi,Steve Pink
+tt10545296,The Hunger Games: The Ballad of Songbirds & Snakes,The Hunger Games: A Balada dos Pássaros e das Serpentes,Film,2023,6.6,200637,Prime Video,Action|Adventure|Sci-Fi,Francis Lawrence
+tt0276751,About a Boy,Era Uma Vez Um Rapaz,Film,2002,7.1,200633,Prime Video,Comedy|Drama|Romance,"Chris Weitz, Paul Weitz"
+tt0087544,Nausicaä of the Valley of the Wind,Nausicaä do Vale do Vento,Film,1984,8.0,200607,Netflix,Adventure|Animation|Sci-Fi,宮崎駿
+tt0918940,The Legend of Tarzan,A Lenda de Tarzan,Film,2016,6.2,200556,Netflix|Prime Video,Action|Adventure|Drama,David Yates
+tt0055928,Dr. No,007 - Agente Secreto,Film,1962,7.2,200321,Prime Video,Action|Adventure|Thriller,Terence Young
+tt4116284,The Lego Batman Movie,Lego Batman: O Filme,Film,2017,7.3,199578,HBO Max,Action|Adventure|Animation,Chris McKay
+tt6166392,Wonka,Wonka,Film,2023,6.9,199449,Prime Video,Adventure|Comedy|Drama,Paul King
+tt1033643,What Happens in Vegas,Loucuras em Las Vegas,Film,2008,6.1,199121,Netflix,Comedy|Romance,Tom Vaughan
+tt13649112,Baby Reindeer,Baby Reindeer,Series,2024,7.7,199061,Netflix,Biography|Comedy|Drama,Richard Gadd
+tt0103074,Thelma & Louise,Thelma e Louise,Film,1991,7.6,198945,Prime Video,Adventure|Crime|Drama,Ridley Scott
+tt5057054,Jack Ryan,Jack Ryan,Series,2018,8.0,198607,Prime Video,Action|Crime|Drama,"Graham Roland, Carlton Cuse"
+tt3794354,Sonic the Hedgehog,Sonic - O Filme,Film,2020,6.5,198491,Netflix,Action|Adventure|Comedy,Jeff Fowler
+tt4123432,Fantastic Beasts: The Secrets of Dumbledore,Monstros Fantásticos: Os Segredos de Dumbledore,Film,2022,6.2,197529,Prime Video|HBO Max,Adventure|Fantasy,David Yates
+tt3393786,Jack Reacher: Never Go Back,Jack Reacher - Nunca Voltes Atrás,Film,2016,6.2,197225,Netflix,Action|Thriller,Edward Zwick
+tt3230854,The Expanse,The Expanse,Series,2015,8.5,196696,Prime Video,Drama|Mystery|Sci-Fi,"Mark Fergus, Hawk Ostby"
+tt2170439,Horrible Bosses 2,Chefes Intragáveis 2,Film,2014,6.3,196653,Netflix|HBO Max,Comedy|Crime,Sean Anders
+tt7668870,Searching,Pesquisa Obsessiva,Film,2018,7.6,196375,Netflix,Drama|Mystery|Thriller,Aneesh Chaganty
+tt7160372,The Zone of Interest,A Zona de Interesse,Film,2023,7.3,195039,Prime Video|HBO Max,Drama|History|War,Jonathan Glazer
+tt4179452,The Last Kingdom,The Last Kingdom,Series,2015,8.5,194894,Netflix,Action|Drama|History,Stephen Butchard
+tt9620288,King Richard,King Richard: Para Além do Jogo,Film,2021,7.5,194885,Netflix,Biography|Drama|Sport,Reinaldo Marcus Green
+tt1618434,Murder Mystery,Mistério a Bordo,Film,2019,6.1,194852,Netflix,Crime|Mystery|Romance,Kyle Newacheck
+tt3359350,Road House,Road House,Film,2024,6.2,194230,Prime Video,Action|Drama|Thriller,Doug Liman
+tt0097814,Kiki's Delivery Service,Kiki - A Aprendiz de Feiticeira,Film,1989,7.8,194103,Netflix,Animation|Family|Fantasy,宮崎駿
+tt0460627,Bones,Ossos,Series,2005,7.8,194022,Netflix|Prime Video,Crime|Drama|Mystery,Hart Hanson
+tt13287846,Napoleon,Napoleão,Film,2023,6.3,193332,Apple TV+,Action|Adventure|Biography,Ridley Scott
+tt0892782,Monsters vs. Aliens,Monstros vs. Aliens,Film,2009,6.4,192974,Netflix,Action|Adventure|Animation,"Rob Letterman, Conrad Vernon"
+tt1502407,Halloween,Halloween,Film,2018,6.5,192235,Netflix,Crime|Drama|Horror,David Gordon Green
+tt2404463,The Heat,Armadas e Perigosas,Film,2013,6.6,191962,Netflix,Action|Comedy|Crime,Paul Feig
+tt1578873,Pretty Little Liars,Pequenas Mentirosas,Series,2010,7.3,191312,Prime Video|HBO Max,Drama|Mystery|Romance,I. Marlene King
+tt0876563,Ponyo,Ponyo à Beira-Mar,Film,2008,7.6,190960,Netflix,Adventure|Animation|Comedy,宮崎駿
+tt5363618,Sound of Metal,O Som do Metal,Film,2019,7.7,190764,Prime Video,Drama|Music,Darius Marder
+tt2209418,Before Midnight,Antes da Meia-Noite,Film,2013,7.9,189554,HBO Max,Drama|Romance,Richard Linklater
+tt15314262,The Beekeeper,Beekeeper - O Protetor,Film,2024,6.3,189551,Prime Video,Action|Crime|Thriller,David Ayer
+tt4178092,The Gift,Um Presente do Passado,Film,2015,7.0,189496,Prime Video,Drama|Mystery|Thriller,Joel Edgerton
+tt1411250,Riddick,Riddick - A Ascensão,Film,2013,6.4,188792,Prime Video,Action|Adventure|Sci-Fi,David Twohy
+tt6412452,The Ballad of Buster Scruggs,A Balada de Buster Scruggs,Film,2018,7.2,188650,Netflix,Comedy|Drama|Musical,"Joel Coen, Ethan Coen"
+tt13016388,3 Body Problem,O Problema Dos 3 Corpos,Series,2024,7.5,188082,Netflix,Adventure|Drama|Fantasy,"David Benioff, D.B. Weiss, Alexander Woo"
+tt8420184,The Last Dance,The Last Dance,Series,2020,9.0,186382,Netflix,Biography|Documentary|History,Michael Tollin
+tt0387199,Entourage,Entourage,Series,2004,8.4,186215,HBO Max,Comedy|Drama,Doug Ellin
+tt22202452,Pluribus,Pluribus,Series,2025,7.9,185861,Apple TV+,Drama|Sci-Fi,Vince Gilligan
+tt2575988,Silicon Valley,Silicon Valley,Series,2014,8.5,185632,HBO Max,Comedy,"Dave Krinsky, Mike Judge, John Altschuler"
+tt7984766,The King,The King,Film,2019,7.3,185339,Netflix,Biography|Drama|History,David Michôd
+tt2386490,How to Train Your Dragon: The Hidden World,Como Treinares o Teu Dragão: O Mundo Secreto,Film,2019,7.4,185234,Netflix|Prime Video,Action|Adventure|Animation,Dean DeBlois
+tt13654226,The Gorge,O Desfiladeiro,Film,2025,6.7,185196,Apple TV+,Action|Adventure|Horror,Scott Derrickson
+tt0080761,Friday the 13th,Sexta-Feira 13,Film,1980,6.3,184074,HBO Max,Horror|Mystery|Thriller,Sean S. Cunningham
+tt4172430,13 Hours,13 Horas: Os Soldados Secretos de Benghazi,Film,2016,7.3,184019,Netflix,Action|Drama|History,Michael Bay
+tt26047818,Anyone But You,Todos Menos Tu,Film,2023,6.1,183382,Prime Video,Comedy|Romance,Will Gluck
+tt1567432,Teen Wolf,Teen Wolf,Series,2011,7.7,183228,Prime Video,Action|Drama|Fantasy,Jeff Davis
+tt9421570,The Guilty,O Culpado,Film,2021,6.3,183078,Netflix,Crime|Drama|Thriller,Antoine Fuqua
+tt11291274,The Unbearable Weight of Massive Talent,O Peso Insuportável de um Enorme Talento,Film,2022,7.0,182931,Prime Video,Action|Comedy|Crime,Tom Gormican
+tt14403178,Beef,Rixa,Series,2023,8.0,182912,Netflix,Comedy|Drama,Lee Sung Jin
+tt0093437,The Lost Boys,Os Rapazes da Noite,Film,1987,7.2,182597,HBO Max,Comedy|Horror,Joel Schumacher
+tt31938062,The Pitt,The Pitt,Series,2025,8.9,180732,HBO Max,Drama,R. Scott Gemmill
+tt0980970,The Chronicles of Narnia: The Voyage of the Dawn Treader,As Crónicas de Nárnia: A Viagem do Caminheiro da Alvorada,Film,2010,6.3,180718,Prime Video,Adventure|Family|Fantasy,Michael Apted
+tt13238346,Past Lives,Vidas Passadas,Film,2023,7.8,180680,HBO Max,Drama|Romance,Celine Song
+tt6155172,Roma,Roma,Film,2018,7.6,180547,Netflix,Drama,Alfonso Cuarón
+tt0238784,Gilmore Girls,"Tal Mãe, Tal Filha",Series,2000,8.2,180298,Netflix|Prime Video,Comedy|Drama,Amy Sherman-Palladino
+tt16277242,Society of the Snow,A Sociedade da Neve,Film,2023,7.8,180235,Netflix,Adventure|Biography|Drama,J. A. Bayona
+tt0099077,Awakenings,Despertares,Film,1990,7.8,180086,Netflix,Biography|Drama,Penny Marshall
+tt0364845,NCIS,Investigação Criminal,Series,2003,7.8,179624,Prime Video,Action|Crime|Drama,"Don McGill, Donald P. Bellisario"
+tt5439796,Logan Lucky,Sorte à Logan,Film,2017,7.0,179509,Prime Video,Action|Comedy|Crime,Steven Soderbergh
+tt10574558,Midnight Mass,Missa da Meia-Noite,Series,2021,7.7,178820,Netflix,Drama|Fantasy|Horror,Mike Flanagan
+tt5177120,The Ministry of Ungentlemanly Warfare,Guerra Sem Regras,Film,2024,6.8,178758,Prime Video,Action|Comedy|War,Guy Ritchie
+tt7737786,Greenland,Greenland - O Último Refúgio,Film,2020,6.4,178445,HBO Max,Action|Adventure|Thriller,Ric Roman Waugh
+tt11214590,House of Gucci,Casa Gucci,Film,2021,6.6,178374,Prime Video,Biography|Crime|Drama,Ridley Scott
+tt12263384,Extraction II,Tyler Rake: Operação de Resgate 2,Film,2023,7.0,178218,Netflix,Action|Crime|Thriller,Sam Hargrave
+tt0409591,Naruto,Naruto,Series,2002,8.4,177896,Netflix|Prime Video,Action|Adventure|Animation,
+tt1486217,Archer,Archer,Series,2009,8.6,177632,Netflix,Action|Animation|Comedy,Adam Reed
+tt2975578,The Purge: Anarchy,A Purga: Anarquia,Film,2014,6.4,176583,Netflix,Action|Horror|Sci-Fi,James DeMonaco
+tt7395114,The Devil All the Time,Sempre o Diabo,Film,2020,7.1,176507,Netflix,Crime|Drama|Thriller,Antonio Campos
+tt9619824,Final Destination: Bloodlines,O Último Destino: Descendência,Film,2025,6.7,176392,Netflix,Horror|Thriller,"Adam Stein, Zach Lipovsky"
+tt7069210,The Conjuring: The Devil Made Me Do It,The Conjuring 3: A Obra do Diabo,Film,2021,6.2,176173,Netflix|HBO Max,Horror|Mystery|Thriller,Michael Chaves
+tt6343314,Creed II,Creed II,Film,2018,7.1,176063,Prime Video,Action|Drama|Sport,Steven Caple Jr.
+tt0213338,Cowboy Bebop,Cowboy Bebop,Series,1998,8.9,175592,Netflix,Action|Adventure|Animation,
+tt5140878,Annabelle: Creation,Annabelle 2: A Criação do Mal,Film,2017,6.5,175218,HBO Max,Horror|Mystery|Thriller,David F. Sandberg
+tt7493974,Bodyguard,Bodyguard,Series,2018,8.0,175149,Netflix,Crime|Drama|Mystery,Jed Mercurio
+tt6294822,The Post,The Post,Film,2017,7.2,174990,Prime Video,Biography|Drama|History,Steven Spielberg
+tt3521126,The Disaster Artist,Um Desastre de Artista,Film,2017,7.3,173978,Netflix,Biography|Comedy|Drama,James Franco
+tt2431438,Sense8,Sense8,Series,2015,8.2,173577,Netflix,Drama|Mystery|Sci-Fi,"Lana Wachowski, Lilly Wachowski, J. Michael Straczynski"
+tt8398600,After Life,After Life,Series,2019,8.4,172958,Netflix,Comedy|Drama,Ricky Gervais
+tt5875444,Slow Horses,Slow Horses,Series,2022,8.4,172841,Prime Video|Apple TV+,Drama|Thriller,
+tt0248654,Six Feet Under,Sete Palmos de Terra,Series,2001,8.7,172201,HBO Max,Comedy|Drama,Alan Ball
+tt7959026,The Mule,Correio de Droga,Film,2018,7.0,172136,Netflix,Crime|Drama|Thriller,Clint Eastwood
+tt0122933,Analyze This,Uma Questão de Nervos,Film,1999,6.7,171387,Prime Video|HBO Max,Comedy|Crime,Harold Ramis
+tt0264235,Curb Your Enthusiasm,"Calma, Larry!",Series,2000,8.8,170327,HBO Max,Comedy,Larry David
+tt0452694,The Time Traveler's Wife,A Mulher do Viajante no Tempo,Film,2009,7.1,169846,Netflix,Drama|Fantasy|Romance,Robert Schwentke
+tt0079417,Kramer vs. Kramer,Kramer Contra Kramer,Film,1979,7.8,169431,Apple TV+,Drama,Robert Benton
+tt8009428,Hustle,Hustle: O Grande Salto,Film,2022,7.3,168809,Netflix,Comedy|Drama|Sport,Jeremiah Zagar
+tt16366836,Venom: The Last Dance,Venom: A Última Dança,Film,2024,6.0,168377,Prime Video,Action|Fantasy|Horror,Kelly Marcel
+tt1488589,Guillermo del Toro's Pinocchio,Pinóquio de Guillermo del Toro,Film,2022,7.5,168376,Netflix,Adventure|Animation|Drama,"Mark Gustafson, Guillermo del Toro"
+tt13143964,Borat Subsequent Moviefilm,"Borat, o Filme Seguinte",Film,2020,6.6,168303,Prime Video,Comedy,Jason Woliner
+tt2510894,Hotel Transylvania 2,Hotel Transylvania 2,Film,2015,6.6,167838,Netflix,Adventure|Animation|Comedy,Genndy Tartakovsky
+tt1403981,Remember Me,Lembra-te de Mim,Film,2010,7.1,167768,Netflix,Drama|Romance,Allen Coulter
+tt8999762,The Brutalist,O Brutalista,Film,2024,7.2,167213,Prime Video,Drama,Brady Corbet
+tt2531336,Lupin,Lupin,Series,2021,7.5,167101,Netflix,Action|Crime|Drama,"George Kay, François Uzan, Marie Roussin, Florent Meyer, Tigran Rosine"
+tt7462410,The Wheel of Time,A Roda do Tempo,Series,2021,7.2,166937,Prime Video,Action|Adventure|Drama,Rafe Judkins
+tt13918776,The Night Agent,O Agente da Noite,Series,2023,7.4,166859,Netflix,Action|Drama|Thriller,Shawn Ryan
+tt0106918,The Firm,A Firma,Film,1993,6.9,166359,Netflix,Crime|Drama|Mystery,Sydney Pollack
+tt2854926,Tag,Jogo da Apanhada,Film,2018,6.5,166201,Netflix,Action|Comedy,Jeff Tomsic
+tt1474684,Luther,Luther,Series,2010,8.4,166118,Prime Video,Crime|Drama|Mystery,Neil Cross
+tt1488606,Triple Frontier,Operação Fronteira,Film,2019,6.5,164854,Netflix,Action|Adventure|Thriller,J.C. Chandor
+tt0089530,Mad Max: Beyond Thunderdome,Mad Max : Além da Cúpula do Trovão,Film,1985,6.2,164514,Prime Video|HBO Max,Action|Adventure|Sci-Fi,"George Miller, George Ogilvie"
+tt2632424,The Originals,The Originals,Series,2013,8.2,164089,Prime Video|HBO Max,Drama|Fantasy|Horror,Julie Plec
+tt0159206,Sex and the City,Sexo e a Cidade,Series,1998,7.4,163889,Prime Video|HBO Max,Comedy|Drama|Romance,Darren Star
+tt3874544,The Boss Baby,The Boss Baby,Film,2017,6.3,163593,Prime Video,Adventure|Animation|Comedy,Tom McGrath
+tt14948432,Red One,Red One: Missão Secreta,Film,2024,6.2,163575,Prime Video,Action|Adventure|Comedy,Jake Kasdan
+tt2222042,Love and Monsters,Love and Monsters,Film,2020,6.9,163530,Netflix,Action|Adventure|Comedy,Michael Matthews
+tt5886046,Escape Room,Escape Room,Film,2019,6.4,163483,HBO Max,Action|Adventure|Horror,Adam Robitel
+tt7137906,When They See Us,Aos Olhos da Justiça,Series,2019,8.8,163335,Netflix,Biography|Crime|Drama,Ava DuVernay
+tt0057076,From Russia with Love,007 - Ordem para Matar,Film,1963,7.3,162696,Prime Video,Action|Adventure|Thriller,Terence Young
+tt1390411,In the Heart of the Sea,No Coração do Mar,Film,2015,6.9,162445,Netflix,Action|Adventure|Biography,Ron Howard
+tt5788792,The Marvelous Mrs. Maisel,A Maravilhosa Sra. Maisel,Series,2017,8.6,161731,Prime Video,Comedy|Drama,Amy Sherman-Palladino
+tt9893250,I Care a Lot,Tudo Pelo Vosso Bem,Film,2020,6.4,161604,Netflix,Comedy|Crime|Drama,J Blakeson
+tt1086772,Blended,Umas Férias Inesperadas,Film,2014,6.5,161453,Netflix,Comedy|Romance,Frank Coraci
+tt0385880,Monster House,A Casa Fantasma,Film,2006,6.7,161205,Netflix,Animation|Comedy|Family,Gil Kenan
+tt1019452,A Serious Man,Um Homem Sério,Film,2009,7.0,160742,Prime Video,Comedy|Drama,"Ethan Coen, Joel Coen"
+tt0465602,Shoot 'Em Up,Shoot 'Em Up - Atirar a Matar,Film,2007,6.6,160372,HBO Max,Action|Comedy|Thriller,Michael Davis
+tt0471042,Tower Heist,Alta Golpada,Film,2011,6.2,159452,Netflix,Action|Comedy|Crime,Brett Ratner
+tt13159924,Gen V,Geração V,Series,2023,7.6,158857,Prime Video,Action|Adventure|Comedy,"Craig Rosenberg, Evan Goldberg, Eric Kripke"
+tt23561236,American Fiction,Ficção Americana,Film,2023,7.5,158606,Prime Video,Comedy|Drama,Cord Jefferson
+tt0279600,Smallville,Smallville,Series,2001,7.5,158583,Netflix|Prime Video,Action|Adventure|Drama,"Alfred Gough, Miles Millar"
+tt2631186,Baahubali: The Beginning,Bãhubali: The Beginning,Film,2015,8.0,158240,Netflix,Action|Drama,ఎస్.ఎస్. రాజమౌళి
+tt17663992,Scream VI,Gritos 6,Film,2023,6.4,158013,Prime Video,Horror|Mystery|Thriller,"Matt Bettinelli-Olpin, Tyler Gillett"
+tt0251160,John Q,John Q,Film,2002,7.1,157948,Netflix,Crime|Drama|Thriller,Nick Cassavetes
+tt0410975,Desperate Housewives,Donas de Casa Desesperadas,Series,2004,7.7,157839,Prime Video,Comedy|Drama|Mystery,Marc Cherry
+tt7016936,Killing Eve,Killing Eve,Series,2018,8.0,157187,Netflix,Action|Adventure|Drama,Phoebe Waller-Bridge
+tt1259528,Den of Thieves,Covil de Ladrões,Film,2018,7.0,156898,HBO Max,Action|Crime|Drama,Christian Gudegast
+tt10233448,Vinland Saga,ヴィンランド・サガ,Series,2019,8.9,156652,Netflix|Prime Video,Action|Adventure|Animation,
+tt4786282,Lights Out,Lights Out - Terror na Escuridão,Film,2016,6.3,156477,Netflix,Horror|Mystery,David F. Sandberg
+tt4772188,Flow,Flow - À Deriva,Film,2024,7.8,156294,HBO Max,Adventure|Animation|Family,Gints Zilbalodis
+tt1358522,White Collar,Apanha-me Se Puderes,Series,2009,8.2,155744,Prime Video,Comedy|Crime|Drama,Jeff Eastin
+tt0120784,Payback,Payback - A Vingança,Film,1999,7.0,155712,Netflix,Action|Crime|Drama,Brian Helgeland
+tt6048596,The Sinner,The Sinner,Series,2017,7.8,155565,Netflix,Crime|Drama|Mystery,Derek Simonds
+tt0934814,Chuck,Chuck,Series,2007,8.2,155209,Prime Video,Action|Comedy|Drama,Josh Schwartz
+tt6226232,Young Sheldon,Young Sheldon,Series,2017,7.8,155177,Netflix|Prime Video|HBO Max,Comedy,"Steven Molaro, Chuck Lorre"
+tt10795658,Alice in Borderland,Alice in Borderland,Series,2020,7.8,154746,Netflix,Action|Drama|Horror,
+tt1878870,The Edge of Seventeen,No Limiar dos 18,Film,2016,7.3,154206,Netflix,Comedy|Drama|Romance,Kelly Fremon Craig
+tt2017109,Banshee,Banshee,Series,2013,8.4,154166,HBO Max,Action|Crime|Drama,"David Schickler, Jonathan Tropper"
+tt0079522,Manhattan,Manhattan,Film,1979,7.8,154069,Prime Video,Comedy|Drama|Romance,Woody Allen
+tt7203552,The Morning Show,The Morning Show,Series,2019,8.1,153812,Apple TV+,Drama,Jay Carson
+tt2692250,Night at the Museum: Secret of the Tomb,À Noite no Museu: O Segredo do Faraó,Film,2014,6.2,153633,Netflix,Adventure|Comedy|Family,Shawn Levy
+tt6587046,The Boy and the Heron,O Rapaz e a Garça,Film,2023,7.3,153145,Netflix,Adventure|Animation|Drama,宮崎駿
+tt27534307,Speak No Evil,Não Fales do Mal,Film,2024,6.8,152799,Netflix,Drama|Horror|Thriller,James Watkins
+tt32642706,The Rip,The Rip: Ponto de Rutura,Film,2026,6.7,152119,Netflix,Action|Crime|Drama,Joe Carnahan
+tt15325794,Fall,Vertigem Mortal,Film,2022,6.4,151864,HBO Max,Action|Thriller,Scott Mann
+tt4301160,Black Bird,Black Bird,Series,2022,8.1,151140,Apple TV+,Biography|Crime|Drama,Dennis Lehane
+tt5638642,The Ritual,O Ritual,Film,2017,6.4,150962,Netflix,Horror|Mystery|Thriller,David Bruckner
+tt5649144,The Florida Project,The Florida Project,Film,2017,7.6,150635,Prime Video,Drama,Sean Baker
+tt10970552,The Haunting of Bly Manor,A Maldição de Bly Manor,Series,2020,7.4,149894,Netflix,Drama|Horror|Mystery,Mike Flanagan
+tt7049682,Watchmen,Watchmen,Series,2019,8.2,149676,HBO Max,Crime|Drama|Mystery,Damon Lindelof
+tt10016180,The Little Things,As Pequenas Coisas,Film,2021,6.3,149581,Netflix,Crime|Mystery|Thriller,John Lee Hancock
+tt0203259,Law & Order: Special Victims Unit,Lei & Ordem: Unidade Especial,Series,1999,8.1,149406,Netflix|Prime Video,Crime|Drama|Mystery,Dick Wolf
+tt0947810,Green Zone,Green Zone: Combate pela Verdade,Film,2010,6.8,149331,Prime Video,Action|Drama|Thriller,Paul Greengrass
+tt33071426,The Drama,O Drama,Film,2026,7.1,148961,HBO Max,Comedy|Drama|Romance,Kristoffer Borgli
+tt8404614,The Two Popes,Dois Papas,Film,2019,7.6,148894,Netflix,Biography|Drama,Fernando Meirelles
+tt5348176,Barry,Barry,Series,2018,8.3,147596,HBO Max,Action|Comedy|Crime,"Alec Berg, Bill Hader"
+tt32246771,Bring Her Back,Volta Para Mim,Film,2025,7.1,147442,HBO Max,Horror|Mystery,"Michael Philippou, Danny Philippou"
+tt0374463,The Pacific,The Pacific,Series,2010,8.3,147291,Prime Video|HBO Max,Action|Adventure|Drama,Bruce C. McKenna
+tt1536537,What Happened to Monday,Sete Irmãs,Film,2017,6.8,147197,Prime Video,Action|Crime|Fantasy,Tommy Wirkola
+tt1055292,Life as We Know It,É a Vida!,Film,2010,6.5,147147,Netflix,Comedy|Drama|Romance,Greg Berlanti
+tt0120789,Pleasantville,Pleasantville - Viagem Ao Passado,Film,1998,7.5,146927,Netflix,Comedy|Drama|Fantasy,Gary Ross
+tt14205554,KPop Demon Hunters,Guerreiras do K-Pop,Film,2025,7.4,146779,Netflix,Action|Adventure|Animation,"Chris Appelhans, Maggie Kang"
+tt7979580,The Mitchells vs. the Machines,Os Mitchell Contra as Máquinas,Film,2021,7.6,146326,Netflix,Adventure|Animation|Comedy,Mike Rianda
+tt2312718,Homefront,Homefront: A Última Defesa,Film,2013,6.5,146009,Netflix,Action|Crime|Thriller,Gary Fleder
+tt2503944,Burnt,À Procura de Uma Estrela,Film,2015,6.6,145551,Prime Video,Comedy|Drama,John Wells
+tt3748172,Gerald's Game,Gerald's Game,Film,2017,6.5,145547,Netflix,Drama|Horror|Thriller,Mike Flanagan
+tt14138650,The Pale Blue Eye,Os Olhos de Allan Poe,Film,2022,6.6,144971,Netflix,Crime|Horror|Mystery,Scott Cooper
+tt0112431,Babe,Um Porquinho Chamado Babe,Film,1995,6.9,144958,Netflix,Comedy|Drama|Family,Chris Noonan
+tt12590266,Cyberpunk: Edgerunners,Cyberpunk: Edgerunners,Series,2022,8.3,144804,Netflix,Action|Adventure|Animation,"Rafał Jaki, Bartosz Sztybor"
+tt3846674,To All the Boys I've Loved Before,A Todos os Rapazes que Amei,Film,2018,7.0,144429,Netflix,Comedy|Drama|Romance,Susan Johnson
+tt0453451,Mr. Bean's Holiday,Mr Bean em Férias,Film,2007,6.4,144118,Prime Video,Comedy|Family,Steve Bendelack
+tt3967856,Okja,Okja,Film,2017,7.3,144113,Netflix,Action|Adventure|Drama,Bong Joon-ho
+tt0097351,Field of Dreams,Campo de Sonhos,Film,1989,7.5,143747,Netflix,Drama|Family|Fantasy,Phil Alden Robinson
+tt2763304,T2 Trainspotting,T2 Trainspotting,Film,2017,7.1,143743,Netflix,Comedy|Crime|Drama,Danny Boyle
+tt2649356,Sharp Objects,Sharp Objects,Series,2018,8.0,143660,HBO Max,Crime|Drama|Mystery,Marti Noxon
+tt1830617,Grimm,Grimm,Series,2011,7.9,143314,Prime Video,Action|Adventure|Crime,"David Greenwalt, Jim Kouf, Stephen Carpenter"
+tt0103359,Batman: The Animated Series,Batman: A Série Animada,Series,1992,9.0,141482,Prime Video,Action|Adventure|Animation,"Bruce Timm, Eric Radomski"
+tt14539740,Godzilla X Kong: The New Empire,Godzilla x Kong: O Novo Império,Film,2024,6.0,141352,Prime Video|HBO Max,Action|Adventure|Fantasy,Adam Wingard
+tt1204975,Last Vegas,Last Vegas - Despedida de Arromba,Film,2013,6.6,141343,Netflix,Comedy,Jon Turteltaub
+tt15567174,The Fall of the House of Usher,A Queda da Casa de Usher,Series,2023,7.9,141084,Netflix,Drama|Horror|Mystery,Mike Flanagan
+tt0496424,30 Rock,30 Rock,Series,2006,8.3,141040,Netflix,Comedy,Tina Fey
+tt7909970,Unbelievable,Unbelievable,Series,2019,8.3,140815,Netflix,Crime|Drama,Susannah Grant
+tt0059800,Thunderball,007 - Operação Relâmpago,Film,1965,6.9,140775,Prime Video,Action|Adventure|Thriller,Terence Young
+tt7587890,The Rookie,The Rookie,Series,2018,8.0,140423,Netflix,Action|Crime|Drama,Alexi Hawley
+tt7068946,The Accountant 2,The Accountant 2 - Acerto de Contas,Film,2025,6.6,139191,Prime Video,Action|Crime|Drama,Gavin O'Connor
+tt1628033,Top Gear,Top Gear,Series,2002,8.7,138893,Prime Video,Adventure|Comedy|Sport,"Andy Wilman, Jeremy Clarkson"
+tt11743610,The Terminal List,A Lista Terminal,Series,2022,7.9,138473,Prime Video,Action|Drama|Thriller,David DiGilio
+tt6048922,Greyhound,Missão Greyhound,Film,2020,7.0,138404,Apple TV+,Action|Drama|History,Aaron Schneider
+tt6394270,Bombshell,Bombshell - O Escândalo,Film,2019,6.8,138344,Prime Video,Biography|Drama,Jay Roach
+tt0314353,Tears of the Sun,Operação Especial,Film,2003,6.6,138265,Netflix,Action|Drama|Thriller,Antoine Fuqua
+tt4849438,Baahubali 2: The Conclusion,Baahubali 2: The Conclusion,Film,2017,8.2,138264,Netflix,Action|Drama,ఎస్.ఎస్. రాజమౌళి
+tt1305826,Adventure Time,Hora de Aventuras,Series,2010,8.7,138107,HBO Max,Action|Adventure|Animation,Pendleton Ward
+tt32141377,28 Years Later: The Bone Temple,28 Anos Depois: O Templo dos Ossos,Film,2026,7.2,137674,Netflix,Horror|Sci-Fi|Thriller,Nia DaCosta
+tt1524930,Vacation,Férias,Film,2015,6.2,137531,Netflix,Adventure|Comedy,"John Francis Daley, Jonathan Goldstein"
+tt1235099,Lie to Me,Lie to Me - O Rosto da Mentira,Series,2009,8.0,136978,Prime Video,Crime|Drama|Mystery,Sam Baum
+tt0094862,Child's Play,"Chucky, o Boneco Diabólico",Film,1988,6.7,136536,Prime Video,Horror|Thriller,Tom Holland
+tt1911644,The Call,A Chamada,Film,2013,6.7,136431,Netflix,Crime|Drama|Horror,Brad Anderson
+tt2699128,The Leftovers,The Leftovers,Series,2014,8.3,136398,HBO Max,Drama|Fantasy|Mystery,"Damon Lindelof, Tom Perrotta"
+tt20215968,Hit Man,Assassino Profissional,Film,2023,6.8,136122,HBO Max,Comedy|Crime|Romance,Richard Linklater
+tt1590193,The Commuter,The Commuter - O Passageiro,Film,2018,6.3,135910,Netflix|Prime Video,Action|Mystery|Thriller,Jaume Collet Serra
+tt0427340,Masters of the Universe,Masters of the Universe,Film,2026,6.4,135618,Prime Video,Action|Adventure|Fantasy,Travis Knight
+tt0216216,The 6th Day,O 6º Dia,Film,2000,6.0,135537,Netflix,Action|Mystery|Sci-Fi,Roger Spottiswoode
+tt0422720,Marie Antoinette,Marie Antoinette,Film,2006,6.5,134956,Netflix,Biography|Drama|History,Sofia Coppola
+tt0430357,Miami Vice,Miami Vice,Film,2006,6.1,134938,Netflix,Action|Crime|Drama,Michael Mann
+tt10370710,The Worst Person in the World,A Pior Pessoa do Mundo,Film,2021,7.7,134846,HBO Max,Comedy|Drama|Romance,Joachim Trier
+tt0317198,Bridget Jones: The Edge of Reason,O Novo Diário de Bridget Jones,Film,2004,6.0,134792,Netflix,Comedy|Drama|Romance,Beeban Kidron
+tt1226837,Beautiful Boy,Beautiful Boy,Film,2018,7.4,134673,Prime Video,Biography|Drama,Felix van Groeningen
+tt1615160,The Foreigner,O Estrangeiro,Film,2017,7.0,134503,HBO Max,Action|Crime|Thriller,Martin Campbell
+tt15677150,Shrinking,Terapia Sem Filtros,Series,2023,8.2,134345,Apple TV+,Comedy|Drama,"Brett Goldstein, Jason Segel, Bill Lawrence"
+tt27403986,Juror #2,Jurado n.º 2,Film,2024,7.0,134110,HBO Max,Crime|Drama|Mystery,Clint Eastwood
+tt0472062,Charlie Wilson's War,Jogos de Poder,Film,2007,7.0,133919,Netflix,Biography|Comedy|Drama,Mike Nichols
+tt0104694,A League of Their Own,Liga de Mulheres,Film,1992,7.4,133809,Netflix,Comedy|Drama|Sport,Penny Marshall
+tt1489428,Justified,Justified,Series,2010,8.6,133708,Prime Video,Action|Crime|Drama,Graham Yost
+tt6470478,The Good Doctor,The Good Doctor,Series,2017,8.0,133439,Netflix,Drama,David Shore
+tt0421073,Street Kings,Os Reis da Rua,Film,2008,6.8,131870,Netflix,Action|Crime|Thriller,David Ayer
+tt0120791,Practical Magic,Magia e Sedução,Film,1998,6.4,131472,Netflix|HBO Max,Comedy|Fantasy|Romance,Griffin Dunne
+tt8721424,"tick, tick... BOOM!","tick, tick... BOOM!",Film,2021,7.5,131197,Netflix,Biography|Comedy|Drama,Lin-Manuel Miranda
+tt11233960,The Unforgivable,Indesculpável,Film,2021,7.2,130821,Netflix,Crime|Drama|Mystery,Nora Fingscheidt
+tt7908628,What We Do in the Shadows,What We Do in the Shadows,Series,2019,8.5,130788,HBO Max,Comedy|Fantasy|Horror,Jemaine Clement
+tt0804484,Foundation,Fundação,Series,2021,7.6,130737,Apple TV+,Drama|Sci-Fi,"David S. Goyer, Josh Friedman"
+tt0062512,You Only Live Twice,007 - Só Se Vive Duas Vezes,Film,1967,6.8,130098,Prime Video,Action|Adventure|Thriller,Lewis Gilbert
+tt4635282,The OA,The OA,Series,2016,7.8,129983,Netflix,Drama|Fantasy|Mystery,"Brit Marling, Zal Batmanglij"
+tt5626028,My Hero Academia,My Hero Academia,Series,2016,8.2,129961,Netflix,Action|Adventure|Animation,
+tt4686844,The Death of Stalin,A Morte de Estaline,Film,2017,7.3,129575,HBO Max,Comedy|Drama|History,Armando Iannucci
+tt0206512,SpongeBob SquarePants,SpongeBob SquarePants,Series,1999,8.2,129327,Netflix|Prime Video,Animation|Comedy|Family,Stephen Hillenburg
+tt1860353,Turbo,Turbo,Film,2013,6.4,129299,Netflix|Prime Video,Adventure|Animation|Comedy,David Soren
+tt0406375,Zathura: A Space Adventure,Zathura - Aventura no Espaço,Film,2005,6.3,129205,Netflix,Action|Adventure|Comedy,Jon Favreau
+tt32565993,The Sheep Detectives,As Ovelhas Detetives,Film,2026,7.3,129092,Prime Video,Animation|Comedy|Family,Kyle Balda
+tt2381991,The Huntsman: Winter's War,O Caçador e a Rainha do Gelo,Film,2016,6.1,128768,Netflix,Action|Adventure|Drama,Cedric Nicolas-Troyan
+tt0467200,The Other Boleyn Girl,"Duas Irmãs, Um Rei",Film,2008,6.7,128709,Netflix,Biography|Drama|History,Justin Chadwick
+tt1869454,Good Omens,Bons Augúrios,Series,2019,8.0,128434,Prime Video,Comedy|Drama|Fantasy,Neil Gaiman
+tt14641788,Enola Holmes 2,Enola Holmes 2,Film,2022,6.8,128338,Netflix,Action|Adventure|Crime,Harry Bradbeer
+tt1201167,Funny People,Gente Gira,Film,2009,6.3,128245,Netflix,Comedy|Drama,Judd Apatow
+tt0076752,The Spy Who Loved Me,007 - Agente Irresistível,Film,1977,7.0,127790,Prime Video,Action|Adventure|Thriller,Lewis Gilbert
+tt1740299,The Man in the High Castle,O Homem do Castelo Alto,Series,2015,7.9,127703,Prime Video,Drama|Sci-Fi|Thriller,Frank Spotnitz
+tt2879552,11.22.63,22.11.63,Series,2016,8.0,127421,Prime Video,Drama|Mystery|Romance,
+tt0070328,Live and Let Die,007 - Vive e Deixa Morrer,Film,1973,6.7,127219,Prime Video,Action|Adventure|Thriller,Guy Hamilton
+tt2403776,Shadow and Bone,Shadow and Bone,Series,2021,7.5,126957,Netflix,Action|Adventure|Drama,Eric Heisserer
+tt9319668,1899,1899,Series,2022,7.3,126698,Netflix,Adventure|Drama|Thriller,"Jantje Friese, Baran bo Odar"
+tt4225622,The Babysitter,The Babysitter,Film,2017,6.4,126595,Netflix,Comedy|Horror,McG
+tt19244304,It: Welcome to Derry,IT: Welcome to Derry,Series,2025,7.9,126367,HBO Max,Fantasy|Horror,"Andy Muschietti, Barbara Muschietti, Jason Fuchs"
+tt27489557,Abigail,Abigail,Film,2024,6.5,126063,Netflix,Action|Comedy|Crime,"Tyler Gillett, Matt Bettinelli-Olpin"
+tt32376165,A House of Dynamite,Prestes a Explodir,Film,2025,6.4,125904,Netflix,Drama|Thriller,Kathryn Bigelow
+tt0066995,Diamonds Are Forever,007 - Os Diamantes São Eternos,Film,1971,6.5,125764,Prime Video,Action|Adventure|Thriller,Guy Hamilton
+tt0081573,Superman II,Superman II - A Aventura Continua,Film,1980,6.8,125534,HBO Max,Action|Adventure|Sci-Fi,Richard Lester
+tt0107206,In the Line of Fire,Na Linha de Fogo,Film,1993,7.2,125400,Netflix,Action|Crime|Drama,Wolfgang Petersen
+tt6189022,Angel Has Fallen,Assalto ao Poder,Film,2019,6.4,125393,Netflix|Prime Video|HBO Max,Action|Thriller,Ric Roman Waugh
+tt15940132,War Machine,Máquina Bélica,Film,2026,6.3,125210,Netflix,Action|Sci-Fi|Thriller,Patrick Hughes
+tt31868189,Happy Gilmore 2,O Maluco do Golfe 2,Film,2025,6.1,124841,Netflix,Comedy|Sport,Kyle Newacheck
+tt3811906,Malignant,Maligno,Film,2021,6.2,124446,HBO Max,Crime|Drama|Horror,James Wan
+tt0071807,The Man with the Golden Gun,007 - O Homem da Pistola Dourada,Film,1974,6.7,124232,Prime Video,Action|Adventure|Thriller,Guy Hamilton
+tt11337908,Maid,Criada,Series,2021,8.3,124220,Netflix,Drama,Molly Smith Metzler
+tt0086567,WarGames,Jogos de Guerra,Film,1983,7.1,124026,Prime Video,Action|Drama|Sci-Fi,John Badham
+tt21064584,The Iron Claw,The Iron Claw,Film,2023,7.5,123857,HBO Max,Biography|Drama|Sport,Sean Durkin
+tt1450321,Filth,Lixo,Film,2013,7.0,123771,Prime Video,Action|Comedy|Crime,Jon S. Baird
+tt2224026,Home,Home: A Minha Casa,Film,2015,6.5,123734,Prime Video,Adventure|Animation|Comedy,Tim Johnson
+tt13452446,Damsel,A Donzela,Film,2024,6.1,123632,Netflix,Action|Adventure|Fantasy,Juan Carlos Fresnadillo
+tt0313542,Runaway Jury,O Júri,Film,2003,7.1,123243,Prime Video,Crime|Drama|Thriller,Gary Fleder
+tt0097742,Licence to Kill,007 - Licença para Matar,Film,1989,6.7,122914,Prime Video,Action|Adventure|Thriller,John Glen
+tt4364194,The Peanut Butter Falcon,O Falcão Manteiga de Amendoim,Film,2019,7.6,122495,HBO Max,Adventure|Comedy|Drama,"Tyler Nilson, Michael Schwartz"
+tt1985949,The Angry Birds Movie,Angry Birds - O Filme,Film,2016,6.3,122393,Netflix,Action|Adventure|Animation,"Clay Kaytis, Fergal Reilly"
+tt8385148,Hitman's Wife's Bodyguard,O Guarda-Costas e a Mulher do Assassino,Film,2021,6.1,122238,Prime Video,Action|Comedy|Crime,Patrick Hughes
+tt1206885,Rambo: Last Blood,Rambo - A Última Batalha,Film,2019,6.1,122190,Netflix|Prime Video,Action|Crime|Thriller,Adrian Grünberg
+tt0086034,Octopussy,007 - Operação Tentáculo,Film,1983,6.5,122139,Prime Video,Action|Adventure|Thriller,John Glen
+tt4094724,The Purge: Election Year,A Purga: Ano de Eleições,Film,2016,6.0,122073,Netflix,Action|Crime|Horror,James DeMonaco
+tt0283111,Van Wilder,Van Wilder - Sempre a Abrir,Film,2002,6.4,121995,Prime Video,Comedy|Romance,Walt Becker
+tt1131729,Pirate Radio,O Barco do Rock,Film,2009,7.3,121764,Prime Video,Comedy|Drama|Music,Richard Curtis
+tt1043813,Titans,Titans,Series,2018,7.4,121723,Netflix,Action|Adventure|Crime,"Geoff Johns, Greg Berlanti, Akiva Goldsman"
+tt27995114,Dept. Q,Dept. Q,Series,2025,8.1,121535,Netflix,Crime|Drama|Mystery,"Scott Frank, Chandni Lakhani"
+tt7569592,Chilling Adventures of Sabrina,As Arrepiantes Aventuras de Sabrina,Series,2018,7.4,121526,Netflix,Drama|Fantasy|Horror,Roberto Aguirre-Sacasa
+tt8550800,The Outsider,The Outsider,Series,2020,7.6,121512,HBO Max,Crime|Drama|Horror,Richard Price
+tt0099700,Gremlins 2: The New Batch,Gremlins 2: A Nova Geração,Film,1990,6.5,121267,HBO Max,Comedy|Fantasy|Horror,Joe Dante
+tt1791528,Inherent Vice,Vício Intrínseco,Film,2014,6.6,121250,HBO Max,Comedy|Crime|Drama,Paul Thomas Anderson
+tt12004706,Panchayat,पंचायत,Series,2020,9.0,121000,Prime Video,Comedy|Drama,"Chandan Kumar, Deepak Kumar Mishra, Arunabh Kumar, Akshat Vijaywargiya, Adarsh Kushwah"
+tt8134470,The Undoing,The Undoing,Series,2020,7.4,120575,HBO Max,Crime|Drama|Mystery,David E. Kelley
+tt1568921,The Secret World of Arrietty,O Mundo Secreto de Arrietty,Film,2010,7.6,120236,Netflix,Adventure|Animation|Drama,米林宏昌
+tt4270492,Billions,Billions,Series,2016,8.3,120044,HBO Max,Drama,"Andrew Ross Sorkin, Brian Koppelman, David Levien"
+tt0079574,Moonraker,007 - Aventura no Espaço,Film,1979,6.3,120000,Prime Video,Action|Adventure|Sci-Fi,Lewis Gilbert
+tt29768334,Train Dreams,Sonhos e Comboios,Film,2025,7.5,119979,Netflix,Drama,Clint Bentley
+tt0104652,Porco Rosso,Porco Rosso - O Porquinho Voador,Film,1992,7.7,119888,Netflix,Adventure|Animation|Comedy,宮崎駿
+tt11041332,Yellowjackets,Yellowjackets,Series,2021,7.7,119678,Prime Video|HBO Max,Drama|Horror|Mystery,"Ashley Lyle, Bart Nickerson"
+tt1911658,Penguins of Madagascar,Os Pinguins de Madagáscar: O filme,Film,2014,6.7,119431,Prime Video,Action|Adventure|Animation,"Simon J. Smith, Eric Darnell"
+tt31434639,Warfare,Warfare,Film,2025,7.1,119331,Prime Video,Action|Drama|War,"Ray Mendoza, Alex Garland"
+tt0082398,For Your Eyes Only,007 - Missão Ultra-Secreta,Film,1981,6.7,118612,Prime Video,Action|Adventure|Thriller,John Glen
+tt4332232,Fractured,Fractured,Film,2019,6.5,118549,Netflix,Drama|Mystery|Thriller,Brad Anderson
+tt4919268,Bad Boys: Ride or Die,Bad Boys: Tudo ou Nada,Film,2024,6.5,117906,Prime Video,Action|Adventure|Comedy,"Adil El Arbi, Bilall Fallah"
+tt7520794,Russian Doll,Boneca Russa,Series,2019,7.7,117881,Netflix,Comedy|Drama|Mystery,"Natasha Lyonne, Amy Poehler, Leslye Headland"
+tt5296406,Designated Survivor,Sobrevivente Designado,Series,2016,7.4,117583,Netflix,Action|Drama|Mystery,David Guggenheim
+tt35495073,Heated Rivalry,Heated Rivalry,Series,2025,8.7,117495,HBO Max,Drama|Romance|Sport,Jacob Tierney
+tt0112159,Neon Genesis Evangelion,Neon Genesis Evangelion,Series,1995,8.5,117404,Netflix,Action|Animation|Drama,
+tt0093428,The Living Daylights,007 - Risco Imediato,Film,1987,6.7,117054,Prime Video,Action|Adventure|Thriller,John Glen
+tt2709692,The Grinch,Grinch,Film,2018,6.4,117045,Netflix|Prime Video,Animation|Comedy|Family,"Yarrow Cheney, Scott Mosier"
+tt10293938,Outer Banks,Outer Banks,Series,2020,7.5,116899,Netflix,Action|Adventure|Crime,"Josh Pate, Shannon Burke, Jonas Pate"
+tt1478964,Attack the Block,ETs in da Bairro,Film,2011,6.6,116802,Prime Video,Action|Adventure|Comedy,Joe Cornish
+tt2013293,The Wind Rises,As Asas do Vento,Film,2013,7.8,116367,Netflix,Animation|Biography|Drama,宮崎駿
+tt6315640,Atypical,Atypical,Series,2017,8.2,115957,Netflix,Comedy|Drama,Robia Rashid
+tt1860242,The Highwaymen,Emboscada Final,Film,2019,6.9,115957,Netflix,Biography|Crime|Drama,John Lee Hancock
+tt27503384,Perfect Days,Dias Perfeitos,Film,2023,7.9,115907,Prime Video,Drama,Wim Wenders
+tt5232792,Lost in Space,Perdidos no Espaço,Series,2018,7.3,115436,Netflix,Adventure|Drama|Family,Irwin Allen
+tt27165187,The End of Oak Street,O Fim de Oak Street,Film,2026,6.1,115436,HBO Max,Action|Adventure|Sci-Fi,David Robert Mitchell
+tt3420504,Finch,Finch,Film,2021,6.9,115116,Apple TV+,Adventure|Drama|Sci-Fi,Miguel Sapochnik
+tt9544034,The Family Man,द फ़ैमिली मैन,Series,2019,8.6,114994,Prime Video,Action|Comedy|Crime,"Raj Nidimoru, Krishna D.K."
+tt16431404,Apex,Predador Dominante,Film,2026,6.1,114919,Netflix,Action|Thriller,Baltasar Kormákur
+tt7985704,Operation Fortune: Ruse de Guerre,Operação Fortune: Missão Mortífera,Film,2023,6.3,114886,Prime Video,Action|Adventure|Comedy,Guy Ritchie
+tt0351977,Walking Tall,Walking Tall - Justiceiro Incorruptível,Film,2004,6.2,114500,Prime Video,Action|Crime,Kevin Bray
+tt5503686,Hustlers,Ousadas e Golpistas,Film,2019,6.3,114434,HBO Max,Comedy|Crime|Drama,Lorene Scafaria
+tt6566576,Fear Street: Part One - 1994,Rua do Medo  – Parte 1: 1994,Film,2021,6.2,113915,Netflix,Drama|Horror|Mystery,Leigh Janiak
+tt22898462,The Conjuring: Last Rites,The Conjuring 4: Extrema-Unção,Film,2025,6.2,113895,Netflix,Horror|Mystery|Thriller,Michael Chaves
+tt7949218,See,See,Series,2019,7.6,113593,Apple TV+,Action|Drama|Sci-Fi,Steven Knight
+tt13274016,Reptile,Reptile,Film,2023,6.8,113482,Netflix,Crime|Drama|Mystery,Grant Singer
+tt7939766,I'm Thinking of Ending Things,Tudo Acaba Agora,Film,2020,6.5,113189,Netflix,Drama|Thriller,Charlie Kaufman
+tt12758060,Tetris,Tetris,Film,2023,7.4,112812,Apple TV+,Biography|Drama|History,Jon S. Baird
+tt11145118,Creed III,Creed III,Film,2023,6.7,112670,Prime Video,Action|Drama|Sport,Michael B. Jordan
+tt8064302,Dead to Me,Dead to Me,Series,2019,7.9,112579,Netflix,Comedy|Crime|Drama,Liz Feldman
+tt10813940,Ginny & Georgia,Ginny e Georgia,Series,2021,7.5,112180,Netflix,Comedy|Drama,Sarah Lampert
+tt0994314,Code Geass: Lelouch of the Rebellion,Code Geass: Lelouch of the Rebellion,Series,2006,8.7,111950,Netflix,Action|Animation|Drama,
+tt0118480,Stargate SG-1,Stargate SG-1,Series,1997,8.4,111450,Prime Video,Action|Adventure|Drama,"Brad Wright, Jonathan Glassner"
+tt0064757,On Her Majesty's Secret Service,007 - Ao Serviço de Sua Majestade,Film,1969,6.7,111351,Prime Video,Action|Adventure|Thriller,Peter R. Hunt
+tt8580274,Eurovision Song Contest: The Story of Fire Saga,Festival Eurovisão da Canção: A História dos Fire Saga,Film,2020,6.5,111219,Netflix,Comedy|Music,David Dobkin
+tt0337921,Cellular,Ligação de Alto Risco,Film,2004,6.5,111075,Netflix,Action|Crime|Thriller,David R. Ellis
+tt0086200,Risky Business,Negócio Arriscado,Film,1983,6.8,110864,HBO Max,Comedy|Crime|Drama,Paul Brickman
+tt4682786,Collateral Beauty,Beleza Colateral,Film,2016,6.8,110728,Netflix,Drama|Romance,David Frankel
+tt17491088,The Diplomat,A Diplomata,Series,2023,8.1,110486,Netflix,Drama|Thriller,Debora Cahn
+tt3007572,Locke & Key,Locke & Key,Series,2020,7.3,110415,Netflix,Drama|Fantasy|Horror,"Meredith Averill, Aron Eli Coleite, Carlton Cuse"
+tt14257582,Wolfs,Lobos Solitários,Film,2024,6.5,110334,Apple TV+,Action|Comedy|Crime,Jon Watts
+tt30253473,Materialists,O Match Perfeito,Film,2025,6.2,110075,HBO Max,Comedy|Drama|Romance,Celine Song
+tt3544112,Sing Street,Sing Street,Film,2016,7.9,109754,HBO Max,Comedy|Drama|Music,John Carney
+tt5189670,Making a Murderer,Making a Murderer,Series,2015,8.5,109546,Netflix,Crime|Documentary,"Moira Demos, Laura Ricciardi"
+tt4139588,Polar,Polar,Film,2019,6.3,109339,Netflix,Action|Crime|Thriller,Jonas Åkerlund
+tt21235248,Ghostbusters: Frozen Empire,Caça-Fantasmas: O Império do Gelo,Film,2024,6.1,109322,Prime Video,Action|Adventure|Comedy,Gil Kenan
+tt2140379,Self/less,Outro/Eu,Film,2015,6.5,109102,Prime Video,Action|Mystery|Sci-Fi,Tarsem Singh
+tt13309742,Blue Eye Samurai,BLUE EYE SAMURAI,Series,2023,8.7,109093,Netflix,Action|Adventure|Animation,"Amber Noizumi, Michael Green"
+tt11301886,Rebel Ridge,Rebel Ridge,Film,2024,6.8,108543,Netflix,Action|Crime|Drama,Jeremy Saulnier
+tt8629748,Spenser Confidential,Spenser: Confidencial,Film,2020,6.2,108346,Netflix,Action|Comedy|Crime,Peter Berg
+tt8421350,Manifest,Manifest: O Mistério do Voo 828,Series,2018,7.0,108075,Netflix,Drama|Mystery|Sci-Fi,Jeff Rake
+tt8623904,Last Christmas,Last Christmas,Film,2019,6.5,108068,Prime Video,Comedy|Drama|Fantasy,Paul Feig
+tt6292852,I Am Mother,I Am Mother,Film,2019,6.7,108010,Netflix,Drama|Mystery|Sci-Fi,Grant Sputore
+tt6924650,Midway,Midway,Film,2019,6.7,107795,Prime Video,Action|Drama|History,Roland Emmerich
+tt1034415,Suspiria,Suspiria,Film,2018,6.7,107670,Prime Video,Drama|Fantasy|Horror,Luca Guadagnino
+tt33332385,Widow's Bay,Widow's Bay,Series,2026,8.1,107565,Apple TV+,Comedy|Horror|Mystery,Katie Dippold
+tt10655524,It Ends with Us,Isto Acaba Aqui,Film,2024,6.3,106939,Prime Video,Drama|Romance,Justin Baldoni
+tt0017925,The General,Pamplinas Maquinista,Film,1926,8.1,106890,Prime Video,Action|Adventure|Comedy,"Clyde Bruckman, Buster Keaton"
+tt5884796,Plane,Missão de Resgate,Film,2023,6.5,106574,Netflix|Prime Video,Action|Adventure|Thriller,Jean-François Richet
+tt3530232,Last Week Tonight with John Oliver,John Oliver,Series,2014,8.8,106437,HBO Max,Comedy|News|Talk-Show,John Oliver
+tt0363589,Elephant,Elefante,Film,2003,7.1,106377,HBO Max,Crime|Drama|Thriller,Gus Van Sant
+tt10618286,Mank,Mank,Film,2020,6.8,106290,Netflix,Biography|Drama,David Fincher
+tt1195478,The Five-Year Engagement,Espera Aí... Que Já Casamos,Film,2012,6.2,106191,Netflix,Comedy|Drama|Romance,Nicholas Stoller
+tt0362359,The O.C.,The O.C.: Um Estranho no Paraíso,Series,2003,7.6,106056,Prime Video|HBO Max,Comedy|Drama|Romance,Josh Schwartz
+tt0112130,Pride and Prejudice,Orgulho e Preconceito,Series,1995,8.8,105921,Prime Video,Drama|Romance,Andrew Davies
+tt6467266,Sing 2,Cantar! 2,Film,2021,7.3,105193,Netflix|Prime Video,Adventure|Animation|Comedy,Garth Jennings
+tt7550000,Project Power,Project Power,Film,2020,6.0,105139,Netflix,Action|Crime|Sci-Fi,"Henry Joost, Ariel Schulman"
+tt0356470,A Cinderella Story,A Cinderella Story,Film,2004,6.0,105092,Netflix,Comedy|Family|Romance,Mark Rosman
+tt1230414,It's Complicated,Amar... é Complicado!,Film,2009,6.6,105077,Netflix,Comedy|Drama|Romance,Nancy Meyers
+tt7134908,Elite,Elite,Series,2018,7.1,104301,Netflix,Crime|Drama|Thriller,"Darío Madrona, Carlos Montero"
+tt0087277,Footloose,Footloose - A Música Está do teu Lado,Film,1984,6.6,104013,Netflix,Drama|Music|Romance,Herbert Ross
+tt5220122,Hotel Transylvania 3: Summer Vacation,Hotel Transylvania 3: Umas Férias Monstruosas,Film,2018,6.3,103921,Netflix,Adventure|Animation|Comedy,Genndy Tartakovsky
+tt8714904,Narcos: Mexico,Narcos: Mexico,Series,2018,8.3,103762,Netflix,Biography|Crime|Drama,"Chris Brancato, Carlo Bernard, Doug Miro"
+tt0312172,Monk,Monk,Series,2002,8.1,103701,Prime Video,Comedy|Crime|Drama,Andy Breckman
+tt8806524,Star Trek: Picard,Star Trek - Picard,Series,2020,7.5,103383,Prime Video,Action|Adventure|Drama,"Alex Kurtzman, Kirsten Beyer, Akiva Goldsman, Michael Chabon"
+tt1679335,Trolls,Trolls,Film,2016,6.4,103298,Prime Video,Adventure|Animation|Comedy,Mike Mitchell
+tt6878306,News of the World,Notícias do Mundo,Film,2020,6.8,102837,Netflix,Action|Adventure|Drama,Paul Greengrass
+tt0093629,A Nightmare on Elm Street 3: Dream Warriors,Pesadelo em Elm Street 3,Film,1987,6.7,102733,HBO Max,Fantasy|Horror,Chuck Russell
+tt1961175,American Assassin,Assassino Americano,Film,2017,6.2,102616,Prime Video,Action|Thriller,Michael Cuesta
+tt13833978,The Lincoln Lawyer,Nos Meandros da Lei,Series,2022,7.8,102407,Netflix,Crime|Drama|Mystery,David E. Kelley
+tt0284837,Ali G Indahouse,Ali G,Film,2002,6.2,101981,Prime Video,Comedy,Mark Mylod
+tt21807222,Saw X,Saw X,Film,2023,6.6,101915,Prime Video,Crime|Drama|Horror,Kevin Greutert
+tt32430579,Crime 101,Crime 101,Film,2026,6.8,101618,Prime Video,Crime|Drama|Thriller,Bart Layton
+tt13314558,Day Shift,Day Shift,Film,2022,6.1,101402,Netflix,Action|Comedy|Fantasy,J.J. Perry
+tt30988739,Black Bag,Black Bag,Film,2025,6.7,101285,Prime Video,Drama|Mystery|Romance,Steven Soderbergh
+tt17677860,Presumed Innocent,Presumível Inocente,Series,2024,7.7,101093,Apple TV+,Crime|Drama|Mystery,David E. Kelley
+tt3416532,A Monster Calls,Sete Minutos Depois da Meia-Noite,Film,2016,7.4,100553,Prime Video,Adventure|Drama|Family,J. A. Bayona
+tt9815454,Unorthodox,Unorthodox,Series,2020,8.0,100518,Netflix,Drama,"Anna Winger, Alexa Karolinski"
+tt6524350,Big Mouth,Big Mouth,Series,2017,7.7,100324,Netflix,Animation|Comedy|Romance,"Nick Kroll, Mark Levin, Jennifer Flackett, Andrew Goldberg"
+tt1462059,Falling Skies,Falling Skies,Series,2011,7.1,100257,Netflix|Prime Video,Action|Adventure|Drama,Robert Rodat
+tt3502248,Bosch,Bosch,Series,2014,8.5,100176,Prime Video,Crime|Drama,Eric Overmyer
+tt0102492,My Girl,O Meu Primeiro Beijo,Film,1991,6.9,100002,Netflix,Comedy|Drama|Family,Howard Zieff
+tt13024674,Army of Thieves,Exército de Ladrões,Film,2021,6.4,99937,Netflix,Action|Comedy|Crime,Matthias Schweighöfer
+tt6077448,Sacred Games,Jogos Sagrados,Series,2018,8.5,99564,Netflix,Action|Crime|Drama,Vikramaditya Motwane
+tt10062292,Never Have I Ever,Eu Nunca…,Series,2020,7.8,99170,Netflix,Comedy|Drama,"Mindy Kaling, Lang Fisher"
+tt29603959,Novocaine,Novocaine,Film,2025,6.5,99053,Netflix,Action|Comedy|Crime,"Dan Berk, Robert Olsen"
+tt21942866,Dream Scenario,O Homem dos Teus sonhos,Film,2023,6.8,99003,HBO Max,Comedy|Drama|Fantasy,Kristoffer Borgli
+tt9698442,Behind Her Eyes,Por Trás dos Seus Olhos,Series,2021,7.2,98755,Netflix,Drama|Mystery|Thriller,Steve Lightfoot
+tt17490712,Mortal Kombat II,Mortal Kombat II,Film,2026,6.3,98674,HBO Max,Action|Adventure|Fantasy,Simon McQuoid
+tt33035373,His & Hers,ELE & ELA,Series,2026,7.1,97991,Netflix,Crime|Drama|Mystery,William Oldroyd
+tt32897959,Wuthering Heights,“O Monte dos Vendavais”,Film,2026,6.1,97786,HBO Max,Drama|Romance,Emerald Fennell
+tt5294550,All the Money in the World,Todo o Dinheiro do Mundo,Film,2017,6.8,97765,HBO Max,Biography|Crime|Drama,Ridley Scott
+tt0113161,Get Shorty,Jogos Quase Perigosos,Film,1995,6.9,97674,Prime Video,Comedy|Crime|Thriller,Barry Sonnenfeld
+tt6517102,Castlevania,Castlevania,Series,2017,8.3,97591,Netflix,Action|Adventure|Animation,Warren Ellis
+tt1294226,The Last Song,A Melodia do Adeus,Film,2010,6.0,97561,Netflix,Drama|Music|Romance,Julie Anne Robinson
+tt2057392,Eye in the Sky,Operação Eye in the Sky,Film,2015,7.3,97201,Prime Video,Drama|Thriller|War,Gavin Hood
+tt5712554,The Grand Tour,The Grand Tour,Series,2016,8.7,96981,Prime Video,Adventure|Comedy|Sport,"Jeremy Clarkson, Richard Hammond, James May, Andy Wilman"
+tt0165581,The King of Queens,O Rei do Queens,Series,1998,7.4,96973,Netflix,Comedy,"Michael J. Weithorn, David Litt"
+tt0368530,One Tree Hill,Lances da Vida,Series,2003,7.8,96932,Netflix|Prime Video,Drama|Romance|Sport,Mark Schwahn
+tt0181536,Finding Forrester,Descobrir Forrester,Film,2000,7.3,96823,Netflix,Drama|Sport,Gus Van Sant
+tt14169960,All of Us Are Dead,All of Us Are Dead,Series,2022,7.6,96772,Netflix,Action|Drama|Fantasy,"천성일, JQ Lee, 김남수"
+tt0270288,Confessions of a Dangerous Mind,Confissões de uma Mente Perigosa,Film,2002,7.0,96624,Netflix,Biography|Comedy|Crime,George Clooney
+tt5607976,His Dark Materials,Mundos Paralelos,Series,2019,7.7,96603,HBO Max,Adventure|Drama|Fantasy,Jack Thorne
+tt0371257,Stay,Stay - Entre a Vida e a Morte,Film,2005,6.7,96543,Prime Video,Drama|Mystery|Thriller,Marc Forster
+tt0077928,Midnight Express,O Expresso da Meia-Noite,Film,1978,7.5,96535,Netflix,Biography|Crime|Drama,Alan Parker
+tt10638036,Heartstopper,Heartstopper,Series,2022,8.5,96457,Netflix,Drama|Romance,Alice Oseman
+tt19854762,Hijack,Sequestro,Series,2023,7.3,96060,Apple TV+,Drama|Thriller,"George Kay, Jim Field Smith"
+tt6473300,Mirzapur,मिर्ज़ापुर,Series,2018,8.4,96005,Prime Video,Action|Crime|Drama,"Karan Anshuman, Puneet Krishna, Vineet Krishnan"
+tt2990140,The Christmas Chronicles,Crónicas de Natal,Film,2018,7.0,95779,Netflix,Adventure|Comedy|Family,Clay Kaytis
+tt11464826,The Social Dilemma,O Dilema das Redes Sociais,Film,2020,7.6,95636,Netflix,Documentary|Drama,Jeff Orlowski
+tt1289406,Harry Brown,Harry Brown,Film,2009,7.2,95591,Prime Video,Action|Crime|Drama,Daniel Barber
+tt0035423,Kate & Leopold,Kate & Leopold,Film,2001,6.4,95248,Netflix,Comedy|Fantasy|Romance,James Mangold
+tt7772588,For All Mankind,For All Mankind,Series,2019,8.1,95128,Apple TV+,Drama|Sci-Fi,"Matt Wolpert, Ronald D. Moore, Ben Nedivi"
+tt3718778,Over the Garden Wall,Para lá do jardim,Series,2014,8.7,95077,HBO Max,Adventure|Animation|Comedy,Patrick McHale
+tt26545992,Lanterns,Lanterns,Series,2026,7.7,95017,HBO Max,Action|Crime|Drama,"Damon Lindelof, Chris Mundy, Tom King"
+tt2654620,The Strain,The Strain,Series,2014,7.3,94993,Prime Video,Drama|Fantasy|Horror,"Guillermo del Toro, Carlton Cuse"
+tt9018736,Avatar: The Last Airbender,Avatar: O Último Airbender,Series,2024,7.1,94945,Netflix,Action|Adventure|Comedy,Albert Kim
+tt12001534,The Thursday Murder Club,O Clube do Crime das Quintas-Feiras,Film,2025,6.5,94751,Netflix,Comedy|Crime|Mystery,Chris Columbus
+tt5580146,Maniac,Maniac,Series,2018,7.6,94580,Netflix,Comedy|Drama|Sci-Fi,"Patrick Somerville, Cary Joji Fukunaga"
+tt22048412,MaXXXine,MaXXXine,Film,2024,6.2,94453,Prime Video,Crime|Horror,Ti West
+tt0770703,What's Your Number?,A Lista dos Ex,Film,2011,6.1,94095,Netflix,Comedy|Romance,Mark Mylod
+tt9701940,Fear Street: Part Two - 1978,Rua do Medo - Parte 2: 1978,Film,2021,6.7,93904,Netflix,Drama|Horror|Mystery,Leigh Janiak
+tt8291284,The Peripheral,The Peripheral,Series,2022,7.5,93660,Prime Video,Drama|Mystery|Sci-Fi,Scott B. Smith
+tt15574124,Peaky Blinders: The Immortal Man,Peaky Blinders: O Homem Imortal,Film,2026,6.5,93567,Netflix,Crime|Drama|History,Tom Harper
+tt5516154,Godless,Sem Deus,Series,2017,8.2,93414,Netflix,Action|Drama|Western,Scott Frank
+tt0396752,Nanny McPhee,Nanny McPhee - A Ama Mágica,Film,2005,6.6,93401,Prime Video,Comedy|Family|Fantasy,Kirk Jones
+tt4273800,The Good Nurse,O Enfermeiro da Noite,Film,2022,6.8,93393,Netflix,Biography|Crime|Drama,Tobias Lindholm
+tt0272020,The Last Castle,O Último Castelo,Film,2001,7.0,93282,Netflix,Action|Drama|Thriller,Rod Lurie
+tt1493274,Caught Stealing,Apanhado a Roubar,Film,2025,6.8,93249,HBO Max,Comedy|Crime|Thriller,Darren Aronofsky
+tt8690918,Resident Alien,Resident Alien,Series,2021,8.0,93202,Netflix,Comedy|Drama|Mystery,Chris Sheridan
+tt0061811,In the Heat of the Night,No Calor da Noite,Film,1967,7.9,93145,Prime Video,Drama|Mystery|Thriller,Norman Jewison
+tt31184028,Together,Together,Film,2025,6.7,93059,HBO Max,Horror|Romance,Michael Shanks
+tt1365050,Beasts of No Nation,Beasts of No Nation,Film,2015,7.7,92772,Netflix,Drama|War,Cary Joji Fukunaga
+tt1473832,Bridget Jones's Baby,O Bebé de Bridget Jones,Film,2016,6.4,92694,Netflix,Comedy|Drama|Romance,Sharon Maguire
+tt4627382,Roofman,Um Ladrão no Telhado,Film,2025,6.9,92277,Prime Video,Biography|Crime|Drama,Derek Cianfrance
+tt0356680,The Family Stone,Tudo em Família,Film,2005,6.3,92186,Prime Video,Comedy|Drama|Romance,Thomas Bezucha
+tt8359848,Climax,Clímax,Film,2018,6.9,92174,Prime Video,Drama|Horror|Music,Gaspar Noé
+tt7826376,Upload,Upload,Series,2020,7.7,92095,Prime Video,Comedy|Mystery|Sci-Fi,Greg Daniels
+tt10541088,Clarkson's Farm,Clarkson's Farm,Series,2021,9.0,92082,Prime Video,Comedy|Documentary|Reality-TV,
+tt11823076,Tiger King,"Tiger King: Morte, Caos e Loucura",Series,2020,7.5,92013,Netflix,Biography|Crime|Documentary,"Eric Goode, Rebecca Chaiklin"
+tt9466114,The Idea of You,A Ideia de Ti,Film,2024,6.3,91919,Prime Video,Comedy|Drama|Music,Michael Showalter
+tt32820897,Demon Slayer: Kimetsu No Yaiba Infinity Castle,Demon Slayer: Kimetsu no Yaiba Castelo Infinito,Film,2025,8.3,91405,Netflix|Prime Video,Action|Adventure|Animation,外崎春雄
+tt16968450,The Wonderful Story of Henry Sugar,A Incrível História de Henry Sugar,Film,2023,7.4,91367,Netflix,Adventure|Comedy|Drama,Wes Anderson
+tt3661210,The Dig,A Grande Escavação,Film,2021,7.1,91335,Netflix,Biography|Drama|History,Simon Stone
+tt5613484,Mid90s,mid90s,Film,2018,7.4,90503,HBO Max,Comedy|Drama,Jonah Hill
+tt6679794,Outlaw King,Outlaw King,Film,2018,6.9,90186,Netflix,Action|Biography|Drama,David Mackenzie
+tt0489974,Carnival Row,Carnival Row,Series,2019,7.6,90126,Prime Video,Crime|Drama|Fantasy,"Travis Beacham, René Echevarria"
+tt9866072,Holidate,Holidate,Film,2020,6.2,89780,Netflix,Comedy|Romance,John Whitesell
+tt0211933,Awake,Acordado,Film,2007,6.5,89689,Netflix,Crime|Drama|Mystery,Joby Harold
+tt2428170,Creep,Creep,Film,2014,6.3,89438,Netflix,Horror|Thriller,Patrick Brice
+tt0758790,The Tudors,Os Tudors,Series,2007,8.1,89398,Netflix|Prime Video,Drama|History|Romance,Michael Hirst
+tt26933824,Nobody Wants This,Ninguém Quer Isto,Series,2024,7.7,89393,Netflix,Comedy|Drama|Romance,Erin Foster
+tt3083016,Beverly Hills Cop: Axel F,O Caça Polícias: Axel Foley,Film,2024,6.4,89146,Netflix,Action|Comedy|Crime,Mark Molloy
+tt2452386,The Fundamentals of Caring,Amizades Improváveis,Film,2016,7.3,89044,Netflix,Comedy|Drama,Rob Burnett
+tt10059518,Unhinged,Em Fúria,Film,2020,6.0,88976,Prime Video,Action|Thriller,Derrick Borte
+tt24069848,American Primeval,O Despertar do Oeste Americano,Series,2025,8.0,88908,Netflix,Action|Drama|Thriller,Mark L. Smith
+tt1117385,Felon,"Felon, Condenado",Film,2008,7.4,88761,Netflix,Action|Drama|Thriller,Ric Roman Waugh
+tt0043265,The African Queen,A Rainha Africana,Film,1951,7.7,88560,Netflix,Adventure|Drama|Romance,John Huston
+tt30263074,Sapne Vs Everyone,सपने vs Everyone,Series,2023,9.2,88523,Prime Video,Drama,Ambrish Verma
+tt0112722,Copycat,Cópia Mortal,Film,1995,6.6,88459,Prime Video,Drama|Mystery|Thriller,Jon Amiel
+tt0109446,The Client,O Cliente,Film,1994,6.7,88311,Prime Video,Crime|Drama|Mystery,Joel Schumacher
+tt6663582,The Spy Who Dumped Me,O Espião que me Tramou,Film,2018,6.1,88290,Prime Video,Action|Adventure|Comedy,Susanna Fogel
+tt19231492,Dark Matter,Matéria Escura,Series,2024,7.6,88217,Apple TV+,Drama|Sci-Fi|Thriller,Blake Crouch
+tt3513498,The Lego Movie 2: The Second Part,O Filme LEGO 2,Film,2019,6.5,87859,HBO Max,Adventure|Animation|Comedy,Mike Mitchell
+tt1619029,Jackie,Jackie,Film,2016,6.6,87808,HBO Max,Biography|Drama,Pablo Larraín
+tt0112870,Dilwale Dulhania Le Jayenge,दिलवाले दुल्हनिया ले जायेंगे,Film,1995,8.0,87461,Netflix,Drama|Romance,Aditya Chopra
+tt3741634,Tokyo Ghoul,Tokyo Ghoul,Series,2014,7.7,87103,Netflix,Action|Animation|Drama,
+tt0481141,No Reservations,Sem Reserva,Film,2007,6.4,87054,Netflix,Comedy|Drama|Romance,Scott Hicks
+tt1674771,Entourage,Entourage - Vidas em Hollywood,Film,2015,6.5,86798,Netflix,Comedy|Drama,Doug Ellin
+tt18259086,Sonic the Hedgehog 3,Sonic 3: O Filme,Film,2024,6.9,86574,Netflix,Action|Adventure|Comedy,Jeff Fowler
+tt4916630,Just Mercy,Tudo Pela Justiça,Film,2019,7.6,86542,Netflix,Biography|Crime|Drama,Destin Daniel Cretton
+tt31974367,The Beast in Me,O Monstro em Mim,Series,2025,7.4,86282,Netflix,Crime|Drama|Mystery,Gabe Rotter
+tt0206314,Joy Ride,Não Brinques com Estranhos,Film,2001,6.6,86267,Netflix|Prime Video,Mystery|Thriller,John Dahl
+tt7510222,Despicable Me 4,Gru - O Maldisposto 4,Film,2024,6.2,86228,Netflix,Adventure|Animation|Comedy,Chris Renaud
+tt31050594,Mercy,Mercy: Prova de Culpa,Film,2026,6.2,85798,Prime Video,Action|Crime|Drama,Тимур Бекмамбетов
+tt0113824,Whisper of the Heart,O Sussurro do Coração,Film,1995,7.8,85794,Netflix,Animation|Drama|Family,近藤喜文
+tt0056218,The Manchurian Candidate,O Enviado da Manchúria,Film,1962,7.9,85693,Prime Video,Drama|Thriller,John Frankenheimer
+tt5719748,Cold Pursuit,Vingança Perfeita,Film,2019,6.2,85692,Netflix|Prime Video,Action|Comedy|Crime,Hans Petter Moland
+tt1837576,Scandal,Scandal,Series,2012,7.7,85608,Prime Video,Drama|Thriller,Shonda Rhimes
+tt0318871,Berserk,Berserk,Series,1997,8.8,85466,Netflix,Action|Adventure|Animation,
+tt4361050,Ouija: Origin of Evil,Ouija: Origem do Mal,Film,2016,6.2,85303,Netflix,Drama|Horror|Mystery,Mike Flanagan
+tt2189461,Marco Polo,Marco Polo,Series,2014,7.9,85280,Netflix,Action|Adventure|Drama,John Fusco
+tt1723816,Girls,Girls,Series,2012,7.4,84939,HBO Max,Comedy|Drama,Lena Dunham
+tt9446688,I Am Not Okay with This,I Am Not Okay with This,Series,2020,7.5,84777,Netflix,Comedy|Drama|Fantasy,"Christy Hall, Jonathan Entwistle"
+tt5580540,Santa Clarita Diet,Santa Clarita Diet,Series,2017,7.8,84764,Netflix,Comedy|Horror,Victor Fresco
+tt1448754,Thanksgiving,Feriado Sangrento,Film,2023,6.2,84709,Prime Video,Horror|Mystery|Thriller,Eli Roth
+tt5421602,Anne with an E,Ana com A,Series,2017,8.6,84612,Netflix,Drama|Family,Moira Walley-Beckett
+tt0412253,Veronica Mars,Veronica Mars,Series,2004,8.3,84606,Prime Video,Crime|Drama|Mystery,Rob Thomas
+tt3339966,Unbreakable Kimmy Schmidt,Unbreakable Kimmy Schmidt,Series,2015,7.5,84471,Netflix,Comedy,"Tina Fey, Robert Carlock"
+tt27995113,Black Doves,Black Doves,Series,2024,7.2,83591,Netflix,Action|Drama|Mystery,Joe Barton
+tt28013708,Task,Task,Series,2025,7.9,83411,HBO Max,Crime|Drama|Thriller,Brad Ingelsby
+tt0091167,Hannah and Her Sisters,Ana e As Suas Irmãs,Film,1986,7.8,82624,Prime Video,Comedy|Drama,Woody Allen
+tt12262116,Thirteen Lives,Treze Vidas,Film,2022,7.8,82477,Prime Video,Biography|Drama|Thriller,Ron Howard
+tt2304589,Defending Jacob,Em Defesa de Jacob,Series,2020,7.7,82361,Apple TV+,Crime|Drama|Mystery,Mark Bomback
+tt1846589,Hunter Killer,Hunter Killer,Film,2018,6.6,82336,Netflix|Prime Video,Action|Thriller,Donovan Marsh
+tt12908150,The Life of Chuck,A Vida de Chuck,Film,2024,7.3,82331,Prime Video,Drama|Fantasy|Sci-Fi,Mike Flanagan
+tt0089469,Legend,A Lenda da Floresta,Film,1985,6.3,81957,Prime Video,Adventure|Fantasy|Romance,Ridley Scott
+tt5363918,Disenchantment,Desencantamento,Series,2018,7.2,81869,Netflix,Action|Adventure|Animation,Matt Groening
+tt0139239,Go,Go - A Vida Começa às 3 da Manhã,Film,1999,7.2,81814,Netflix,Comedy|Crime,Doug Liman
+tt7423538,Ratched,Ratched,Series,2020,7.2,81716,Netflix,Crime|Drama|History,Evan Romansky
+tt0108757,ER,ER - Serviço de Urgência,Series,1994,7.9,81461,Netflix,Drama|Romance,Michael Crichton
+tt13521006,Beau Is Afraid,Beau Tem Medo,Film,2023,6.6,81338,Prime Video,Comedy|Drama|Horror,Ari Aster
+tt0758745,Friday Night Lights,Friday Night Lights,Series,2006,8.7,81332,Prime Video,Drama|Sport,"Brian Grazer, Peter Berg"
+tt8912936,DC League of Super-Pets,DC Liga dos Super Pets,Film,2022,6.8,81307,Netflix|HBO Max,Action|Adventure|Animation,Jared Stern
+tt7120662,Derry Girls,Derry Girls,Series,2018,8.5,81266,Netflix,Comedy,Lisa McGee
+tt14661396,Queen Charlotte: A Bridgerton Story,Rainha Carlota: Uma História Bridgerton,Series,2023,7.6,80962,Netflix,Drama|History|Romance,Shonda Rhimes
+tt6214928,1922,1922,Film,2017,6.2,80510,Netflix,Crime|Drama|Horror,Zak Hilditch
+tt12809988,Sweet Tooth,Sweet Tooth,Series,2021,7.7,80267,Netflix,Action|Adventure|Drama,Jim Mickle
+tt0169858,Neon Genesis Evangelion: The End of Evangelion,Evangelion - The End of Evangelion,Film,1997,8.1,80230,Netflix,Action|Animation|Drama,"鶴巻和哉, Hideaki Anno"
+tt0086006,Never Say Never Again,007 - Nunca Mais Digas Nunca,Film,1983,6.1,80117,Prime Video,Action|Adventure|Thriller,Irvin Kershner
+tt14016500,The Summer I Turned Pretty,O Verão Em Que Me Apaixonei,Series,2022,7.2,79971,Prime Video,Drama|Romance,"Jenny Han, Gabrielle Stanton"
+tt0089907,The Return of the Living Dead,O Regresso dos Mortos Vivos,Film,1985,7.3,79681,Prime Video,Comedy|Horror|Sci-Fi,Dan O'Bannon
+tt0118972,The Devil's Own,Perigo Íntimo,Film,1997,6.2,79486,Netflix,Action|Crime|Drama,Alan J. Pakula
+tt11214558,The Smashing Machine,The Smashing Machine: Coração de Lutador,Film,2025,6.3,79422,HBO Max,Action|Biography|Drama,Benny Safdie
+tt4635276,Master of None,Master of None,Series,2015,8.2,79375,Netflix,Comedy|Drama,"Alan Yang, Aziz Ansari"
+tt32612507,Lee Cronin's The Mummy,A Múmia de Lee Cronin,Film,2026,6.1,79314,HBO Max,Horror,Lee Cronin
+tt10696784,The Harder They Fall,The Harder They Fall,Film,2021,6.6,79165,Netflix,Action|Drama|Western,Jeymes Samuel
+tt2891574,Ballers,Ballers,Series,2015,7.6,79059,Prime Video|HBO Max,Comedy|Drama|Sport,Stephen Levinson
+tt10514222,Ma Rainey's Black Bottom,Ma Rainey: A Mãe do Blues,Film,2020,6.9,79027,Netflix,Drama|Music,George C. Wolfe
+tt5304992,Set It Up,Como Livrar-se do Chefe,Film,2018,6.5,79020,Netflix,Comedy|Romance,Claire Scanlon
+tt11655202,Riders of Justice,Retfærdighedens ryttere,Film,2020,7.5,78959,Prime Video|HBO Max,Action|Comedy|Drama,Anders Thomas Jensen
+tt14992922,The Tinder Swindler,The Tinder Swindler,Film,2022,7.1,78871,Netflix,Crime|Documentary,Felicity Morris
+tt30460310,Spider-Noir,Spider-Noir,Series,2026,7.6,78765,Prime Video,Action|Adventure|Crime,Oren Uziel
+tt0414055,Elizabeth: The Golden Age,Elizabeth - A Idade de Ouro,Film,2007,6.8,78761,Prime Video,Biography|Drama|History,Shekhar Kapur
+tt7737528,Kate,Kate,Film,2021,6.3,78484,Netflix,Action|Adventure|Crime,Cedric Nicolas-Troyan
+tt9701942,Fear Street: Part Three - 1666,Rua do Medo - Parte 3: 1666,Film,2021,6.6,78397,Netflix,Horror|Mystery,Leigh Janiak
+tt0237534,Brotherhood of the Wolf,O Pacto dos Lobos,Film,2001,7.0,78252,Prime Video,Action|Adventure|Drama,Christophe Gans
+tt1710308,Regular Show,Regular Show,Series,2010,8.6,77980,HBO Max,Action|Adventure|Animation,J.G. Quintel
+tt0434706,Monster,Monster,Series,2004,8.8,77938,Netflix,Animation|Crime|Drama,
+tt28227737,Sandeep Bhaiya,संदीप भैया,Series,2023,9.0,77532,Prime Video,Drama,"Nitin Tiwari, Siddhartha Tiwari"
+tt9680440,Paatal Lok,पाताल लोक,Series,2020,8.2,76910,Prime Video,Action|Crime|Drama,सुदीप शर्मा
+tt19847976,Wicked: For Good,Wicked: Pelo Bem,Film,2025,6.6,76739,Prime Video,Drama|Family|Fantasy,Jon M. Chu
+tt4680182,Colossal,Colossal,Film,2016,6.2,76332,Prime Video,Comedy|Drama|Fantasy,Nacho Vigalondo
+tt12411074,Paranormal,Paranormal,Series,2020,7.9,76304,Netflix,Drama|Fantasy|Horror,Amr Salama
+tt1268799,A Very Harold & Kumar Christmas,"Mocas Felizes, Meu!",Film,2011,6.2,75963,Netflix,Adventure|Comedy,Todd Strauss-Schulson
+tt3014866,Criminal,Criminoso,Film,2016,6.3,75901,Prime Video,Action|Adventure|Sci-Fi,Ariel Vromen
+tt4614584,Purple Hearts,Corações Marcados,Film,2022,6.7,75893,Netflix,Drama|Music|Romance,Elizabeth Allen Rosenbaum
+tt31710822,Untamed,Indomável,Series,2025,7.1,75734,Netflix,Crime|Drama|Mystery,"Mark L. Smith, Elle Smith"
+tt22408160,Kinds of Kindness,Histórias de Bondade,Film,2024,6.4,75307,HBO Max,Comedy|Drama|Horror,Yorgos Lanthimos
+tt1226753,The Debt,A Dívida,Film,2010,6.8,74907,Prime Video,Drama|Thriller,John Madden
+tt0104231,Far and Away,Horizonte Longínquo,Film,1992,6.6,74671,Netflix,Adventure|Drama|Romance,Ron Howard
+tt21867434,BlackBerry,BlackBerry,Film,2023,7.3,74599,Prime Video,Biography|Comedy|Drama,Matt Johnson
+tt0347618,The Cat Returns,O Reino dos Gatos,Film,2002,7.1,74358,Netflix,Adventure|Animation|Comedy,森田宏幸
+tt11561116,The Whisper Man,O Homem dos Sussurros,Film,2026,6.2,74195,Netflix,Crime|Drama|Thriller,James Ashcroft
+tt9214832,Emma.,Emma.,Film,2020,6.7,74146,Netflix,Comedy|Drama|Romance,Autumn de Wilde
+tt4834206,A Series of Unfortunate Events,Lemony Snicket Desventuras em Série,Series,2017,7.7,74083,Netflix,Adventure|Comedy|Drama,"Barry Sonnenfeld, Daniel Handler"
+tt3155298,Luther: The Fallen Sun,Luther: O Cair da Noite,Film,2023,6.4,74053,Netflix,Action|Crime|Drama,Jamie Payne
+tt4624424,Storks,Cegonhas,Film,2016,6.8,74040,Netflix|HBO Max,Adventure|Animation|Comedy,"Doug Sweetland, Nicholas Stoller"
+tt2910814,The Signal,O Sinal,Film,2014,6.0,73949,Prime Video,Drama|Mystery|Sci-Fi,William Eubank
+tt13357520,Heads of State,Heads of State,Film,2025,6.4,73924,Prime Video,Action|Adventure|Comedy,Илья Найшуллер
+tt5651844,Travelers,Viajantes no Tempo,Series,2016,8.0,73889,Netflix,Drama|Mystery|Sci-Fi,Brad Wright
+tt6908274,Mirage,Durante la tormenta,Film,2018,7.4,73788,Netflix,Drama|Fantasy|Mystery,Oriol Paulo
+tt1759761,Veep,Veep,Series,2012,8.4,73571,HBO Max,Comedy,Armando Iannucci
+tt2640044,Masters of the Air,Mestres do Ar,Series,2024,7.8,73391,Apple TV+,Action|Drama|History,John Orloff
+tt5622316,The Chosen,The Chosen - Os Escolhidos,Series,2017,9.1,73364,Prime Video,Biography|Drama|History,Dallas Jenkins
+tt12888462,My Octopus Teacher,My Octopus Teacher,Film,2020,8.1,73333,Netflix,Documentary|Drama,"James Reed, Pippa Ehrlich"
+tt11311302,Vikings: Valhalla,Vikings: Valhalla,Series,2022,7.4,73243,Netflix,Action|Adventure|Drama,Jeb Stuart
+tt2261391,Chicago Fire,Chicago Fire,Series,2012,8.0,73214,Prime Video,Action|Drama,"Derek Haas, Michael Brandt"
+tt11540908,Carrie,Carrie,Series,2026,7.8,72679,Prime Video,Drama|Horror,Mike Flanagan
+tt0112950,Empire Records,Negócios e Guitarradas,Film,1995,6.7,72453,Prime Video,Comedy|Drama|Music,Allan Moyle
+tt12477480,Decision to Leave,Decisão de Partir,Film,2022,7.2,72378,HBO Max,Crime|Drama|Mystery,Park Chan-wook
+tt23649128,The Studio,The Studio,Series,2025,8.0,72186,Apple TV+,Comedy|Drama,"Peter Huyck, Alex Gregory, Seth Rogen, Frida Perez, Evan Goldberg"
+tt2106651,Spectral,Spectral,Film,2016,6.3,72131,Netflix,Action|Adventure|Sci-Fi,Nic Mathieu
+tt11815682,Hacks,Hacks,Series,2021,8.3,72105,HBO Max,Comedy|Drama,"Lucia Aniello, Paul W. Downs, Jen Statsky"
+tt11426232,Totally Killer,Totally Killer,Film,2023,6.5,71963,Prime Video,Comedy|Horror|Mystery,Nahnatchka Khan
+tt10466872,Dune: Prophecy,Duna: Profecia,Series,2024,7.3,71868,HBO Max,Action|Adventure|Drama,"Diane Ademu-John, Alison Schapker"
+tt0866442,Eastbound & Down,Eastbound & Down,Series,2009,8.2,71761,HBO Max,Comedy|Drama|Sport,"Danny McBride, Jody Hill, Ben Best"
+tt9698480,The Stranger,The Stranger,Series,2020,7.2,71760,Netflix,Crime|Drama|Mystery,Harlan Coben
+tt2402207,The Last Ship,O Último Navio,Series,2014,7.4,71542,Prime Video,Action|Drama|Sci-Fi,"Hank Steinberg, Steven Kane"
+tt11318602,Don't F**k with Cats: Hunting an Internet Killer,Don't F**k with Cats: Hunting an Internet Killer,Series,2019,8.0,71530,Netflix,Crime|Documentary|Mystery,Mark Lewis
+tt24950660,Eternity,Eternity - Para Sempre,Film,2025,6.9,71447,Apple TV+,Comedy|Drama|Fantasy,David Freyne
+tt6571548,The White Tiger,O Tigre Branco,Film,2021,7.1,71377,Netflix,Crime|Drama,Ramin Bahrani
+tt3715320,Irrational Man,Homem Irracional,Film,2015,6.6,71326,Prime Video,Comedy|Crime|Drama,Woody Allen
+tt3892172,Leave No Trace,Leave No Trace,Film,2018,7.1,71284,Netflix,Adventure|Drama,Debra Granik
+tt34771210,I Will Find You,Eu Vou Encontrar-te,Series,2026,7.1,71200,Netflix,Crime|Drama|Mystery,Robert Hull
+tt10834220,The Chestnut Man,O Homem das Castanhas,Series,2021,7.6,71118,Netflix,Crime|Drama|Mystery,"Dorthe Warnø Høgh, Emilie Lebech Kaae, Søren Sveistrup, Mikkel Serup, David Sandreuter"
+tt11016042,Ripley,RIPLEY,Series,2024,8.1,70908,Netflix,Crime|Drama|Thriller,Steven Zaillian
+tt18347622,Bodies,Corpos,Series,2023,7.3,70794,Netflix,Crime|Drama|Mystery,Paul Tomalin
+tt5535276,Maestro,Maestro,Film,2023,6.5,70527,Netflix,Biography|Drama|History,Bradley Cooper
+tt4547056,The Girl with All the Gifts,A Menina com Todos os Dons,Film,2016,6.6,70443,Netflix,Action|Adventure|Drama,Colm McCarthy
+tt2388771,Mowgli: Legend of the Jungle,Mogli: A Lenda da Selva,Film,2018,6.5,70414,Netflix,Adventure|Drama|Fantasy,Andy Serkis
+tt0087985,Red Dawn,Amanhecer Violento,Film,1984,6.4,70151,Prime Video,Action|Drama|Thriller,John Milius
+tt8110232,The Many Saints of Newark,Os Santos Mafiosos de Newark,Film,2021,6.2,70149,HBO Max,Crime|Drama,Alan Taylor
+tt30459041,Your Friends & Neighbors,Amigos e Vizinhos,Series,2025,7.6,70025,Apple TV+,Crime|Drama,Jonathan Tropper
+tt3758542,Ferrari,Ferrari,Film,2023,6.4,70001,Prime Video,Biography|Drama|History,Michael Mann
+tt17041964,Navalny,Navalny,Film,2022,7.7,69974,HBO Max,Biography|Documentary,Daniel Roher
+tt10752004,Love Hard,Love Hard,Film,2021,6.3,69959,Netflix,Comedy|Romance,Hernán Jiménez
+tt13365348,Archive 81,Arquivo 81,Series,2022,7.3,69895,Netflix,Drama|Horror|Mystery,Rebecca Sonnenshine
+tt11337862,Friends: The Reunion,Friends: The Reunion,Film,2021,8.0,69366,HBO Max,Biography|Comedy|Documentary,Ben Winston
+tt0260866,Don't Say a Word,Nem uma Palavra,Film,2001,6.3,69349,Prime Video,Drama|Mystery|Thriller,Gary Fleder
+tt8110640,In the Shadow of the Moon,O Lado Oculto da Lua,Film,2019,6.2,69348,Netflix,Action|Crime|Mystery,Jim Mickle
+tt6053438,First Reformed,No Coração da Escuridão,Film,2017,7.1,68952,HBO Max,Drama|Mystery|Thriller,Paul Schrader
+tt10888878,Clickbait,Clickbait,Series,2021,7.2,68911,Netflix,Crime|Drama|Mystery,"Christian White, Tony Ayres"
+tt8526872,Dolemite Is My Name,Chamem-me Dolemite,Film,2019,7.2,68887,Netflix,Biography|Comedy|Drama,Craig Brewer
+tt14331144,Jujutsu Kaisen 0,Jujutsu Kaisen 0,Film,2021,7.8,68818,Netflix,Action|Animation|Fantasy,박성후
+tt16283804,One Day,Um Dia,Series,2024,8.0,68679,Netflix,Comedy|Drama|Romance,Nicole Taylor
+tt10172266,"Red, White & Royal Blue","Vermelho, Branco e Sangue Azul",Film,2023,7.0,68636,Prime Video,Comedy|Romance,Matthew López
+tt5710514,I Don't Feel at Home in This World Anymore,Já Não Pertenço a Este Mundo,Film,2017,6.9,68543,Netflix,Comedy|Crime|Drama,Macon Blair
+tt0278238,Samurai Jack,Samurai Jack,Series,2001,8.5,68237,HBO Max,Action|Adventure|Animation,Genndy Tartakovsky
+tt8634332,The Righteous Gemstones,The Righteous Gemstones,Series,2019,8.1,68202,HBO Max,Comedy|Drama,Danny McBride
+tt31170389,Evil Dead Burn,Evil Dead Burn,Film,2026,6.2,68138,Netflix,Horror,Sébastien Vaniček
+tt7569576,The Flight Attendant,The Flight Attendant,Series,2020,7.0,68135,HBO Max,Comedy|Drama|Mystery,Steve Yockey
+tt6217306,Apostle,Apóstolo,Film,2018,6.3,68046,Netflix,Drama|Fantasy|Horror,Gareth Evans
+tt16431870,The Family Plan,Plano de Família,Film,2023,6.3,67653,Apple TV+,Action|Comedy,Simon Cellan Jones
+tt16428256,Suzume,Suzume,Film,2022,7.6,67567,Netflix,Adventure|Animation|Drama,新海誠
+tt7374948,Always Be My Maybe,Meu Eterno Talvez : Always Be My Maybe,Film,2019,6.7,67516,Netflix,Comedy|Romance,Nahnatchka Khan
+tt0385887,Motherless Brooklyn,Os Órfãos de Brooklyn,Film,2019,6.8,67186,HBO Max,Crime|Drama|Mystery,Edward Norton
+tt23872886,Zero Day,Dia Zero,Series,2025,7.0,67112,Netflix,Drama|Thriller,"Eric Newman, Noah Oppenheim, Michael S. Schmidt"
+tt9288046,The Sea Beast,O Monstro Marinho,Film,2022,7.0,67038,Netflix,Action|Adventure|Animation,Chris Williams
+tt5073642,Color Out of Space,A Cor Vinda do Espaço,Film,2019,6.1,66885,Prime Video,Horror|Mystery|Sci-Fi,Richard Stanley
+tt8740614,The Residence,A Residência,Series,2025,7.7,66680,Netflix,Comedy|Crime|Drama,Paul William Davies
+tt0103939,Chaplin,Chaplin,Film,1992,7.5,66545,Prime Video,Biography|Comedy|Drama,Richard Attenborough
+tt8415836,Guillermo del Toro's Cabinet of Curiosities,O Gabinete de Curiosidades de Guillermo del Toro,Series,2022,7.0,66509,Netflix,Drama|Horror|Mystery,Guillermo del Toro
+tt3358020,Parasyte: The Maxim,Kiseijuu: Sei no Kakuritsu,Series,2014,8.2,66399,Netflix,Action|Animation|Drama,
+tt26625693,The Order,A Ordem,Film,2024,6.8,66286,Prime Video,Crime|Drama|Thriller,Justin Kurzel
+tt0995832,Generation Kill,Generation Kill,Series,2008,8.4,66217,HBO Max,Drama|War,David Simon
+tt27847051,The Secret Agent,O Agente Secreto,Film,2025,7.2,66006,HBO Max,Crime|Drama|Mystery,Kleber Mendonça Filho
+tt2250192,Sword Art Online,Sword Art Online,Series,2012,7.5,65958,Netflix|Prime Video,Action|Adventure|Animation,
+tt7057496,Forgotten,Rastros de um Sequestro,Film,2017,7.4,65935,Netflix,Crime|Mystery|Thriller,장항준
+tt16030542,The Recruit,O Recruta,Series,2022,7.4,65909,Netflix,Action|Adventure|Crime,Alexi Hawley
+tt6611916,Kingdom,Kingdom,Series,2019,8.3,65853,Netflix,Action|Drama|Horror,"김은희, 김성훈"
+tt4687880,Goliath,Golias,Series,2016,8.1,65423,Prime Video,Drama,"David E. Kelley, Jonathan Shapiro"
+tt1344204,Blue Mountain State,Blue Mountain State,Series,2010,8.3,65378,Prime Video,Comedy|Sport,"Chris Romano, Eric Falconer"
+tt10431500,Miracle in Cell No. 7,Milagre na Cela 7,Film,2019,8.2,65316,Netflix,Drama,Mehmet Ada Öztekin
+tt3520702,Bloodline,Bloodline,Series,2015,7.8,64744,Netflix,Drama|Mystery|Thriller,"Glenn Kessler, Daniel Zelman, Todd A. Kessler"
+tt17220216,Monarch: Legacy of Monsters,Monarch: Legado de Monstros,Series,2023,7.0,64701,Apple TV+,Action|Adventure|Sci-Fi,"Matt Fraction, Chris Black"
+tt6820256,Arctic,Árctico,Film,2018,6.8,64556,Prime Video,Adventure|Drama,Joe Penna
+tt1660648,Ricky Stanicky,Ricky Stanicky,Film,2024,6.2,64445,Prime Video,Comedy,Peter Farrelly
+tt9253866,Our Planet,O Nosso Planeta,Series,2019,9.2,64429,Netflix,Documentary|Family,
+tt1442464,The Middle,Uma Família Perdida no Meio do Nada,Series,2009,7.7,64294,Netflix,Comedy|Family,"Eileen Heisler, DeAnn Heline"
+tt19500164,Nimona,Nimona,Film,2023,7.5,64277,Netflix,Action|Adventure|Animation,"Troy Quane, Nick Bruno"
+tt7902072,Safe,Safe,Series,2018,7.2,64231,Netflix,Crime|Drama|Mystery,Harlan Coben
+tt2359704,JoJo's Bizarre Adventure,JoJo's Bizarre Adventure,Series,2012,8.6,64062,Netflix,Action|Adventure|Animation,
+tt4047038,Dirk Gently's Holistic Detective Agency,Dirk Gently's Holistic Detective Agency,Series,2016,8.1,63980,Netflix,Action|Adventure|Comedy,Max Landis
+tt2576852,The Tale of The Princess Kaguya,O Conto da Princesa Kaguya,Film,2013,8.0,63787,Netflix,Animation|Drama|Family,高畑勲
+tt2850386,The Croods: A New Age,Os Croods: Uma Nova Era,Film,2020,6.9,63742,Prime Video,Adventure|Animation|Comedy,Joel Crawford
+tt5691670,Under the Silver Lake,O Mistério de Silver Lake,Film,2018,6.5,63730,HBO Max,Crime|Mystery|Thriller,David Robert Mitchell
+tt2361317,Live by Night,Viver na Noite,Film,2016,6.4,63278,Netflix,Action|Crime|Drama,Ben Affleck
+tt4463894,Shaft,Shaft,Film,2019,6.4,63188,Netflix,Action|Comedy|Crime,Tim Story
+tt3609352,Grace and Frankie,Grace and Frankie,Series,2015,8.2,63025,Netflix,Comedy|Drama,"Howard J. Morris, Marta Kauffman"
+tt0110366,The Little Rascals,Pequenos Marotos,Film,1994,6.4,62869,Netflix,Comedy|Family|Romance,Penelope Spheeris
+tt0057413,The Pink Panther,A Pantera Cor-de-Rosa,Film,1963,7.0,62830,Prime Video,Comedy|Crime|Romance,Blake Edwards
+tt0925266,Pushing Daisies,Um Toque de Vida,Series,2007,8.4,62829,Prime Video,Comedy|Drama|Fantasy,Bryan Fuller
+tt6772802,Hillbilly Elegy,Lamento de uma América em Ruínas,Film,2020,6.7,62402,Netflix,Biography|Drama,Ron Howard
+tt10850932,Crash Landing on You,Crash Landing on You,Series,2019,8.7,62352,Netflix,Adventure|Comedy|Drama,"박지은, 이정효"
+tt32149847,Drop,Drop - Número Desconhecido,Film,2025,6.1,62287,Prime Video,Drama|Mystery|Thriller,Christopher Landon
+tt6402468,Blood Red Sky,Blood Red Sky,Film,2021,6.1,62125,Netflix,Action|Drama|Horror,Peter Thorwarth
+tt5431890,Official Secrets,Segredos Oficiais,Film,2019,7.3,62042,Prime Video,Biography|Crime|Drama,Gavin Hood
+tt0800325,The Dirt,The Dirt,Film,2019,7.0,61889,Netflix,Biography|Comedy|Drama,Jeff Tremaine
+tt15552142,Caddo Lake,Caddo Lake,Film,2024,6.8,61859,HBO Max,Drama|Mystery|Sci-Fi,"Celine Held, Logan George"
+tt0054953,The Guns of Navarone,Os Canhões de Navarone,Film,1961,7.5,61823,Netflix,Action|Adventure|Drama,J. Lee Thompson
+tt33546863,Off Campus,Off Campus,Series,2026,7.8,61734,Prime Video,Drama|Romance|Sport,Louisa Levy
+tt19864802,Land of Bad,Land of Bad,Film,2024,6.6,61588,Prime Video,Action|Thriller,William Eubank
+tt4595186,Luckiest Girl Alive,A Rapariga Mais Sortuda do Mundo,Film,2022,6.4,61254,Netflix,Drama|Mystery|Thriller,Mike Barker
+tt8289930,Formula 1: Drive to Survive,Formula 1: A Emoção de um Grande Prémio,Series,2019,8.4,61185,Netflix,Documentary|Sport,James Gay-Rees
+tt5574490,Animal Kingdom,Animal Kingdom,Series,2016,8.2,61159,Netflix,Crime|Drama,Jonathan Lisco
+tt9077530,Virgin River,Virgin River,Series,2019,7.4,61129,Netflix,Drama|Romance,Sue Tenney
+tt10375624,Voicemails for Isabelle,Mensagens Para Isabelle,Film,2026,7.2,61084,Netflix,Comedy|Drama|Romance,Leah McKendrick
+tt1896747,Fly Me to the Moon,Leva-me Para a Lua,Film,2024,6.6,61079,Apple TV+,Comedy|Drama|Romance,Greg Berlanti
+tt11161474,Pieces of a Woman,Pieces of a Woman,Film,2020,7.0,61057,Netflix,Drama,Mundruczó Kornél
+tt1798188,From Up on Poppy Hill,A Colina das Papoilas,Film,2011,7.4,61038,Netflix,Animation|Comedy|Drama,宮崎吾朗
+tt27681354,In the Grey,Em Zona Cinzenta,Film,2026,6.3,60960,Prime Video,Action|Crime|Thriller,Guy Ritchie
+tt0349710,Ladder 49,Brigada 49,Film,2004,6.5,60803,Netflix,Action|Drama|Thriller,Jay Russell
+tt10999120,Spirited,Spirited,Film,2022,6.6,60787,Apple TV+,Comedy|Family|Fantasy,Sean Anders
+tt3281796,Power,Power,Series,2014,8.1,60679,Netflix,Crime|Drama,"Courtney Kemp Agboh, Vladimir Cvetko"
+tt5541240,To the Bone,Até aos Ossos,Film,2017,6.7,60459,Netflix,Drama,Marti Noxon
+tt9059350,Warrior Nun,Warrior Nun,Series,2020,7.0,60093,Netflix,Action|Drama|Fantasy,Simon Barry
+tt4299972,The Jinx: The Life and Deaths of Robert Durst,The Jinx,Series,2015,8.5,60006,HBO Max,Biography|Crime|Documentary,"Andrew Jarecki, Marc Smerling, Zachary Stuart-Pontier"
+tt28014327,Mayday,Mayday,Film,2026,6.8,59682,Apple TV+,Action|Adventure|Comedy,"Jonathan Goldstein, John Francis Daley"
+tt6548228,Castle Rock,Castle Rock,Series,2018,7.5,59545,Prime Video,Drama|Fantasy|Horror,"Dustin Thomason, Sam Shaw"
+tt5952634,The Spy,The Spy,Series,2019,7.9,59188,Netflix,Biography|Drama|History,Gideon Raff
+tt0115157,Dexter's Laboratory,O Laboratório de Dexter,Series,1996,7.8,59125,HBO Max,Adventure|Animation|Comedy,Genndy Tartakovsky
+tt21103218,The Lost Bus,O Autocarro Perdido,Film,2025,6.8,59117,Apple TV+,Biography|Drama|History,Paul Greengrass
+tt5865326,The Laundromat,Laundromat: O Escândalo dos Papéis do Panamá,Film,2019,6.3,58974,Netflix,Comedy|Crime|Drama,Steven Soderbergh
+tt0290988,Trailer Park Boys,Trailer Park Boys,Series,2001,8.5,58956,Netflix,Comedy|Crime,Mike Clattenburg
+tt6333060,Icarus,Ícaro,Film,2017,7.8,58938,Netflix,Documentary|Sport,Bryan Fogel
+tt6259380,Code 8,Code 8,Film,2019,6.1,58936,Netflix,Action|Crime|Drama,Jeff Chan
+tt0443632,The Sentinel,O Sentinela,Film,2006,6.1,58816,Prime Video,Action|Crime|Thriller,Clark Johnson
+tt0089853,The Purple Rose of Cairo,A Rosa Púrpura do Cairo,Film,1985,7.6,58757,Prime Video,Comedy|Fantasy|Romance,Woody Allen
+tt0191754,28 Days,28 Dias,Film,2000,6.1,58730,Netflix,Comedy|Drama,Betty Thomas
+tt13327038,Do Revenge,Do Revenge,Film,2022,6.3,58636,Netflix,Comedy|Drama|Romance,Jennifer Kaytin Robinson
+tt7456722,Hunters,Hunters,Series,2020,7.2,58354,Prime Video,Crime|Drama|Mystery,David Weil
+tt22074164,Jury Duty Presents,Jury Duty,Series,2023,8.2,58271,Prime Video,Comedy|Reality-TV,"Lee Eisenberg, Gene Stupnitsky"
+tt8236336,The Report,O Relatório,Film,2019,7.2,58252,Prime Video,Biography|Crime|Drama,Scott Z. Burns
+tt9777644,Da 5 Bloods,Da 5 Bloods: Irmãos de Armas,Film,2020,6.5,58190,Netflix,Adventure|Drama|War,Spike Lee
+tt3398540,Haikyuu!!,Haikyuu!!,Series,2014,8.7,58175,Netflix|Prime Video,Animation|Comedy|Drama,
+tt2937900,The Knick,The Knick,Series,2014,8.4,58053,HBO Max,Drama|History,"Jack Amiel, Michael Begler"
+tt5783956,When We First Met,Quando nos Conhecemos,Film,2018,6.4,57968,Netflix,Comedy|Fantasy|Romance,Ari Sandel
+tt15477488,Farzi,Fakes,Series,2023,8.3,57941,Prime Video,Comedy|Crime|Drama,"Raj Nidimoru, Krishna D.K."
+tt0168366,Pokémon,Pokémon,Series,1997,7.6,57932,Netflix,Action|Adventure|Animation,
+tt31728330,They Will Kill You,Eles Matam-te,Film,2026,6.3,57899,HBO Max,Action|Comedy|Horror,Кирилл Соколов
+tt11247158,The Legend of Vox Machina,A Lenda de  Vox Machina,Series,2022,8.4,57622,Prime Video,Action|Adventure|Animation,Chris Prynoski
+tt2887954,Tokyo Vice,Tokyo Vice,Series,2022,8.1,57440,HBO Max,Crime|Drama|Thriller,J.T. Rogers
+tt0113117,French Kiss,French Kiss: O Beijo,Film,1995,6.6,57388,Prime Video,Comedy|Drama|Romance,Lawrence Kasdan
+tt22041854,Priscilla,Priscilla,Film,2023,6.4,57376,HBO Max,Biography|Drama|Music,Sofia Coppola
+tt5536736,The Meyerowitz Stories,The Meyerowitz Stories (New and Selected),Film,2017,6.9,57374,Netflix,Comedy|Drama,Noah Baumbach
+tt33100314,Remarkably Bright Creatures,Criaturas Extremamente Inteligentes,Film,2026,7.6,57325,Netflix,Comedy|Drama,Olivia Newman
+tt13911628,Lessons in Chemistry,Lições de Química,Series,2023,8.2,57202,Apple TV+,Drama,Lee Eisenberg
+tt10620868,#Alive,#Alive,Film,2020,6.3,57146,Netflix,Action|Drama|Horror,Cho Il
+tt12324366,Percy Jackson and the Olympians,Percy Jackson,Series,2023,7.0,57126,Netflix,Action|Adventure|Family,"Rick Riordan, Jonathan E. Steinberg"
+tt15257160,Pain Hustlers,Pain Hustlers,Film,2023,6.6,57007,Netflix,Crime|Drama,David Yates
+tt33046197,The Wrecking Crew,The Wrecking Crew,Film,2026,6.4,56978,Prime Video,Action|Comedy|Crime,Ángel Manuel Soto
+tt3398268,When Marnie Was There,Memórias de Marnie,Film,2014,7.6,56924,Netflix,Animation|Drama|Family,米林宏昌
+tt1942683,The Amazing World of Gumball,O Incrível Mundo de Gumball,Series,2011,8.4,56902,Netflix|HBO Max,Adventure|Animation|Comedy,Ben Bocquelet
+tt8508734,His House,Hóspede Indesejado,Film,2020,6.4,56865,Netflix,Drama|Horror|Thriller,Remi Weekes
+tt4406178,The Gilded Age,The Gilded Age,Series,2022,8.1,56855,HBO Max,Drama,Julian Fellowes
+tt7817340,New Amsterdam,New Amsterdam,Series,2018,7.9,56833,Netflix|Prime Video,Drama,David Schulner
+tt1592154,Nikita,Nikita,Series,2010,7.7,56805,Prime Video,Action|Crime|Drama,Craig Silverstein
+tt14586350,Love & Death,Love & Death,Series,2023,7.5,56736,Netflix|HBO Max,Biography|Crime|Drama,David E. Kelley
+tt15469618,Bad Sisters,Bad Sisters,Series,2022,8.2,56658,Apple TV+,Comedy|Drama|Thriller,"Sharon Horgan, Dave Finkel, Brett Baer"
+tt4139124,Keanu,Keanu,Film,2016,6.2,56576,Netflix,Action|Comedy|Crime,Peter Atencio
+tt22740896,People We Meet on Vacation,Pessoas Que Conhecemos nas Férias,Film,2026,6.6,56561,Netflix,Comedy|Romance,Brett Haley
+tt5177088,The Girl in the Spider's Web,A Rapariga Apanhada na Teia da Aranha,Film,2018,6.1,56345,Prime Video,Action|Adventure|Crime,Fede Álvarez
+tt0106080,The Nanny,Competente e Descarada,Series,1993,7.2,56233,Prime Video,Comedy|Romance,"Fran Drescher, Peter Marc Jacobson"
+tt0292644,The Rules of Attraction,As Regras da Atracção,Film,2002,6.6,56129,Prime Video,Comedy|Drama|Romance,Roger Avary
+tt0062803,Chitty Chitty Bang Bang,O Calhambeque Mágico,Film,1968,7.0,56000,Prime Video,Adventure|Family|Fantasy,Ken Hughes
+tt11657662,The Witcher: Nightmare of the Wolf,The Witcher: Nightmare of the Wolf,Film,2021,7.2,55974,Netflix,Action|Adventure|Animation,Han Kwang Il
+tt0123865,Gia,Gia,Film,1998,6.9,55858,HBO Max,Biography|Drama|Romance,Michael Cristofer
+tt14044212,Mr. & Mrs. Smith,Mr. & Mrs. Smith,Series,2024,7.0,55848,Prime Video,Action|Comedy|Crime,"Donald Glover, Francesca Sloane"
+tt7985576,The Serpent,The Serpent,Series,2021,7.6,55799,Netflix,Crime|Drama|Thriller,"Richard Warlow, Toby Finlay"
+tt10530176,The Call,콜,Film,2020,7.1,55762,Netflix,Crime|Horror|Mystery,이충현
+tt9354842,To All the Boys: P.S. I Still Love You,A Todos os Rapazes: P.S. Ainda Te Amo,Film,2020,6.1,55746,Netflix,Comedy|Drama|Romance,Michael Fimognari
+tt14577874,It's What's Inside,O Que Está Dentro,Film,2024,6.6,55557,Netflix,Comedy|Mystery|Sci-Fi,Greg Jardin
+tt9251798,Ragnarok,Ragnarok,Series,2020,7.3,55554,Netflix,Action|Drama|Fantasy,"Adam Price, Emilie Lebech Kaae"
+tt12680684,The Hand of God,A mão de Deus,Film,2021,7.3,55532,Netflix,Drama,Paolo Sorrentino
+tt5563334,The Good Liar,A Mentira Perfeita,Film,2019,6.7,55531,Netflix,Crime|Drama|Mystery,Bill Condon
+tt5770786,GLOW,GLOW,Series,2017,8.0,55523,Netflix,Comedy|Drama|Sport,"Liz Flahive, Carly Mensch"
+tt5208252,Operation Finale,Operação Final,Film,2018,6.6,55326,Netflix,Biography|Drama|History,Chris Weitz
+tt9412098,Fyre,FYRE: O Grande Evento que Nunca Aconteceu,Film,2019,7.2,55158,Netflix,Crime|Documentary|Music,Chris Smith
+tt5743796,Warrior,Warrior,Series,2019,8.4,55001,HBO Max,Action|Crime|Drama,Jonathan Tropper
+tt5862312,Veronica,Verónica,Film,2017,6.2,54942,Netflix,Horror|Mystery,Paco Plaza
+tt7661390,Gangs of London,Gangs of London,Series,2020,8.0,54928,HBO Max,Action|Crime|Drama,"Gareth Evans, Matt Flannery"
+tt7153766,Unsane,Distúrbio,Film,2018,6.4,54885,Prime Video,Drama|Horror|Mystery,Steven Soderbergh
+tt7772580,The Perfection,A Perfeição,Film,2018,6.2,54863,Netflix,Drama|Horror|Thriller,Richard Shepard
+tt11379026,Ghosts,Fantasmas,Series,2021,7.9,54823,Prime Video,Comedy|Fantasy,"Joe Port, Joe Wiseman"
+tt8068860,Servant,Servant,Series,2019,7.4,54763,Apple TV+,Drama|Horror|Mystery,Tony Basgallop
+tt15320362,All the Light We Cannot See,Toda a Luz Que Não Podemos Ver,Series,2023,7.5,54741,Netflix,Drama|History|War,Steven Knight
+tt4781612,Imperium,Imperium,Film,2016,6.5,54712,Prime Video,Crime|Drama|Mystery,Daniel Ragussis
+tt0095444,Killer Klowns from Outer Space,S.O.S. - Palhaços Assassinos,Film,1988,6.2,54612,Prime Video,Comedy|Horror|Sci-Fi,Stephen Chiodo
+tt1135487,Duplicity,Dupla Sedução,Film,2009,6.1,54557,Netflix,Comedy|Crime|Romance,Tony Gilroy
+tt11235772,The Voyeurs,Os Voyeurs,Film,2021,6.1,54411,Prime Video,Drama|Mystery|Romance,Michael Mohan
+tt7533152,The Boy Who Harnessed the Wind,O Rapaz Que Prendeu o Vento,Film,2019,7.6,54296,Netflix,Biography|Drama|History,Chiwetel Ejiofor
+tt6212478,American Animals,American Animals: O Assalto,Film,2018,7.0,54187,HBO Max,Biography|Crime|Drama,Bart Layton
+tt4758646,War Machine,Máquina de Guerra,Film,2017,6.0,53981,Netflix,Comedy|Drama|War,David Michôd
+tt2805096,Chicago P.D.,Chicago P.D.,Series,2014,8.1,53935,Netflix|Prime Video,Action|Crime|Drama,"Dick Wolf, Matt Olmstead"
+tt3860916,Cargo,Carga,Film,2017,6.3,53753,Netflix,Drama|Horror|Sci-Fi,"Yolanda Ramke, Ben Howling"
+tt0175058,The Powerpuff Girls,As Meninas Superpoderosas,Series,1998,7.3,53697,HBO Max,Action|Adventure|Animation,Craig McCracken
+tt23055142,Black Rabbit,Black Rabbit,Series,2025,7.3,53532,Netflix,Crime|Drama|Mystery,"Zach Baylin, Kate Susman"
+tt14664414,Young Royals,Young Royals,Series,2021,8.2,53361,Netflix,Drama|Romance,"Lisa Ambjörn, Lars Beckung, Camilla Holter"
+tt6857376,Palmer,Palmer,Film,2021,7.3,53358,Apple TV+,Drama,Fisher Stevens
+tt0083190,Thief,O Ladrão Profissional,Film,1981,7.4,53127,Prime Video,Action|Crime|Drama,Michael Mann
+tt4385888,20th Century Women,Mulheres do Século XX,Film,2016,7.3,53084,HBO Max,Comedy|Drama,Mike Mills
+tt0098844,Law & Order,Lei & Ordem,Series,1990,7.8,52885,Prime Video,Crime|Drama|Mystery,Dick Wolf
+tt0257756,High Crimes,Crime em Primeiro Grau,Film,2002,6.4,52748,Prime Video,Crime|Drama|Mystery,Carl Franklin
+tt0138510,Idle Hands,As mãos do diabo,Film,1999,6.3,52569,Netflix,Comedy|Fantasy|Horror,Rodman Flender
+tt0105046,Of Mice and Men,Of Mice and Men,Film,1992,7.4,52357,Prime Video,Drama|Western,Gary Sinise
+tt0057193,"It's a Mad, Mad, Mad, Mad World",O Mundo Maluco,Film,1963,7.4,52137,Prime Video,Action|Adventure|Comedy,Stanley Kramer
+tt0324133,Swimming Pool,Swimming Pool,Film,2003,6.7,52127,Netflix,Crime|Drama|Mystery,François Ozon
+tt16418808,Sugar,Sugar,Series,2024,7.4,52114,Apple TV+,Action|Crime|Drama,Mark Protosevich
+tt6905686,Lovecraft Country,Lovecraft Country,Series,2020,7.1,51970,HBO Max,Drama|Fantasy|Horror,Misha Green
+tt11192306,Superman & Lois,Superman e Lois,Series,2021,7.8,51919,HBO Max,Action|Adventure|Drama,"Greg Berlanti, Todd Helbing"
+tt0110527,Miracle on 34th Street,Miracle on 34th Street,Film,1994,6.7,51871,Prime Video,Drama|Family|Fantasy,Les Mayfield
+tt1674782,Karate Kid: Legends,Karate Kid: Os Campeões,Film,2025,6.3,51616,HBO Max,Action|Drama|Family,Jonathan Entwistle
+tt0059026,A Charlie Brown Christmas,"Feliz Natal, Charlie Brown",Film,1965,8.3,51449,Apple TV+,Animation|Comedy|Drama,Bill Melendez
+tt5797184,Escape from Pretoria,Fuga de Pretória,Film,2020,6.8,51449,HBO Max,Action|Biography|Crime,Francis Annan
+tt2235695,Rebecca,Rebecca,Film,2020,6.1,51443,Netflix,Drama|Mystery|Romance,Ben Wheatley
+tt9288822,The Wonder,O Prodígio,Film,2022,6.6,51354,Netflix,Drama|Mystery|Thriller,Sebastián Lelio
+tt15789472,Nowhere,Nowhere,Film,2023,6.3,51212,Netflix,Drama|Thriller,Albert Pintó
+tt16116174,Harry Potter 20th Anniversary: Return to Hogwarts,Comemoração de 20 anos de Harry Potter: De Volta a Hogwarts,Film,2022,8.0,50911,HBO Max,Documentary|Family,"Joe Pearlman, Casey Patterson, Eran Creevy, Giorgio Testi"
+tt1830379,Top Boy,Top Boy,Series,2011,8.4,50815,Netflix,Crime|Drama|Thriller,Ronan Bennett
+tt15837600,Griselda,Griselda,Series,2024,7.2,50789,Netflix,Biography|Crime|Drama,"Ingrid Escajeda, Carlo Bernard, Eric Newman, Doug Miro"
+tt0316465,Radio,Rádio,Film,2003,6.9,50731,Netflix,Biography|Drama|Sport,Michael Tollin
+tt2402101,Dark Places,Lugares Escuros,Film,2015,6.2,50667,Prime Video,Crime|Drama|Mystery,Gilles Paquet-Brenner
+tt7671598,Messiah,Messiah,Series,2020,7.6,50473,Netflix,Drama|Mystery|Thriller,Michael Petroni
+tt2980210,A Hologram for the King,Negócio das Arábias,Film,2016,6.1,50419,Prime Video,Comedy|Drama|Romance,Tom Tykwer
+tt0078767,The Amityville Horror,Amityville - A Mansão do Diabo,Film,1979,6.2,50320,Prime Video,Horror,Stuart Rosenberg
+tt0319969,Carnivàle,Carnivàle,Series,2003,8.4,50241,HBO Max,Drama|Fantasy|Mystery,Daniel Knauf
+tt1286126,A.R.O.G,A.R.O.G,Film,2008,7.4,50074,Prime Video,Comedy|Sci-Fi,"Ali Taner Baltacı, Cem Yılmaz"
+tt9848626,Hotel Transylvania 4: Transformania,Hotel Transylvania - Transformania,Film,2022,6.0,50058,Prime Video,Adventure|Animation|Comedy,"Derek Drymon, Jennifer Kluska"
+tt8550732,Kaos,KAOS,Series,2024,7.4,50009,Netflix,Comedy|Drama|Fantasy,Charlie Covell
+tt5011816,Sneaky Pete,Sneaky Pete,Series,2015,8.0,50004,Netflix|Prime Video,Comedy|Crime|Drama,"David Shore, Bryan Cranston"
+tt0495596,Tales from Earthsea,Contos de Terramar,Film,2006,6.3,49665,Netflix,Adventure|Animation|Fantasy,宮崎吾朗
+tt9873892,They Cloned Tyrone,Clonaram o Tyrone,Film,2023,6.7,49581,Netflix,Comedy|Mystery|Sci-Fi,Juel Taylor
+tt18559464,My Old Ass,Meu Eu Do Futuro,Film,2024,6.9,49478,Prime Video,Comedy|Drama|Fantasy,Megan Park
+tt31434030,Dracula,Drácula: Uma História de Amor,Film,2025,6.2,49475,Prime Video,Fantasy|Horror|Romance,Luc Besson
+tt0437745,Robot Chicken,Robot Chicken,Series,2005,7.7,49435,HBO Max,Adventure|Animation|Comedy,"Seth Green, Matthew Senreich"
+tt6341832,Oxygen,Oxigénio,Film,2021,6.5,49416,Netflix,Drama|Fantasy|Sci-Fi,Alexandre Aja
+tt0061747,Hang 'Em High,À Sombra da Forca,Film,1968,7.0,49377,Prime Video,Drama|Western,Ted Post
+tt3922798,The Siege of Jadotville,Cerco de Jadotville,Film,2016,7.2,49235,Netflix,Action|Drama|Thriller,Richie Smyth
+tt4061080,Love,Love,Series,2016,7.6,49086,Netflix,Comedy|Drama|Romance,"Judd Apatow, Paul Rust, Lesley Arfin"
+tt3909224,The Seven Deadly Sins,Os Sete Pecados Mortais,Series,2014,7.6,48649,Netflix,Action|Adventure|Animation,
+tt7825208,Marighella,Marighella,Film,2019,7.1,48570,HBO Max,Action|Biography|Drama,Wagner Moura
+tt4565380,Fauda,Fauda,Series,2015,8.2,48513,Netflix,Action|Drama|Thriller,"אבי יששכרוף, ליאור רז"
+tt11000902,Our Flag Means Death,Our Flag Means Death,Series,2022,7.7,48510,HBO Max,Action|Adventure|Biography,David Jenkins
+tt9184994,How to Sell Drugs Online (Fast),How to Sell Drugs Online (Fast),Series,2019,7.7,48465,Netflix,Comedy|Crime|Drama,"Matthias Murmann, Philipp Käßbohrer"
+tt14260836,Better Man,Better Man,Film,2024,7.5,48425,HBO Max,Biography|Fantasy|Music,Michael Gracey
+tt9683478,The Half of It,Se Tu Soubesses...,Film,2020,6.9,48353,Netflix,Comedy|Drama,Alice Wu
+tt9244578,Rise of Empires: Ottoman,Rise of Empires: Ottoman,Series,2020,8.0,48344,Netflix,Documentary|Drama|History,
+tt26670955,A Man on the Inside,Temos um Infiltrado,Series,2024,7.6,48305,Netflix,Comedy|Crime,Michael Schur
+tt0395972,North Country,North Country - Terra Fria,Film,2005,7.3,48183,Netflix,Drama,Niki Caro
+tt31121295,Deep Cover,Deep Cover,Film,2025,6.7,48125,Prime Video,Action|Comedy|Crime,Tom Kingsley
+tt7255502,The Kominsky Method,O Método Kominsky,Series,2018,8.2,47983,Netflix,Comedy|Drama,Chuck Lorre
+tt12451520,It's Okay to Not Be Okay,사이코지만 괜찮아,Series,2020,8.5,47928,Netflix,Comedy|Drama|Romance,"박신우, 조용"
+tt0309530,Down with Love,Abaixo o Amor,Film,2003,6.3,47889,Netflix,Comedy|Romance,Peyton Reed
+tt6486762,The Continental,The Continental: O Mundo de John Wick,Series,2023,7.1,47871,Prime Video,Action|Crime|Thriller,"Greg Coolidge, Kirk Ward, Shawn Simmons"
+tt5755238,Leo,Leo,Film,2023,7.0,47843,Netflix,Adventure|Animation|Comedy,"David Wachtenheim, Robert Marianetti, Robert Smigel"
+tt0063415,The Party,A Festa,Film,1968,7.4,47837,Prime Video,Comedy|Romance,Blake Edwards
+tt21344706,The Glory,Em Busca de Glória,Series,2022,8.2,47806,Netflix,Drama|Mystery|Thriller,"김은숙, 안길호"
+tt4995540,Being the Ricardos,Os Ricardos,Film,2021,6.5,47788,Prime Video,Biography|Drama,Aaron Sorkin
+tt30826447,The Four Seasons,As 4 Estações,Series,2025,7.2,47782,Netflix,Comedy|Romance,"Lang Fisher, Tracey Wigfield, Tina Fey"
+tt4733624,Fatherhood,Paternidade,Film,2021,6.6,47766,Netflix,Comedy|Drama,Paul Weitz
+tt21909764,My Fault,Culpa Minha,Film,2023,6.1,47761,Prime Video,Drama|Romance,Domingo González
+tt8749198,Daisy Jones & The Six,Daisy Jones and The Six,Series,2023,8.1,47615,Prime Video,Drama|Music|Romance,"Scott Neustadter, Michael H. Weber"
+tt11685912,Outer Range,Fora do Alcance,Series,2022,7.1,47477,Prime Video,Drama|Mystery|Sci-Fi,Brian Watkins
+tt12940504,My Name,마이 네임,Series,2021,7.8,47082,Netflix,Action|Crime|Drama,"김진민, Kim Ba-da"
+tt14417718,The Crowded Room,No Meio da Multidão,Series,2023,7.7,47054,Apple TV+,Biography|Crime|Drama,Akiva Goldsman
+tt5198068,Wolfwalkers,Wolfwalkers,Film,2020,8.0,46866,Apple TV+,Action|Adventure|Animation,"Tomm Moore, Ross Stewart"
+tt11525644,No Sudden Move,No Sudden Move,Film,2021,6.4,46813,HBO Max,Crime|Drama|Mystery,Steven Soderbergh
+tt6932244,Hanna,Hanna,Series,2019,7.6,46727,Prime Video,Action|Crime|Drama,David Farr
+tt3061046,Steven Universe,Steven Universo,Series,2013,8.1,46629,HBO Max,Action|Adventure|Animation,Rebecca Sugar
+tt6182908,Smallfoot,Smallfoot - Uma Aventura Gelada,Film,2018,6.6,46604,Netflix|HBO Max,Adventure|Animation|Comedy,Karey Kirkpatrick
+tt3907584,All the Bright Places,Fala-me de Um Dia Perfeito,Film,2020,6.6,46353,Netflix,Drama|Romance,Brett Haley
+tt4998212,The Ranch,The Ranch,Series,2016,7.5,46215,Netflix,Comedy|Western,"Jim Patterson, Don Reo"
+tt24169886,The Instigators,Instigadores,Film,2024,6.2,46073,Apple TV+,Action|Comedy|Crime,Doug Liman
+tt0070334,The Long Goodbye,O Imenso Adeus,Film,1973,7.5,45762,Prime Video,Comedy|Crime|Drama,Robert Altman
+tt16294384,Disclaimer,Disclaimer,Series,2024,7.5,45601,Apple TV+,Drama|Mystery|Thriller,Alfonso Cuarón
+tt10095582,The Tragedy of Macbeth,A Tragédia de Macbeth,Film,2021,7.1,45491,Apple TV+,Drama|Mystery|Thriller,Joel Coen
+tt12908110,Mr. Harrigan's Phone,O Telefone do Sr. Harrigan,Film,2022,6.0,45479,Netflix,Drama|Horror|Mystery,John Lee Hancock
+tt14819828,Business Proposal,사내맞선,Series,2022,8.1,45435,Netflix,Comedy|Drama|Romance,"한설희, 박선호, Hong Bo-hee"
+tt10147644,The Innocent,Um Estranho Caso de Culpa,Series,2021,7.8,45431,Netflix,Crime|Drama|Mystery,"Oriol Paulo, Jordi Vallejo"
+tt15767808,The Last Kingdom: Seven Kings Must Die,Sete Reis Irão Cair,Film,2023,6.9,45414,Netflix,Action|Drama|History,Edward Bazalgette
+tt4326894,F Is for Family,F is for Family,Series,2015,8.0,45166,Netflix,Animation|Comedy|Drama,"Michael Price, Bill Burr"
+tt6095472,The Angry Birds Movie 2,Angry Birds 2 - O Filme,Film,2019,6.4,45161,Netflix,Action|Adventure|Animation,Thurop Van Orman
+tt1416765,Parenthood,Parenthood - Uma História de Família,Series,2010,8.3,45146,Netflix|Prime Video,Comedy|Drama,Jason Katims
+tt0094142,Throw Momma from the Train,Atira a Mamã do Comboio,Film,1987,6.3,45100,Prime Video,Comedy|Crime|Thriller,Danny DeVito
+tt2058107,The Railway Man,The Railway Man - Uma Longa Viagem,Film,2013,7.1,44872,Prime Video,Biography|Drama|Romance,Jonathan Teplitzky
+tt5640450,ARQ,ARQ,Film,2016,6.3,44782,Netflix,Action|Sci-Fi|Thriller,Tony Elliott
+tt2183014,Love at First Sight,A Probabilidade Estatística do Amor à Primeira Vista,Film,2023,6.8,44704,Netflix,Drama|Romance,Vanessa Caswill
+tt23736044,Monster,Culpado - Inocente - Monstro,Film,2023,7.8,44642,Prime Video,Drama|Mystery|Thriller,是枝裕和
+tt26471411,When Life Gives You Tangerines,Quando a Vida Te Dá Tangerinas...,Series,2025,9.0,44606,Netflix,Drama|History|Romance,"임상춘, 김원석"
+tt0170691,Tigerland,Tigerland - O Teste Final,Film,2000,6.9,44597,Prime Video,Drama|War,Joel Schumacher
+tt11847410,The Fallout,O Depois,Film,2021,7.0,44586,HBO Max,Drama,Megan Park
+tt9827854,Hollywood,Hollywood,Series,2020,7.5,44545,Netflix,Comedy|Drama,"Ryan Murphy, Ian Brennan"
+tt12676326,Malcolm & Marie,Malcolm & Marie,Film,2021,6.6,44489,Netflix,Drama|Romance,Sam Levinson
+tt7078180,Violet Evergarden,Violet Evergarden,Series,2018,8.5,44465,Netflix,Animation|Drama|Fantasy,
+tt1837703,The Fifth Estate,O Quinto Poder,Film,2013,6.2,44452,Prime Video,Biography|Crime|Drama,Bill Condon
+tt0068555,Everything You Always Wanted to Know About Sex * But Were Afraid to Ask,O ABC do Amor,Film,1972,6.7,44416,Prime Video,Comedy,Woody Allen
+tt0073312,Love and Death,"Nem Guerra, Nem Paz",Film,1975,7.6,44413,Prime Video,Comedy|War,Woody Allen
+tt14128670,Kimi,Kimi,Film,2022,6.3,44392,HBO Max,Crime|Drama|Mystery,Steven Soderbergh
+tt11324406,The Staircase,The Staircase,Series,2022,7.1,44389,Netflix|HBO Max,Biography|Crime|Drama,Antonio Campos
+tt6285944,The Banker,O Banqueiro,Film,2020,7.3,44331,Apple TV+,Biography|Drama,George Nolfi
+tt5648882,The Burial,The Burial,Film,2023,7.1,44311,Prime Video,Drama|History,Maggie Betts
+tt7658402,Harley Quinn,Harley Quinn,Series,2019,8.3,44284,HBO Max,Action|Adventure|Animation,"Patrick Schumacker, Justin Halpern, Dean Lorey"
+tt11612120,Sweet Home,Sweet Home,Series,2020,7.2,44127,Netflix,Drama|Fantasy|Horror,
+tt16288804,Berlin and the Jewels of Paris,Berlim,Series,2023,7.1,44087,Netflix,Action|Crime|Drama,"Álex Pina, Esther Martínez Lobato"
+tt30444310,Murderbot,Diários de um Assassiborgue,Series,2025,7.4,44030,Apple TV+,Action|Comedy|Drama,"Chris Weitz, Paul Weitz"
+tt27557289,The Boroughs,The Boroughs,Series,2026,7.2,43820,Netflix,Adventure|Comedy|Drama,"Jeffrey Addiss, Will Matthews"
+tt8778064,The Society,The Society,Series,2019,7.1,43812,Netflix,Drama|Mystery|Sci-Fi,Christopher Keyser
+tt10986222,C'mon C'mon,Sempre em Frente,Film,2021,7.3,43741,HBO Max,Drama,Mike Mills
+tt9130508,Cherry,Cherry,Film,2021,6.6,43644,Apple TV+,Biography|Crime|Drama,"Joe Russo, Anthony Russo"
+tt0102587,Only Yesterday,Memórias de Ontem,Film,1991,7.6,43553,Netflix,Animation|Drama|Romance,高畑勲
+tt2261331,Black Sea,Mar Negro,Film,2014,6.4,43549,Prime Video,Adventure|Drama|Thriller,Kevin Macdonald
+tt17163970,Wallace & Gromit: Vengeance Most Fowl,Wallace & Gromit - A Vingança das Aves,Film,2024,7.5,43416,Netflix,Adventure|Animation|Comedy,"Merlin Crossingham, Nick Park"
+tt8103070,Legacies,Legacies,Series,2018,7.2,43398,Prime Video|HBO Max,Adventure|Drama|Fantasy,Julie Plec
+tt21097264,East of Eden,A Leste do Paraíso,Series,2026,8.0,43300,Netflix,Drama,Zoe Kazan
+tt6473344,SEAL Team,SEAL Team,Series,2017,7.9,43150,Netflix,Action|Drama|War,Benjamin Cavell
+tt1551632,Rizzoli & Isles,Rizzoli & Isles,Series,2010,7.7,43148,Prime Video,Crime|Drama|Mystery,Janet Tamaro
+tt13433812,Vincenzo,Vincenzo,Series,2021,8.4,43047,Netflix,Action|Comedy|Crime,
+tt6111130,S.W.A.T.,S.W.A.T.: Força de intervenção,Series,2017,7.2,42961,Netflix,Action|Adventure|Crime,"Aaron Rahsaan Thomas, Shawn Ryan"
+tt10521092,The Forgotten Battle,A Batalha Esquecida,Film,2020,7.1,42833,Netflix,Action|Adventure|War,Matthijs van Heijningen Jr.
+tt1034007,Alias Grace,Alias Grace,Series,2017,7.6,42831,Netflix,Biography|Crime|Drama,Sarah Polley
+tt3654796,Creep 2,Creep 2,Film,2017,6.4,42530,Netflix,Horror|Thriller,Patrick Brice
+tt0072251,The Taking of Pelham One Two Three,The Taking of Pelham One Two Three,Film,1974,7.6,42438,Prime Video,Action|Crime|Thriller,Joseph Sargent
+tt2006295,The 33,Os 33,Film,2015,6.9,42297,Prime Video,Biography|Drama|History,Patricia Riggen
+tt0100140,Mermaids,Minha mãe é uma sereia,Film,1990,6.7,42212,Prime Video,Comedy|Drama|Romance,Richard Benjamin
+tt13062500,The Walking Dead: Daryl Dixon,The Walking Dead: Daryl Dixon,Series,2023,7.5,41998,Prime Video,Drama|Horror,David Zabel
+tt4354880,Mr. Mercedes,Mr. Mercedes,Series,2017,7.6,41862,Netflix,Crime|Drama|Mystery,David E. Kelley
+tt11057644,The Christmas Chronicles: Part Two,Crónicas de Natal: Parte Dois,Film,2020,6.0,41837,Netflix,Adventure|Comedy|Family,Chris Columbus
+tt5269594,Marcella,Marcella,Series,2016,7.3,41794,Netflix,Crime|Drama|Mystery,Hans Rosenfeldt
+tt27196021,Small Things Like These,Pequenas Coisas Como Estas,Film,2024,6.7,41788,HBO Max,Drama,Tim Mielants
+tt7280898,22 July,22 de Julho,Film,2018,6.8,41733,Netflix,Crime|Drama|History,Paul Greengrass
+tt1971352,Compliance,Obediência,Film,2012,6.4,41616,Prime Video,Crime|Drama|Thriller,Craig Zobel
+tt5155780,The Discovery,The Discovery,Film,2017,6.2,41444,Netflix,Drama|Romance|Sci-Fi,Charlie McDowell
+tt10676012,To All the Boys: Always and Forever,A Todos os Rapazes: Agora e Para Sempre,Film,2021,6.3,41388,Netflix,Comedy|Drama|Romance,Michael Fimognari
+tt14261112,Twisted Metal,Twisted Metal,Series,2023,7.3,41379,Prime Video,Action|Adventure|Comedy,"Rhett Reese, Paul Wernick, Michael Jonathan Smith"
+tt9012876,Firefly Lane,Firefly Lane,Series,2021,7.7,41337,Netflix,Drama|Romance,Maggie Friedman
+tt10802170,The Rehearsal,The Rehearsal,Series,2022,8.5,41254,HBO Max,Comedy|Documentary,Nathan Fielder
+tt12748084,Anatomy of a Scandal,Anatomia de um Escândalo,Series,2022,7.0,41247,Netflix,Drama|Mystery|Thriller,"David E. Kelley, Melissa James Gibson"
+tt13567480,Death to 2020,Death to 2020,Film,2020,6.8,41245,Netflix,Comedy,"Al Campbell, Alice Mathias"
+tt8543390,Modern Love,Modern Love,Series,2019,7.9,41177,Prime Video,Comedy|Drama|Romance,John Carney
+tt14168162,Bosch: Legacy,Bosch: Legacy,Series,2022,8.4,41061,Prime Video,Crime|Drama,"Tom Bernardo, Eric Overmyer, Michael Connelly"
+tt32299316,Dangerous Animals,Animais Perigosos,Film,2025,6.4,41023,HBO Max,Horror|Thriller,Sean Byrne
+tt14524712,Beckham,Beckham,Series,2023,8.1,41013,Netflix,Biography|Documentary|Sport,
+tt0472027,John Adams,John Adams,Series,2008,8.4,40939,HBO Max,Biography|Drama|History,Kirk Ellis
+tt6141246,The Aeronauts,Os Aeronautas,Film,2019,6.6,40833,Prime Video,Action|Adventure|Drama,Tom Harper
+tt20869502,Extraordinary Attorney Woo,이상한 변호사 우영우,Series,2022,8.5,40820,Netflix,Drama,"문지원, 유인식"
+tt15083184,I Came By,I Came By,Film,2022,6.2,40733,Netflix,Thriller,Babak Anvari
+tt6218358,Calibre,Calibre,Film,2018,6.8,40658,Netflix,Drama|Thriller,Matt Palmer
+tt12573454,Sharper,Sharper,Film,2023,6.7,40525,Apple TV+,Crime|Drama|Thriller,Benjamin Caron
+tt9606374,On the Rocks,On the Rocks,Film,2020,6.4,40496,Apple TV+,Comedy|Drama|Romance,Sofia Coppola
+tt0066808,Bananas,Bananas,Film,1971,6.9,40439,Prime Video,Comedy,Woody Allen
+tt5562070,Wish Dragon,O Dragão dos Desejos,Film,2021,7.2,40335,Netflix,Adventure|Animation|Comedy,Chris Appelhans
+tt10231312,Inside Job,Inside Job,Series,2021,7.7,40168,Netflix,Adventure|Animation|Comedy,"Shion Takeuchi, Scott Thomas, Alisha Brophy"
+tt3766376,Vice Principals,Vice Principals,Series,2016,8.0,40019,HBO Max,Comedy,"Danny McBride, Jody Hill"
+tt5315210,Lou,Lou,Film,2022,6.2,39983,Netflix,Action|Adventure|Crime,Anna Foerster
+tt14403504,Last Breath,Resgate em Alto Mar,Film,2025,6.6,39947,Prime Video,Drama|Thriller,Alex Parkinson
+tt0110008,Pom Poko,Pom Poko,Film,1994,7.2,39884,Netflix,Animation|Comedy|Drama,高畑勲
+tt10919486,Into the Night,Noite a Dentro,Series,2020,7.0,39862,Netflix,Drama|Sci-Fi|Thriller,Jason George
+tt5895028,13th,A 13ª Emenda,Film,2016,8.2,39808,Netflix,Crime|Documentary|History,Ava DuVernay
+tt9398640,Between Two Ferns: The Movie,Between Two Ferns: The Movie,Film,2019,6.1,39770,Netflix,Comedy,Scott Aukerman
+tt10405370,Rogue Heroes,SAS Rogue Heroes,Series,2022,8.2,39649,HBO Max,Action|Drama|History,Steven Knight
+tt7768848,Wild Wild Country,Wild Wild Country,Series,2018,8.0,39541,Netflix,Crime|Documentary,
+tt0093818,Radio Days,Os Dias da Rádio,Film,1987,7.4,39339,Prime Video,Comedy,Woody Allen
+tt34685692,Over Your Dead Body,Viagem sem Retorno,Film,2026,6.3,39307,Prime Video,Action|Comedy|Thriller,Jorma Taccone
+tt9806192,I Lost My Body,J'ai perdu mon corps,Film,2019,7.5,39282,Netflix,Animation|Drama|Fantasy,Jérémy Clapin
+tt0910554,Frequently Asked Questions About Time Travel,Perguntas Frequentes sobre Viagem no Tempo,Film,2009,6.9,39158,HBO Max,Comedy|Sci-Fi,Gareth Carrivick
+tt7216636,Hazbin Hotel,Hazbin Hotel,Series,2019,7.6,39128,Prime Video,Animation|Comedy|Drama,Vivienne Medrano
+tt7961060,Dragon Ball Super: Broly,Dragon Ball Super - Broly,Film,2018,7.8,39083,Netflix|Prime Video,Action|Adventure|Animation,長峯達也
+tt12987894,American Murder: The Family Next Door,Homicídio nos EUA: Os Vizinhos do Lado,Film,2020,7.2,38888,Netflix,Crime|Documentary,Jenny Popplewell
+tt4267026,Hell House LLC,Hell House LLC,Film,2015,6.4,38888,Prime Video,Horror|Mystery,Stephen Cognetti
+tt8879940,Mythic Quest,Mythic Quest,Series,2020,7.6,38797,Apple TV+,Comedy,"Rob Mac, Charlie Day, Megan Ganz"
+tt10268488,The Greatest Beer Run Ever,Um Brinde à Amizade,Film,2022,6.8,38718,Apple TV+,Adventure|Comedy|Drama,Peter Farrelly
+tt8910922,Solar Opposites,Solar Opposites,Series,2020,7.9,38407,Netflix,Adventure|Animation|Comedy,"Mike McMahan, Justin Roiland"
+tt27740241,The Eternaut,O Eternauta,Series,2025,7.2,38374,Netflix,Action|Adventure|Drama,Bruno Stagnaro
+tt0760437,Ben 10,Ben 10,Series,2005,7.6,38354,HBO Max,Action|Adventure|Animation,"Duncan Rouleau, Joe Kelly, Joe Casey, Steven T. Seagle"
+tt2616280,Derek,Derek,Series,2012,8.1,38290,Netflix,Comedy|Drama,Ricky Gervais
+tt3108894,The Tender Bar,The Tender Bar,Film,2021,6.7,38102,Prime Video,Biography|Drama|Romance,George Clooney
+tt8880894,Living with Yourself,Living with Yourself,Series,2019,7.1,38018,Netflix,Comedy|Drama|Sci-Fi,Timothy Greenberg
+tt5822536,Paddington in Peru,Paddington na Amazónia,Film,2024,6.6,37876,Netflix,Adventure|Comedy|Family,Dougal Wilson
+tt12141112,Metal Lords,Mestres do Metal,Film,2022,6.7,37822,Netflix,Comedy|Music,Peter Sollett
+tt6660498,Devilman: Crybaby,Devilman Crybaby,Series,2018,7.6,37741,Netflix,Action|Animation|Drama,
+tt0280760,Igby Goes Down,A Estranha Vida de Igby,Film,2002,6.8,37738,Prime Video,Comedy|Drama,Burr Steers
+tt8201186,The Capture,A Captura,Series,2019,8.0,37611,HBO Max,Crime|Drama|Mystery,Ben Chanan
+tt15301048,"Argentina, 1985",Argentina 1985,Film,2022,7.6,37411,Prime Video,Biography|Crime|Drama,Santiago Mitre
+tt6436726,7500,7500,Film,2019,6.3,37138,Prime Video,Drama|Thriller,Patrick Vollrath
+tt14439896,Father Stu,O Padre Pugilista,Film,2022,6.5,37088,Netflix,Biography|Drama|Sport,Rosalind Ross
+tt11794812,Cross,Detetive Alex Cross,Series,2024,7.2,37053,Prime Video,Action|Crime|Drama,Ben Watkins
+tt22526100,The Love Hypothesis,A Hipótese do Amor,Film,2026,6.8,36981,Prime Video,Comedy|Romance,Claire Scanlon
+tt7214954,Luck,Sorte,Film,2022,6.5,36790,Apple TV+,Adventure|Animation|Comedy,Peggy Holmes
+tt13320662,Slumberland,Slumberland: O Reino dos Sonhos,Film,2022,6.7,36706,Netflix,Adventure|Comedy|Drama,Francis Lawrence
+tt8599532,Young Sherlock,Jovem Sherlock,Series,2026,7.5,36478,Prime Video,Action|Adventure|Comedy,Matthew Parkhill
+tt10612922,One Night in Miami...,Uma Noite em Miami…,Film,2020,7.1,36414,Prime Video,Drama,Regina King
+tt4998350,The Deuce,The Deuce,Series,2017,8.0,36405,HBO Max,Crime|Drama|Mystery,"David Simon, George Pelecanos"
+tt32063050,Bridget Jones: Mad About the Boy,Bridget Jones: Louca Por Ele,Film,2025,6.5,36309,Prime Video,Comedy|Drama|Romance,Michael Morris
+tt3288518,Younger,Younger,Series,2015,7.7,36259,Netflix,Comedy|Romance,Darren Star
+tt0089489,Lifeforce,As Forças do Universo,Film,1985,6.2,36163,Prime Video,Action|Horror|Mystery,Tobe Hooper
+tt11212276,The Sex Lives of College Girls,The Sex Lives of College Girls,Series,2021,7.7,36116,HBO Max,Comedy,"Mindy Kaling, Justin Noble"
+tt3014284,The Lego Ninjago Movie,Lego Ninjago: O Filme,Film,2017,6.1,36083,HBO Max,Action|Adventure|Animation,"Charlie Bean, Bob Logan, Paul Fisher"
+tt20863760,Dear Child,A Rapariga da Cabana,Series,2023,7.3,35900,Netflix,Crime|Drama|Mystery,"Isabel Kleefeld, Julian Pörksen"
+tt4995776,The Red Sea Diving Resort,Mergulho no Mar Vermelho,Film,2019,6.6,35763,Netflix,Drama|History|Thriller,Gideon Raff
+tt1604099,Victorious,Victorious,Series,2010,7.0,35738,Netflix,Comedy|Family|Music,Dan Schneider
+tt0086993,The Bounty,Revolta no Pacífico,Film,1984,7.1,35733,Prime Video,Adventure|Drama|History,Roger Donaldson
+tt1299368,Southland,Southland: Cidade do Crime,Series,2009,8.5,35725,Netflix,Crime|Drama|Thriller,Ann Biderman
+tt0368479,Cold Case,Arquivo Morto,Series,2003,7.7,35722,Prime Video,Crime|Drama|Mystery,Meredith Stiehm
+tt11816814,Painkiller,Painkiller: Acabar de Vez Com a Dor,Series,2023,7.4,35670,Netflix,Crime|Drama,
+tt9425132,Conversations with a Killer: The Ted Bundy Tapes,Conversations with a Killer: The Ted Bundy Tapes,Series,2019,7.7,35638,Netflix,Biography|Crime|Documentary,Joe Berlinger
+tt4218696,The Wall,O Muro,Film,2017,6.2,35496,Prime Video,Action|Drama|Thriller,Doug Liman
+tt4655480,Chicago Med,Chicago Med,Series,2015,7.6,35494,Prime Video,Drama,"Dick Wolf, Matt Olmstead"
+tt6857166,Book Club,Do Jeito Que Elas Querem,Film,2018,6.1,35399,Prime Video,Comedy|Drama|Romance,Bill Holderman
+tt6877772,American Vandal,American Vandal,Series,2017,8.1,35298,Netflix,Comedy|Crime|Drama,"Dan Perrault, Tony Yacenda"
+tt21830902,Upgraded,Upgraded,Film,2024,6.1,35274,Prime Video,Comedy|Romance,Carlson Young
+tt4378376,Babylon Berlin,Babylon Berlin,Series,2017,8.4,35185,HBO Max,Crime|Drama|History,"Tom Tykwer, Achim von Borries, Hendrik Handloegten"
+tt10577736,Tehran,Teerão,Series,2020,7.6,35173,Apple TV+,Action|Crime|Drama,"דנה עדן, משה זונדר, מאור כהן, דני סירקין"
+tt12682218,Scenes from a Marriage,Scenes from a Marriage,Series,2021,8.0,35163,HBO Max,Drama,חגי לוי
+tt12312250,Jeffrey Epstein: Filthy Rich,Jeffrey Epstein: Podre de Rico,Series,2020,7.1,35138,Netflix,Crime|Documentary,
+tt8954732,The Princess Switch,A Princesa e a Plebeia,Film,2018,6.1,35067,Netflix,Comedy|Drama|Family,Mike Rohl
+tt15716776,Devil May Cry,Devil May Cry,Series,2025,7.5,35017,Netflix,Action|Adventure|Animation,Adi Shankar
+tt0075066,The Pink Panther Strikes Again,A Pantera Volta A Atacar,Film,1976,7.1,34980,Prime Video,Comedy|Crime,Blake Edwards
+tt14379784,The Devil's Hour,A Hora do Diabo,Series,2022,7.6,34972,Prime Video,Drama|Mystery|Sci-Fi,Tom Moran
+tt1958961,Lilyhammer,Lilyhammer,Series,2012,7.9,34940,Netflix,Comedy|Crime|Drama,"Anne Bjørnstad, Eilif Skodvin"
+tt0114720,Tremors II: Aftershocks,Palpitações 2,Film,1996,6.0,34823,Prime Video,Action|Comedy|Horror,S.S. Wilson
+tt1645155,Erased,O Expatriado,Film,2012,6.0,34725,Prime Video,Action|Thriller,Philipp Stölzl
+tt13651632,Night Stalker: The Hunt for a Serial Killer,Night Stalker: The Hunt for a Serial Killer,Series,2021,7.5,34701,Netflix,Crime|Documentary|Mystery,
+tt11080108,The Map of Tiny Perfect Things,The Map of Tiny Perfect Things,Film,2021,6.8,34666,Prime Video,Comedy|Fantasy|Romance,Ian Samuels
+tt0058586,A Shot in the Dark,Um Tiro às Escuras,Film,1964,7.3,34666,Prime Video,Comedy|Crime|Mystery,Blake Edwards
+tt11847842,The Tourist,The Tourist,Series,2022,7.1,34531,HBO Max,Action|Drama|Mystery,"Jack Williams, Harry Williams"
+tt14192504,We Own This City,We Own This City,Series,2022,7.6,34314,HBO Max,Biography|Crime|Drama,"George Pelecanos, David Simon"
+tt3447590,Matilda: The Musical,Matilda de Roald Dahl: O Musical,Film,2022,7.0,34227,Netflix,Comedy|Drama|Family,Matthew Warchus
+tt9184986,Barbarians,Bárbaros,Series,2020,7.2,34170,Netflix,Action|Adventure|Drama,"Arne Nolting, Jan Martin Scharf, Andreas Heckmann"
+tt3721964,Gringo,Gringo,Film,2018,6.1,34159,HBO Max,Action|Comedy|Crime,Nash Edgerton
+tt6587640,Trolls World Tour,Trolls: Tour Mundial,Film,2020,6.1,34108,Prime Video,Adventure|Animation|Comedy,Walt Dohrn
+tt3231054,Risen,Ressurreição,Film,2016,6.4,34087,Netflix,Action|Drama|History,Kevin Reynolds
+tt4276618,C.B. Strike,C.B. Strike,Series,2017,7.9,34009,HBO Max,Crime|Drama|Mystery,"J.K. Rowling, Ben Richards, Tom Edge"
+tt9064858,Them,Eles,Series,2021,7.5,33994,Prime Video,Drama|Horror|Thriller,Little Marvin
+tt6116856,The Night Comes for Us,The Night Comes for Us,Film,2018,6.9,33982,Netflix,Action|Crime|Thriller,Timo Tjahjanto
+tt1495708,Covert Affairs,Assuntos Confidenciais,Series,2010,7.3,33927,Prime Video,Action|Crime|Drama,"Matt Corman, Chris Ord"
+tt12074628,Smiling Friends,Amigos Sorridentes,Series,2020,8.5,33924,HBO Max,Animation|Comedy|Fantasy,"Michael Cusack, Zach Hadel"
+tt9072352,Relic,Relic,Film,2020,6.0,33916,Prime Video,Drama|Horror|Mystery,Natalie Erika James
+tt0072288,Thunderbolt and Lightfoot,A Última Golpada,Film,1974,7.0,33830,Prime Video,Action|Comedy|Crime,Michael Cimino
+tt27613895,GOAT,GOAT: O Maior de Todos,Film,2026,6.6,33817,Netflix,Action|Animation|Comedy,Tyree Dillihay
+tt1933667,The Wizard of Lies,Madoff: Teia de Mentiras,Film,2017,6.8,33800,HBO Max,Biography|Crime|Drama,Barry Levinson
+tt6288124,"Don't Worry, He Won't Get Far on Foot","Não Te Preocupes, Não Irá Longe a Pé",Film,2018,6.8,33725,Prime Video,Biography|Comedy|Drama,Gus Van Sant
+tt8342862,Evil Genius: The True Story of America's Most Diabolical Bank Heist,Génio do Mal: A História do Mais Diabólico Assalto a um Banco na América,Series,2018,7.5,33675,Netflix,Crime|Documentary,"Trey Borzillieri, Barbara Schroeder"
+tt26576161,The Terminal List: Dark Wolf,A Lista Terminal: Dark Wolf,Series,2025,7.5,33486,Prime Video,Action|Drama|Thriller,"Jack Carr, David DiGilio"
+tt6533240,Night Hunter,Night Hunter,Film,2018,6.0,33461,Prime Video,Action|Adventure|Crime,David Raymond
+tt24458622,The Six Triple Eight,As Mulheres do Batalhão 6888,Film,2024,6.7,33423,Netflix,Drama|History|War,Tyler Perry
+tt4273292,Under the Shadow,Under the Shadow,Film,2016,6.8,33267,Netflix,Drama|Fantasy|Horror,Babak Anvari
+tt33204697,Secret Level,Nível Secreto,Series,2024,7.3,33134,Prime Video,Action|Adventure|Animation,Tim Miller
+tt33539520,Neagley,Neagley,Series,2026,7.6,33111,Prime Video,Action|Crime|Drama,"Nick Santora, Nicholas Wootton"
+tt1526318,Borgen,Borgen,Series,2010,8.4,33086,Netflix,Drama,"Adam Price, Camilla Hammerich"
+tt18968540,Incantation,咒,Film,2022,6.3,33048,Netflix,Horror|Mystery,Kevin Ko
+tt10244600,Winning Time: The Rise of the Lakers Dynasty,Winning Time: The Rise of the Lakers Dynasty,Series,2022,8.3,33008,HBO Max,Biography|Drama|Sport,"Jim Hecht, Max Borenstein"
+tt0072081,The Return of the Pink Panther,O Regresso da Pantera Cor-de-Rosa,Film,1975,7.0,32979,Prime Video,Comedy|Crime|Mystery,Blake Edwards
+tt26315487,Bloodhounds,Cães de Caça,Series,2023,8.2,32826,Netflix,Action|Crime|Drama,김주환
+tt32550101,Straw,A Última Gota,Film,2025,6.5,32781,Netflix,Drama|Thriller,Tyler Perry
+tt3706352,All the Old Knives,Velhas Traições,Film,2022,6.2,32650,Prime Video,Mystery|Thriller,Janus Metz
+tt14376344,Cha Cha Real Smooth,Cha Cha Real Smooth,Film,2022,7.3,32532,Apple TV+,Comedy|Drama,Cooper Raiff
+tt4257926,Miracles from Heaven,O Nosso Milagre,Film,2016,7.1,32499,Netflix,Biography|Drama|Family,Patricia Riggen
+tt8688814,The Dragon Prince,O Príncipe Dragão,Series,2018,8.2,32357,Netflix,Action|Adventure|Animation,"Justin Richmond, Aaron Ehasz"
+tt26612950,The Teachers' Lounge,A Sala de Professores,Film,2023,7.4,32272,Prime Video,Drama|Thriller,İlker Çatak
+tt12530246,Emancipation,Emancipação,Film,2022,6.3,32250,Apple TV+,Action|Thriller,Antoine Fuqua
+tt1018785,The Sisterhood of the Traveling Pants 2,Quatro Amigas e Um Par de Calças 2,Film,2008,6.2,32244,Netflix,Comedy|Drama|Romance,Sanaa Hamri
+tt17543592,Will Trent,Will Trent,Series,2023,7.7,32181,Netflix,Crime|Drama,"Daniel T. Thomsen, Liz Heldens"
+tt2077823,Perry Mason,Perry Mason,Series,2020,7.6,32140,HBO Max,Crime|Drama|History,"Rolin Jones, Ron Fitzgerald"
+tt0120797,Pushing Tin,Tudo Sob Controlo,Film,1999,6.0,32137,Prime Video,Comedy|Drama|Romance,Mike Newell
+tt12714854,Mumbai Diaries,मुंबई डायरीज,Series,2021,8.4,32092,Prime Video,Action|Drama|Thriller,Nikkhil Advani
+tt15268244,Joy Ride,Loucas em Apuros,Film,2023,6.4,31997,Prime Video,Comedy,Adele Lim
+tt1979319,Rurouni Kenshin Part I: Origins,Kenshin - O Samurai Errante - Origens,Film,2012,7.3,31961,Netflix,Action|Adventure|Drama,大友啓史
+tt1648216,Three Steps Above Heaven,Paixão sem Limites,Film,2010,6.7,31832,Prime Video,Action|Drama|Romance,Fernando González Molina
+tt24068064,Reality,Reality,Film,2023,6.7,31821,HBO Max,Biography|Drama,Tina Satter
+tt10187208,A Boy Called Christmas,Um Rapaz Chamado Natal,Film,2021,6.7,31776,Netflix,Adventure|Drama|Family,Gil Kenan
+tt0085970,Mr. Mom,Mr. Mom,Film,1983,6.6,31740,Prime Video,Comedy|Drama,Stan Dragoti
+tt9458304,Dororo,Dororo,Series,2019,8.2,31727,Prime Video,Action|Adventure|Animation,Osamu Tezuka
+tt12838766,Space Sweepers,Missão Victory,Film,2021,6.5,31706,Netflix,Action|Adventure|Drama,조성희
+tt13542714,House of Guinness,A Casa Guinness,Series,2025,7.4,31690,Netflix,Biography|Drama|History,Steven Knight
+tt2582576,Sand Castle,Castelo de Areia,Film,2017,6.3,31675,Netflix,Action|Drama|War,Fernando Coimbra
+tt23148340,Crystal Lake,Crystal Lake,Series,2026,7.6,31673,HBO Max,Drama|Horror|Thriller,Brad Caleb Kane
+tt13229894,God's Crooked Lines,As Linhas Tortas de Deus,Film,2022,7.1,31664,Netflix,Drama|Mystery|Thriller,Oriol Paulo
+tt0080365,American Gigolo,American Gigolo,Film,1980,6.3,31654,Prime Video,Crime|Drama|Mystery,Paul Schrader
+tt10332508,Primal,Primal,Series,2019,8.6,31601,HBO Max,Action|Adventure|Animation,Genndy Tartakovsky
+tt20859920,Alchemy of Souls,Alquimia das Almas,Series,2022,8.7,31555,Netflix,Action|Drama|Fantasy,"홍정은, 홍미란, 박준화"
+tt0266425,Conspiracy,Conspiracy,Film,2001,7.6,31328,HBO Max,Biography|Drama|History,Frank Pierson
+tt4524056,Locked Up,Vis a vis,Series,2015,7.8,31306,Netflix,Crime|Drama|Thriller,"Álex Pina, Daniel Écija, Iván Escobar, Esther Martínez Lobato"
+tt1856080,The Boys in the Boat,The Boys in the Boat,Film,2023,7.0,31271,Prime Video,Biography|Drama|History,George Clooney
+tt15203646,Bad Monkey,"Bad Monkey, de Carl Hiaasen",Series,2024,7.4,31245,Apple TV+,Comedy|Crime|Drama,Bill Lawrence
+tt6432466,Moxie,Moxie,Film,2021,6.7,31208,Netflix,Comedy|Drama,Amy Poehler
+tt14518756,Hometown Cha-Cha-Cha,Cha-Cha-Cha - Aldeia à beira-mar,Series,2021,8.3,31192,Netflix,Comedy|Drama|Romance,"유제원, 신하은"
+tt13802576,Lockwood & Co.,Lockwood & Co.,Series,2023,7.4,31178,Netflix,Action|Adventure|Drama,Joe Cornish
+tt1767372,She's Funny That Way,Ela é Mesmo... o Máximo,Film,2014,6.2,31122,Prime Video,Comedy|Drama,Peter Bogdanovich
+tt20234568,Weak Hero Class 1,약한영웅,Series,2022,8.4,31103,Netflix,Action|Drama|Thriller,"유수민, 한준희"
+tt3864056,The Goldfinch,O Pintassilgo,Film,2019,6.4,30806,Netflix,Crime|Drama|Mystery,John Crowley
+tt11639414,The Midnight Gospel,The Midnight Gospel,Series,2020,8.2,30799,Netflix,Adventure|Animation|Comedy,"Pendleton Ward, Duncan Trussell"
+tt3837246,Assassination Classroom,暗殺教室,Series,2013,7.9,30781,Netflix,Action|Animation|Comedy,
+tt26545355,Creature Commandos,Creature Commandos,Series,2024,7.8,30750,HBO Max,Action|Adventure|Animation,James Gunn
+tt3012698,Olive Kitteridge,Olive Kitteridge,Series,2014,8.2,30737,HBO Max,Drama,Jane Anderson
+tt4922804,3%,3%,Series,2016,7.2,30672,Netflix,Action|Drama|Sci-Fi,Pedro Aguilera
+tt23778968,Thelma,Thelma,Film,2024,6.9,30620,Prime Video,Action|Comedy,Josh Margolin
+tt17632862,The Brothers Sun,Os Irmãos Sun,Series,2024,7.5,30607,Netflix,Action|Comedy|Crime,"Brad Falchuk, Byron Wu"
+tt7390646,Black and Blue,Black and Blue - Encurralada,Film,2019,6.4,30569,Netflix,Action|Thriller,Deon Taylor
+tt2343793,Third Person,Na Terceira Pessoa,Film,2013,6.3,30508,Prime Video,Drama|Romance,Paul Haggis
+tt15109082,The Quiet Girl,The Quiet Girl - A Menina Silenciosa,Film,2022,7.7,30442,Prime Video|HBO Max,Drama,Colm Bairéad
+tt11140488,The Wolf of Snow Hollow,O Lobo de Snow Hollow,Film,2020,6.2,30416,Prime Video,Comedy|Horror|Mystery,Jim Cummings
+tt0381798,Rescue Me,Rescue Me,Series,2004,8.3,30371,Netflix,Comedy|Drama,"Peter Tolan, Denis Leary"
+tt4925000,Descendants of the Sun,태양의 후예,Series,2016,8.2,30236,Netflix,Action|Comedy|Drama,"백상훈, 이응복"
+tt8337264,Chicken Run: Dawn of the Nugget,A Fuga das Galinhas - Estamos Fritas,Film,2023,6.3,30170,Netflix,Adventure|Animation|Comedy,Sam Fell
+tt1984119,Feud,FEUD,Series,2017,8.2,30089,HBO Max,Biography|Drama,"Ryan Murphy, Jaffe Cohen, Michael Zam"
+tt4943998,Deadwood: The Movie,Deadwood,Film,2019,7.3,30023,HBO Max,Drama|Western,Daniel Minahan
+tt0388644,The Staircase,Soupçons,Series,2004,7.8,29997,Netflix,Crime|Documentary|Drama,Jean-Xavier de Lestrade
+tt14879018,Running Point,Jogar ao Ataque,Series,2025,7.3,29909,Netflix,Comedy|Sport,"Mindy Kaling, Ike Barinholtz, David Stassen, Elaine Ko"
+tt29439114,The Room Next Door,O Quarto ao Lado,Film,2024,6.7,29903,Prime Video,Drama,Pedro Almodóvar
+tt7671070,Industry,Industry,Series,2020,7.5,29902,HBO Max,Drama|Thriller,"Mickey Down, Konrad Kay"
+tt7008682,Homecoming,Homecoming,Series,2018,7.4,29899,Prime Video,Drama|Mystery|Thriller,"Sam Esmail, Micah Bloomberg, Eli Horowitz"
+tt6905542,The Dark Crystal: Age of Resistance,The Dark Crystal: Age of Resistance,Series,2019,8.4,29731,Netflix,Adventure|Family|Fantasy,"Jeffrey Addiss, Will Matthews"
+tt0114608,Tales from the Crypt: Demon Knight,Tales from the Crypt 3: Demónios da Noite,Film,1995,6.7,29647,Prime Video,Action|Fantasy|Horror,Ernest R. Dickerson
+tt5912064,Kim's Convenience,Kim's Convenience,Series,2016,8.2,29629,Netflix,Comedy,"Kevin White, Ins Choi"
+tt8851668,The Lovebirds,Os Pombinhos,Film,2020,6.1,29599,Netflix,Action|Comedy|Crime,Michael Showalter
+tt0073580,The Passenger,Profissão: Repórter,Film,1975,7.4,29567,Prime Video,Drama|Thriller,Michelangelo Antonioni
+tt27668559,Queen of Tears,눈물의 여왕,Series,2024,8.2,29564,Netflix,Comedy|Drama|Romance,"박지은, 장영우, 김희원"
+tt10009170,Blood of Zeus,Blood of Zeus,Series,2020,7.5,29432,Netflix,Action|Adventure|Animation,"Charley Parlapanides, Vlas Parlapanides"
+tt7340738,Quicksand,Störst av allt,Series,2019,7.4,29399,Netflix,Crime|Drama|Mystery,"Lisa Farzaneh, Per-Olav Sørensen"
+tt7214762,Jim & Andy: The Great Beyond,Jim e Andy,Film,2017,7.6,29326,Netflix,Documentary,Chris Smith
+tt9077540,Sweet Magnolias,Sweet Magnolias,Series,2020,7.2,29250,Netflix,Drama|Romance,Sheryl J. Anderson
+tt11204260,I May Destroy You,I May Destroy You,Series,2020,8.0,29033,HBO Max,Drama,Michaela Coel
+tt13366604,Platonic,Amizade Platónica,Series,2023,7.2,28968,Apple TV+,Comedy|Romance,"Nicholas Stoller, Francesca Delbanco"
+tt34385331,DTF St. Louis,DTF St. Louis,Series,2026,7.3,28902,HBO Max,Comedy|Drama|Mystery,Steven Conrad
+tt0297494,Aqua Teen Hunger Force,Aqua Teen Hunger Force,Series,2000,7.7,28809,HBO Max,Animation|Comedy,"Matt Maiellaro, Dave Willis"
+tt13872248,The Sadness,A Tristeza,Film,2021,6.5,28805,Prime Video,Horror|Thriller,Rob Jabbaz
+tt0140379,A Midsummer Night's Dream,A Midsummer Night's Dream,Film,1999,6.4,28766,Prime Video,Comedy|Fantasy|Romance,Michael Hoffman
+tt2349144,Mississippi Grind,Parceiros de Jogo,Film,2015,6.4,28672,Prime Video,Comedy|Drama,"Ryan Fleck, Anna Boden"
+tt8542964,Sleeping Dogs,Sleeping Dogs,Film,2024,6.2,28576,Prime Video,Crime|Mystery|Thriller,Adam Cooper
+tt27987047,Boots,Jovens Recrutas,Series,2025,7.8,28451,Netflix,Comedy|Drama|History,Andy Parker
+tt10287954,Rose Island,A Incrível História de Giorgio Rosa,Film,2020,7.0,28298,Netflix,Adventure|Biography|Comedy,Sydney Sibilia
+tt6792200,The Keepers,The Keepers,Series,2017,8.0,28262,Netflix,Crime|Documentary|Mystery,
+tt0269095,City by the Sea,A Cidade do Passado,Film,2002,6.1,28035,Prime Video,Crime|Drama|Mystery,Michael Caton-Jones
+tt6462958,I Want You Back,Quero-te de Volta,Film,2022,6.5,28030,Prime Video,Comedy|Romance,Jason Orley
+tt8075260,Someone Great,Alguém Especial,Film,2019,6.2,28020,Netflix,Comedy|Romance,Jennifer Kaytin Robinson
+tt8633062,The Wilds,The Wilds,Series,2020,7.3,27912,Prime Video,Adventure|Drama|Mystery,Sarah Streicher
+tt10192406,Causeway,Causeway,Film,2022,6.6,27827,Apple TV+,Drama,Lila Neugebauer
+tt27792190,Maxton Hall: The World Between Us,Maxton Hall – Die Welt zwischen uns,Series,2024,7.5,27786,Prime Video,Drama|Romance,
+tt10050772,I Think You Should Leave with Tim Robinson,I Think You Should Leave with Tim Robinson,Series,2019,8.1,27781,Netflix,Comedy,"Zach Kanin, Tim Robinson"
+tt3111426,Lost Girls,Lost Girls,Film,2020,6.2,27734,Netflix,Crime|Drama|Mystery,Liz Garbus
+tt7488208,Over the Moon,Para Além da Lua,Film,2020,6.3,27666,Netflix,Adventure|Animation|Comedy,Glen Keane
+tt6128300,Dynasty,Dinastia,Series,2017,7.2,27643,Netflix,Drama,"Stephanie Savage, Josh Schwartz, Sallie Patrick"
+tt21940010,A Million Miles Away,A Million Miles Away,Film,2023,7.3,27553,Prime Video,Biography|Drama,Alejandra Márquez Abella
+tt0064072,Battle of Britain,A Batalha de Inglaterra,Film,1969,7.0,27521,Prime Video,Action|Drama|History,Guy Hamilton
+tt2172985,The Art of the Steal,Assalto de Risco,Film,2013,6.3,27496,Prime Video,Comedy|Crime|Thriller,Jonathan Sobol
+tt6794990,Absentia,Absentia,Series,2017,7.1,27493,Netflix,Crime|Drama|Mystery,"Matthew Cirulnick, Gaia Violo"
+tt31810018,Detective Hole,Harry Hole,Series,2026,7.6,27468,Netflix,Crime|Drama|Mystery,Jo Nesbø
+tt3502172,Mozart in the Jungle,Sinfonia Insana,Series,2014,8.1,27458,Prime Video,Comedy|Drama|Music,"Jason Schwartzman, Roman Coppola, Alex Timbers"
+tt32843349,"Sorry, Baby","Sorry, Baby",Film,2025,7.1,27458,HBO Max,Comedy|Drama,Eva Victor
+tt13274038,True Beauty,여신강림,Series,2020,7.9,27441,HBO Max,Comedy|Drama|Romance,
+tt4669264,Beirut,Beirute - O Resgate,Film,2018,6.5,27428,Prime Video,Action|Adventure|Crime,Brad Anderson
+tt8101850,Undone,Undone,Series,2019,8.2,27425,Prime Video,Animation|Drama|Fantasy,"Kate Purdy, Raphael Bob-Waksberg"
+tt8741290,Tales from the Loop,Tales from the Loop,Series,2020,7.4,27382,Prime Video,Drama|Sci-Fi,Nathaniel Halpern
+tt13361448,Night Sky,Céu Noturno,Series,2022,7.3,27191,Prime Video,Adventure|Drama|Fantasy,Holden Miller
+tt32267726,The Girlfriend,A Namorada,Series,2025,7.1,27079,Prime Video,Drama|Thriller,"Naomi Sheldon, Gabbie Asher"
+tt15006566,The Beasts,As Bestas,Film,2022,7.5,27070,Prime Video,Drama|Thriller,Rodrigo Sorogoyen
+tt0103112,Toy Soldiers,O Cerco dos Heróis,Film,1991,6.6,27039,Prime Video,Action|Drama|Thriller,Daniel Petrie Jr.
+tt4686698,Frontier,Fronteira,Series,2016,7.1,26966,Netflix,Adventure|Drama|History,"Peter Blackie, Rob Blackie, Brad Peyton"
+tt12005128,WeCrashed,WeCrashed,Series,2022,7.3,26758,Apple TV+,Biography|Drama,"Drew Crevello, Lee Eisenberg"
+tt29552248,Swapped,Trocados,Film,2026,7.2,26740,Netflix,Adventure|Animation|Comedy,Nathan Greno
+tt11703050,The House,A Casa,Film,2022,6.8,26730,Netflix,Animation|Comedy|Drama,"Paloma Baeza, Marc James Roels, Emma De Swaef, Niki Lindroth von Bahr"
+tt1492030,Mildred Pierce,Mildred Pierce,Series,2011,7.6,26689,HBO Max,Crime|Drama|Mystery,
+tt2379308,Psycho-Pass,Psycho-Pass,Series,2012,8.1,26639,Prime Video,Action|Animation|Crime,
+tt8226360,A League of Their Own,A League of Their Own,Series,2022,7.6,26537,Prime Video,Comedy|Drama|Sport,"Abbi Jacobson, Will Graham"
+tt15445056,Athena,Atenas,Film,2022,6.8,26532,Netflix,Action|Drama|Thriller,Romain Gavras
+tt22893404,Maria,Maria,Film,2024,6.4,26494,Prime Video,Biography|Drama|Music,Pablo Larraín
+tt4341500,Wet Hot American Summer: First Day of Camp,Wet Hot American Summer: First Day of Camp,Series,2015,7.3,26485,Netflix,Comedy,"David Wain, Michael Showalter"
+tt13429870,Robot Dreams,Robot Dreams – Amigos Improváveis,Film,2023,7.6,26473,HBO Max,Animation|Comedy|Drama,Pablo Berger
+tt7971476,The Politician,The Politician,Series,2019,7.4,26430,Netflix,Comedy|Drama,"Ian Brennan, Ryan Murphy, Brad Falchuk"
+tt1758589,Dash & Lily,Dash e Lily,Series,2020,7.5,26417,Netflix,Comedy|Drama|Romance,Joe Tracz
+tt32768323,The Assessment,A Avaliação,Film,2024,6.6,26410,Prime Video,Drama|Sci-Fi,Fleur Fortuné
+tt13139228,My Policeman,My Policeman,Film,2022,6.6,26391,Prime Video,Drama|Romance,Michael Grandage
+tt11239552,Itaewon Class,이태원 클라쓰,Series,2020,8.1,26380,Netflix,Comedy|Drama|Romance,조광진
+tt21308888,Paradise,Paradise,Film,2023,6.3,26367,Netflix,Action|Sci-Fi|Thriller,Boris Kunz
+tt27599851,Apocalypse Z: The Beginning of the End,Apocalipse Z: O Princípio do Fim,Film,2024,6.1,26351,Prime Video,Action|Horror|Sci-Fi,Carles Torrens
+tt26225038,Death's Game,O Jogo da Morte,Series,2023,8.4,26331,Prime Video,Drama|Fantasy|Horror,Ha Byung-hoon
+tt4103724,Forever My Girl,Forever My Girl,Film,2018,6.6,26215,Prime Video,Comedy|Drama|Music,Bethany Ashton Wolf
+tt1995390,Our Kind of Traitor,Um Traidor dos Nossos,Film,2016,6.3,26134,Prime Video,Action|Crime|Drama,Susanna White
+tt27052633,Echo Valley,Echo Valley,Film,2025,6.3,26076,Apple TV+,Drama|Thriller,Michael Pearce
+tt32420734,Rooster,Rooster,Series,2026,7.6,26020,HBO Max,Comedy|Drama,"Bill Lawrence, Matt Tarses"
+tt0095270,Hairspray,Hairspray - E Éramos Todos Jovens,Film,1988,7.0,25953,Prime Video,Comedy|Drama|Music,John Waters
+tt7078710,Everything Sucks!,É Tudo uma Porcaria!,Series,2018,7.4,25926,Netflix,Comedy|Drama,"Michael Mohan, Ben York Jones"
+tt26676904,Ballard,Ballard,Series,2025,7.5,25900,Prime Video,Crime|Drama,Kendall Sherwood
+tt12614214,The Afterparty,The Afterparty,Series,2022,7.3,25698,Apple TV+,Comedy|Crime|Mystery,Christopher Miller
+tt7574556,Dead of Winter,Inverno Mortal,Film,2025,6.1,25586,Prime Video,Action|Thriller,Brian Kirk
+tt0060550,"It's the Great Pumpkin, Charlie Brown","It's the Great Pumpkin, Charlie Brown",Film,1966,8.1,25499,Apple TV+,Animation|Comedy|Family,Bill Melendez
+tt0078163,Revenge of the Pink Panther,A Vingança da Pantera Cor-de-Rosa,Film,1978,6.6,25437,Prime Video,Comedy|Crime|Mystery,Blake Edwards
+tt0089118,F/X,FX - Efeitos Mortais,Film,1986,6.7,25418,Prime Video,Action|Thriller,Robert Mandel
+tt21217912,Trainwreck: Woodstock '99,Desastre Total: Woodstock 99,Series,2022,7.4,25384,Netflix,Documentary|History|Music,
+tt31711040,Look Back,Look Back,Film,2024,7.8,25349,Prime Video,Animation|Drama,押山清高
+tt5024912,Insecure,Insecure,Series,2016,8.1,25326,HBO Max,Comedy|Drama|Romance,"Issa Rae, Larry Wilmore"
+tt11327514,Uncle Frank,Uncle Frank,Film,2020,7.3,25291,Prime Video,Comedy|Drama,Alan Ball
+tt2953250,Shining Girls,Shining Girls,Series,2022,7.4,25213,Apple TV+,Crime|Drama|Mystery,Silka Luisa
+tt22797582,American Nightmare,Um Pesadelo Americano,Series,2024,7.5,25205,Netflix,Crime|Documentary|Mystery,
+tt1319735,Royal Pains,Royal Pains,Series,2009,7.2,25130,Prime Video,Comedy|Drama,"Andrew Lenchewski, John Rogers"
+tt14833612,Castlevania: Nocturne,Castlevania: Nocturne,Series,2023,7.5,25109,Netflix,Action|Adventure|Animation,Clive Bradley
+tt0055184,The Misfits,Os Inadaptados,Film,1961,7.2,25106,Prime Video,Drama|Romance|Western,John Huston
+tt11379456,My Lady Jane,My Lady Jane,Series,2024,7.4,25044,Prime Video,Comedy|Drama|History,Gemma Burgess
+tt18816518,Sick of Myself,Syk pike,Film,2022,7.1,25017,Prime Video,Comedy|Drama|Horror,Kristoffer Borgli
+tt34385135,Colony,군체,Film,2026,6.5,25012,Prime Video,Action|Adventure|Crime,연상호
+tt6263222,Strong Girl Bong-soon,Strong Girl Bong-soon,Series,2017,8.1,25009,Netflix,Comedy|Crime|Drama,Baek Mi-kyung
